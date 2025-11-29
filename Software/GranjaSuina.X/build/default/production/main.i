@@ -1988,9 +1988,52 @@ char *tempnam(const char *, const char *);
 #pragma config CPD = OFF
 #pragma config WRT = OFF
 #pragma config CP = OFF
-# 44 "main.c"
-void main(void) {
+# 43 "main.c"
+unsigned char v_gas = 0, v_peso = 0, v_ventoEsq = 0, v_ventoDir = 0;
+unsigned char v_temperatura = 0, v_umidade =0;
+unsigned int contador_timer = 0;
 
+
+
+void Setup(void);
+unsigned char Leitura_AD(unsigned char entrada_Ra);
+void ControleCortinas(void);
+
+void main(void) {
+    Setup();
+
+
+
+
+
+
+    while(1)
+    {
+
+        v_gas = Leitura_AD(0);
+        v_peso = Leitura_AD(1);
+        v_ventoEsq = Leitura_AD(2);
+        v_ventoDir = Leitura_AD(3);
+
+
+
+
+
+
+
+        ControleCortinas();
+# 88 "main.c"
+        __asm("clrwdt");
+    };
+
+
+
+
+    return;
+}
+
+void Setup(void)
+{
     OPTION_REG = 0b11111111;
     TRISD = 0b00000000;
     TRISA = 0b11111111;
@@ -2005,23 +2048,76 @@ void main(void) {
     OPTION_REGbits.INTEDG = 0;
 
 
+    ADCON1bits.PCFG3 = 0;
+    ADCON1bits.PCFG2 = 0;
+    ADCON1bits.PCFG1 = 1;
+    ADCON1bits.PCFG0 = 0;
 
 
-    while(1)
+    ADCON1bits.ADFM = 0;
+
+
+
+   ADCON0bits.ADCS1 = 0;
+   ADCON0bits.ADCS0 = 1;
+
+   ADCON0bits.ADON = 1;
+}
+
+
+unsigned char Leitura_AD(unsigned char entrada_Ra) {
+
+
+    ADCON0bits.CHS2 = 0;
+    ADCON0bits.CHS1 = 0;
+    ADCON0bits.CHS0 = 0;
+
+
+    if (entrada_Ra == 0) {
+        ADCON0bits.CHS0 = 0; ADCON0bits.CHS1 = 0; ADCON0bits.CHS2 = 0;
+    }
+    else if (entrada_Ra == 1) {
+        ADCON0bits.CHS0 = 1; ADCON0bits.CHS1 = 0; ADCON0bits.CHS2 = 0;
+    }
+    else if (entrada_Ra == 2) {
+        ADCON0bits.CHS0 = 0; ADCON0bits.CHS1 = 1; ADCON0bits.CHS2 = 0;
+    }
+    else if (entrada_Ra == 3) {
+        ADCON0bits.CHS0 = 1; ADCON0bits.CHS1 = 1; ADCON0bits.CHS2 = 0;
+    }
+
+
+    _delay((unsigned long)((20)*(4000000/4000000.0)));
+
+
+    ADCON0bits.GO = 1;
+
+
+    while (ADCON0bits.GO == 1);
+
+
+    return ADRESH;
+}
+
+void ControleCortinas(void)
+{
+    if(v_ventoEsq > 76 || v_ventoDir > 76)
     {
-        PORTDbits.RD0 = 1;
-        PORTDbits.RD1 = 0;
-        PORTDbits.RD2 = 1;
-        PORTDbits.RD3 = 0;
-        PORTDbits.RD4 = 1;
-        PORTDbits.RD5 = 1;
-        PORTDbits.RD6 = 0;
+        if(v_ventoEsq > v_ventoDir)
+        {
+            PORTDbits.RD1 = 1;
+            PORTDbits.RD2 = 1;
+            _delay((unsigned long)((10)*(4000000/4000.0)));
+            PORTDbits.RD1 = 0;
+            PORTDbits.RD2 = 0;
+        }
+        else{
+            PORTDbits.RD0 = 1;
+            PORTDbits.RD3 = 1;
+            _delay((unsigned long)((10)*(4000000/4000.0)));
+            PORTDbits.RD0 = 0;
+            PORTDbits.RD3 = 0;
 
-        __asm("clrwdt");
-    };
-
-
-
-
-    return;
+        }
+    }
 }

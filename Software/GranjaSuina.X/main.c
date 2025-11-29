@@ -40,9 +40,62 @@
 #define alertaComida PORTDbits.RD6
 
 
+unsigned char v_gas = 0, v_peso = 0, v_ventoEsq = 0, v_ventoDir = 0;
+unsigned char v_temperatura = 0, v_umidade =0; //char guarda um numero de 0 a 255
+unsigned int contador_timer = 0;
+
+
+//cabecalho
+void Setup(void);
+unsigned char Leitura_AD(unsigned char entrada_Ra);
+void ControleCortinas(void);
 
 void main(void) {
+    Setup();  
+            
+    //leitura dos sensores
+    //transforma voltagem (0V a 5V) em um número inteiro (0 a 1023).
+ 
     
+    //loop principal
+    while(1)
+    {
+        
+        v_gas = Leitura_AD(0);
+        v_peso = Leitura_AD(1);
+        v_ventoEsq = Leitura_AD(2);
+        v_ventoDir = Leitura_AD(3);
+        
+        //leitura DHT
+        /*if (contador_timer > 500) { // Exemplo de uso do Timer
+             Ler_DHT22(); 
+             contador_timer = 0;
+        }*/
+        
+        ControleCortinas();
+
+
+/*TESTE
+        abreCortinaEsq = 1;
+        fechaCortinaEsq = 0;
+        abreCortinaDir = 1;
+        fechaCortinaDir = 0;
+        motorAlim = 1;
+        motorExaust = 1;
+        alertaComida = 0; //lampada com logica invertidda
+*/
+        
+        CLRWDT(); 
+    };
+
+    
+  
+
+    return;
+}
+
+void Setup(void)
+{
     OPTION_REG = 0b11111111; //ativa resistores pull-up
     TRISD = 0b00000000;
     TRISA = 0b11111111;
@@ -55,25 +108,79 @@ void main(void) {
     INTCONbits.INTE = 1; // interrupcao externa rb0
     INTCONbits.T0IE = 1; // interrupcao timer 0
     OPTION_REGbits.INTEDG = 0; //interrupcao borda descida
-            
-            
     
-    //loop principal
-    while(1)
-    {
-        PORTDbits.RD0 = 1;
-        PORTDbits.RD1 = 0;
-        PORTDbits.RD2 = 1;
-        PORTDbits.RD3 = 0;
-        PORTDbits.RD4 = 1;
-        PORTDbits.RD5 = 1;
-        PORTDbits.RD6 = 0; //lampada com logica invertidda
-        
-        CLRWDT(); 
-    };
-
-    
-  
-
-    return;
+    //entradas analogicas
+    ADCON1bits.PCFG3 = 0;
+    ADCON1bits.PCFG2 = 0;
+    ADCON1bits.PCFG1 = 1;
+    ADCON1bits.PCFG0 = 0;
+   
+   // Modo 8 bits
+    ADCON1bits.ADFM = 0; 
+   
+   
+   // Clock de conversão
+   ADCON0bits.ADCS1 = 0; 
+   ADCON0bits.ADCS0 = 1; //mais estavel
+   
+   ADCON0bits.ADON = 1;     
 }
+
+
+unsigned char Leitura_AD(unsigned char entrada_Ra) {
+    
+    // Zera os bits de canal antes de setar o novo
+    ADCON0bits.CHS2 = 0;
+    ADCON0bits.CHS1 = 0;
+    ADCON0bits.CHS0 = 0;
+
+ 
+    if (entrada_Ra == 0) { // RA0
+        ADCON0bits.CHS0 = 0; ADCON0bits.CHS1 = 0; ADCON0bits.CHS2 = 0;
+    }
+    else if (entrada_Ra == 1) { // RA1
+        ADCON0bits.CHS0 = 1; ADCON0bits.CHS1 = 0; ADCON0bits.CHS2 = 0;
+    }
+    else if (entrada_Ra == 2) { // RA2
+        ADCON0bits.CHS0 = 0; ADCON0bits.CHS1 = 1; ADCON0bits.CHS2 = 0;
+    }
+    else if (entrada_Ra == 3) { // RA3
+        ADCON0bits.CHS0 = 1; ADCON0bits.CHS1 = 1; ADCON0bits.CHS2 = 0;
+    }
+
+    // Tempo para carregar o capacitor
+    __delay_us(20); 
+
+    // conversão
+    ADCON0bits.GO = 1;
+    
+    // O bit GO fica '1' enquanto converte e vai para '0' quando termina.
+    while (ADCON0bits.GO == 1); 
+    
+    // Retorna o valor do registrador
+    return ADRESH; 
+}
+
+void ControleCortinas(void)
+{
+    if(v_ventoEsq > 76 || v_ventoDir > 76)
+    {
+        if(v_ventoEsq > v_ventoDir)
+        {
+            fechaCortinaEsq = 1;
+            abreCortinaDir = 1;
+            __delay_ms(10);
+            fechaCortinaEsq = 0;
+            abreCortinaDir = 0;
+        }
+        else{
+            abreCortinaEsq = 1;
+            fechaCortinaDir = 1;
+            __delay_ms(10);
+            abreCortinaEsq = 0;
+            fechaCortinaDir = 0;
+
+        }
+    }
+}
+

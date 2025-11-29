@@ -1,5 +1,14 @@
 Version 4.0 HI-TECH Software Intermediate Code
 [p mainexit ]
+"49 main.c
+[; ;main.c: 49: void Setup(void);
+[v _Setup `(v ~T0 @X0 0 ef ]
+"50
+[; ;main.c: 50: unsigned char Leitura_AD(unsigned char entrada_Ra);
+[v _Leitura_AD `(uc ~T0 @X0 0 ef1`uc ]
+"51
+[; ;main.c: 51: void ControleCortinas(void);
+[v _ControleCortinas `(v ~T0 @X0 0 ef ]
 "1255 C:/Program Files (x86)/Microchip/MPLABX/v5.35/packs/Microchip/PIC16Fxxx_DFP/1.2.33/xc8\pic\include\proc/pic16f877a.h
 [; ;C:/Program Files (x86)/Microchip/MPLABX/v5.35/packs/Microchip/PIC16Fxxx_DFP/1.2.33/xc8\pic\include\proc/pic16f877a.h: 1255: extern volatile unsigned char OPTION_REG __attribute__((address(0x081)));
 [v _OPTION_REG `Vuc ~T0 @X0 0 e@129 ]
@@ -48,6 +57,51 @@ Version 4.0 HI-TECH Software Intermediate Code
 "1275
 [; ;C:/Program Files (x86)/Microchip/MPLABX/v5.35/packs/Microchip/PIC16Fxxx_DFP/1.2.33/xc8\pic\include\proc/pic16f877a.h: 1275: extern volatile OPTION_REGbits_t OPTION_REGbits __attribute__((address(0x081)));
 [v _OPTION_REGbits `VS54 ~T0 @X0 0 e@129 ]
+"2235
+[; ;C:/Program Files (x86)/Microchip/MPLABX/v5.35/packs/Microchip/PIC16Fxxx_DFP/1.2.33/xc8\pic\include\proc/pic16f877a.h: 2235:     struct {
+[s S95 :4 `uc 1 :2 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S95 . PCFG . ADCS2 ADFM ]
+"2241
+[; ;C:/Program Files (x86)/Microchip/MPLABX/v5.35/packs/Microchip/PIC16Fxxx_DFP/1.2.33/xc8\pic\include\proc/pic16f877a.h: 2241:     struct {
+[s S96 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S96 . PCFG0 PCFG1 PCFG2 PCFG3 ]
+"2234
+[; ;C:/Program Files (x86)/Microchip/MPLABX/v5.35/packs/Microchip/PIC16Fxxx_DFP/1.2.33/xc8\pic\include\proc/pic16f877a.h: 2234: typedef union {
+[u S94 `S95 1 `S96 1 ]
+[n S94 . . . ]
+"2248
+[; ;C:/Program Files (x86)/Microchip/MPLABX/v5.35/packs/Microchip/PIC16Fxxx_DFP/1.2.33/xc8\pic\include\proc/pic16f877a.h: 2248: extern volatile ADCON1bits_t ADCON1bits __attribute__((address(0x09F)));
+[v _ADCON1bits `VS94 ~T0 @X0 0 e@159 ]
+"1165
+[; ;C:/Program Files (x86)/Microchip/MPLABX/v5.35/packs/Microchip/PIC16Fxxx_DFP/1.2.33/xc8\pic\include\proc/pic16f877a.h: 1165:     struct {
+[s S50 :1 `uc 1 :1 `uc 1 :1 `uc 1 :3 `uc 1 :2 `uc 1 ]
+[n S50 . ADON . GO_nDONE CHS ADCS ]
+"1172
+[; ;C:/Program Files (x86)/Microchip/MPLABX/v5.35/packs/Microchip/PIC16Fxxx_DFP/1.2.33/xc8\pic\include\proc/pic16f877a.h: 1172:     struct {
+[s S51 :2 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S51 . . GO CHS0 CHS1 CHS2 ADCS0 ADCS1 ]
+"1181
+[; ;C:/Program Files (x86)/Microchip/MPLABX/v5.35/packs/Microchip/PIC16Fxxx_DFP/1.2.33/xc8\pic\include\proc/pic16f877a.h: 1181:     struct {
+[s S52 :2 `uc 1 :1 `uc 1 ]
+[n S52 . . nDONE ]
+"1185
+[; ;C:/Program Files (x86)/Microchip/MPLABX/v5.35/packs/Microchip/PIC16Fxxx_DFP/1.2.33/xc8\pic\include\proc/pic16f877a.h: 1185:     struct {
+[s S53 :2 `uc 1 :1 `uc 1 ]
+[n S53 . . GO_DONE ]
+"1164
+[; ;C:/Program Files (x86)/Microchip/MPLABX/v5.35/packs/Microchip/PIC16Fxxx_DFP/1.2.33/xc8\pic\include\proc/pic16f877a.h: 1164: typedef union {
+[u S49 `S50 1 `S51 1 `S52 1 `S53 1 ]
+[n S49 . . . . . ]
+"1190
+[; ;C:/Program Files (x86)/Microchip/MPLABX/v5.35/packs/Microchip/PIC16Fxxx_DFP/1.2.33/xc8\pic\include\proc/pic16f877a.h: 1190: extern volatile ADCON0bits_t ADCON0bits __attribute__((address(0x01F)));
+[v _ADCON0bits `VS49 ~T0 @X0 0 e@31 ]
+[v F972 `(v ~T0 @X0 1 tf1`ul ]
+"92 C:/Program Files (x86)/Microchip/MPLABX/v5.35/packs/Microchip/PIC16Fxxx_DFP/1.2.33/xc8\pic\include/pic.h
+[v __delay `JF972 ~T0 @X0 0 e ]
+[p i __delay ]
+"1152 C:/Program Files (x86)/Microchip/MPLABX/v5.35/packs/Microchip/PIC16Fxxx_DFP/1.2.33/xc8\pic\include\proc/pic16f877a.h
+[; ;C:/Program Files (x86)/Microchip/MPLABX/v5.35/packs/Microchip/PIC16Fxxx_DFP/1.2.33/xc8\pic\include\proc/pic16f877a.h: 1152: extern volatile unsigned char ADRESH __attribute__((address(0x01E)));
+[v _ADRESH `Vuc ~T0 @X0 0 e@30 ]
 "346
 [; ;C:/Program Files (x86)/Microchip/MPLABX/v5.35/packs/Microchip/PIC16Fxxx_DFP/1.2.33/xc8\pic\include\proc/pic16f877a.h: 346:     struct {
 [s S16 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
@@ -255,83 +309,315 @@ Version 4.0 HI-TECH Software Intermediate Code
 [p x WRT  =  OFF         ]
 "19
 [p x CP  =  OFF          ]
-[v $root$_main `(v ~T0 @X0 0 e ]
+"43
+[; ;main.c: 43: unsigned char v_gas = 0, v_peso = 0, v_ventoEsq = 0, v_ventoDir = 0;
+[v _v_gas `uc ~T0 @X0 1 e ]
+[i _v_gas
+-> -> 0 `i `uc
+]
+[v _v_peso `uc ~T0 @X0 1 e ]
+[i _v_peso
+-> -> 0 `i `uc
+]
+[v _v_ventoEsq `uc ~T0 @X0 1 e ]
+[i _v_ventoEsq
+-> -> 0 `i `uc
+]
+[v _v_ventoDir `uc ~T0 @X0 1 e ]
+[i _v_ventoDir
+-> -> 0 `i `uc
+]
 "44
-[; ;main.c: 44: void main(void) {
+[; ;main.c: 44: unsigned char v_temperatura = 0, v_umidade =0;
+[v _v_temperatura `uc ~T0 @X0 1 e ]
+[i _v_temperatura
+-> -> 0 `i `uc
+]
+[v _v_umidade `uc ~T0 @X0 1 e ]
+[i _v_umidade
+-> -> 0 `i `uc
+]
+"45
+[; ;main.c: 45: unsigned int contador_timer = 0;
+[v _contador_timer `ui ~T0 @X0 1 e ]
+[i _contador_timer
+-> -> 0 `i `ui
+]
+[v $root$_main `(v ~T0 @X0 0 e ]
+"53
+[; ;main.c: 53: void main(void) {
 [v _main `(v ~T0 @X0 1 ef ]
 {
 [e :U _main ]
 [f ]
-"46
-[; ;main.c: 46:     OPTION_REG = 0b11111111;
-[e = _OPTION_REG -> -> 255 `i `uc ]
-"47
-[; ;main.c: 47:     TRISD = 0b00000000;
-[e = _TRISD -> -> 0 `i `uc ]
-"48
-[; ;main.c: 48:     TRISA = 0b11111111;
-[e = _TRISA -> -> 255 `i `uc ]
-"49
-[; ;main.c: 49:     TRISB = 0b01000000;
-[e = _TRISB -> -> 64 `i `uc ]
-"51
-[; ;main.c: 51:     ADCON0 = 0b01000001;
-[e = _ADCON0 -> -> 65 `i `uc ]
-"52
-[; ;main.c: 52:     ADCON1 = 0b10000000;
-[e = _ADCON1 -> -> 128 `i `uc ]
 "54
-[; ;main.c: 54:     INTCONbits.GIE = 1;
-[e = . . _INTCONbits 0 7 -> -> 1 `i `uc ]
-"55
-[; ;main.c: 55:     INTCONbits.INTE = 1;
-[e = . . _INTCONbits 0 4 -> -> 1 `i `uc ]
-"56
-[; ;main.c: 56:     INTCONbits.T0IE = 1;
-[e = . . _INTCONbits 1 3 -> -> 1 `i `uc ]
-"57
-[; ;main.c: 57:     OPTION_REGbits.INTEDG = 0;
-[e = . . _OPTION_REGbits 0 4 -> -> 0 `i `uc ]
-"62
-[; ;main.c: 62:     while(1)
+[; ;main.c: 54:     Setup();
+[e ( _Setup ..  ]
+"61
+[; ;main.c: 61:     while(1)
 [e :U 103 ]
-"63
-[; ;main.c: 63:     {
+"62
+[; ;main.c: 62:     {
 {
 "64
-[; ;main.c: 64:         PORTDbits.RD0 = 1;
-[e = . . _PORTDbits 0 0 -> -> 1 `i `uc ]
+[; ;main.c: 64:         v_gas = Leitura_AD(0);
+[e = _v_gas ( _Leitura_AD (1 -> -> 0 `i `uc ]
 "65
-[; ;main.c: 65:         PORTDbits.RD1 = 0;
-[e = . . _PORTDbits 0 1 -> -> 0 `i `uc ]
+[; ;main.c: 65:         v_peso = Leitura_AD(1);
+[e = _v_peso ( _Leitura_AD (1 -> -> 1 `i `uc ]
 "66
-[; ;main.c: 66:         PORTDbits.RD2 = 1;
-[e = . . _PORTDbits 0 2 -> -> 1 `i `uc ]
+[; ;main.c: 66:         v_ventoEsq = Leitura_AD(2);
+[e = _v_ventoEsq ( _Leitura_AD (1 -> -> 2 `i `uc ]
 "67
-[; ;main.c: 67:         PORTDbits.RD3 = 0;
-[e = . . _PORTDbits 0 3 -> -> 0 `i `uc ]
-"68
-[; ;main.c: 68:         PORTDbits.RD4 = 1;
-[e = . . _PORTDbits 0 4 -> -> 1 `i `uc ]
-"69
-[; ;main.c: 69:         PORTDbits.RD5 = 1;
-[e = . . _PORTDbits 0 5 -> -> 1 `i `uc ]
-"70
-[; ;main.c: 70:         PORTDbits.RD6 = 0;
-[e = . . _PORTDbits 0 6 -> -> 0 `i `uc ]
-"72
-[; ;main.c: 72:         __asm("clrwdt");
+[; ;main.c: 67:         v_ventoDir = Leitura_AD(3);
+[e = _v_ventoDir ( _Leitura_AD (1 -> -> 3 `i `uc ]
+"75
+[; ;main.c: 75:         ControleCortinas();
+[e ( _ControleCortinas ..  ]
+"88
+[; ;main.c: 88:         __asm("clrwdt");
 [; <" clrwdt ;# ">
-"73
-[; ;main.c: 73:     };
+"89
+[; ;main.c: 89:     };
 }
 [e :U 102 ]
 [e $U 103  ]
 [e :U 104 ]
-"78
-[; ;main.c: 78:     return;
+"94
+[; ;main.c: 94:     return;
 [e $UE 101  ]
-"79
-[; ;main.c: 79: }
+"95
+[; ;main.c: 95: }
 [e :UE 101 ]
+}
+"97
+[; ;main.c: 97: void Setup(void)
+[v _Setup `(v ~T0 @X0 1 ef ]
+"98
+[; ;main.c: 98: {
+{
+[e :U _Setup ]
+[f ]
+"99
+[; ;main.c: 99:     OPTION_REG = 0b11111111;
+[e = _OPTION_REG -> -> 255 `i `uc ]
+"100
+[; ;main.c: 100:     TRISD = 0b00000000;
+[e = _TRISD -> -> 0 `i `uc ]
+"101
+[; ;main.c: 101:     TRISA = 0b11111111;
+[e = _TRISA -> -> 255 `i `uc ]
+"102
+[; ;main.c: 102:     TRISB = 0b01000000;
+[e = _TRISB -> -> 64 `i `uc ]
+"104
+[; ;main.c: 104:     ADCON0 = 0b01000001;
+[e = _ADCON0 -> -> 65 `i `uc ]
+"105
+[; ;main.c: 105:     ADCON1 = 0b10000000;
+[e = _ADCON1 -> -> 128 `i `uc ]
+"107
+[; ;main.c: 107:     INTCONbits.GIE = 1;
+[e = . . _INTCONbits 0 7 -> -> 1 `i `uc ]
+"108
+[; ;main.c: 108:     INTCONbits.INTE = 1;
+[e = . . _INTCONbits 0 4 -> -> 1 `i `uc ]
+"109
+[; ;main.c: 109:     INTCONbits.T0IE = 1;
+[e = . . _INTCONbits 1 3 -> -> 1 `i `uc ]
+"110
+[; ;main.c: 110:     OPTION_REGbits.INTEDG = 0;
+[e = . . _OPTION_REGbits 0 4 -> -> 0 `i `uc ]
+"113
+[; ;main.c: 113:     ADCON1bits.PCFG3 = 0;
+[e = . . _ADCON1bits 1 3 -> -> 0 `i `uc ]
+"114
+[; ;main.c: 114:     ADCON1bits.PCFG2 = 0;
+[e = . . _ADCON1bits 1 2 -> -> 0 `i `uc ]
+"115
+[; ;main.c: 115:     ADCON1bits.PCFG1 = 1;
+[e = . . _ADCON1bits 1 1 -> -> 1 `i `uc ]
+"116
+[; ;main.c: 116:     ADCON1bits.PCFG0 = 0;
+[e = . . _ADCON1bits 1 0 -> -> 0 `i `uc ]
+"119
+[; ;main.c: 119:     ADCON1bits.ADFM = 0;
+[e = . . _ADCON1bits 0 3 -> -> 0 `i `uc ]
+"123
+[; ;main.c: 123:    ADCON0bits.ADCS1 = 0;
+[e = . . _ADCON0bits 1 6 -> -> 0 `i `uc ]
+"124
+[; ;main.c: 124:    ADCON0bits.ADCS0 = 1;
+[e = . . _ADCON0bits 1 5 -> -> 1 `i `uc ]
+"126
+[; ;main.c: 126:    ADCON0bits.ADON = 1;
+[e = . . _ADCON0bits 0 0 -> -> 1 `i `uc ]
+"127
+[; ;main.c: 127: }
+[e :UE 105 ]
+}
+"130
+[; ;main.c: 130: unsigned char Leitura_AD(unsigned char entrada_Ra) {
+[v _Leitura_AD `(uc ~T0 @X0 1 ef1`uc ]
+{
+[e :U _Leitura_AD ]
+[v _entrada_Ra `uc ~T0 @X0 1 r1 ]
+[f ]
+"133
+[; ;main.c: 133:     ADCON0bits.CHS2 = 0;
+[e = . . _ADCON0bits 1 4 -> -> 0 `i `uc ]
+"134
+[; ;main.c: 134:     ADCON0bits.CHS1 = 0;
+[e = . . _ADCON0bits 1 3 -> -> 0 `i `uc ]
+"135
+[; ;main.c: 135:     ADCON0bits.CHS0 = 0;
+[e = . . _ADCON0bits 1 2 -> -> 0 `i `uc ]
+"138
+[; ;main.c: 138:     if (entrada_Ra == 0) {
+[e $ ! == -> _entrada_Ra `i -> 0 `i 107  ]
+{
+"139
+[; ;main.c: 139:         ADCON0bits.CHS0 = 0; ADCON0bits.CHS1 = 0; ADCON0bits.CHS2 = 0;
+[e = . . _ADCON0bits 1 2 -> -> 0 `i `uc ]
+[e = . . _ADCON0bits 1 3 -> -> 0 `i `uc ]
+[e = . . _ADCON0bits 1 4 -> -> 0 `i `uc ]
+"140
+[; ;main.c: 140:     }
+}
+[e $U 108  ]
+"141
+[; ;main.c: 141:     else if (entrada_Ra == 1) {
+[e :U 107 ]
+[e $ ! == -> _entrada_Ra `i -> 1 `i 109  ]
+{
+"142
+[; ;main.c: 142:         ADCON0bits.CHS0 = 1; ADCON0bits.CHS1 = 0; ADCON0bits.CHS2 = 0;
+[e = . . _ADCON0bits 1 2 -> -> 1 `i `uc ]
+[e = . . _ADCON0bits 1 3 -> -> 0 `i `uc ]
+[e = . . _ADCON0bits 1 4 -> -> 0 `i `uc ]
+"143
+[; ;main.c: 143:     }
+}
+[e $U 110  ]
+"144
+[; ;main.c: 144:     else if (entrada_Ra == 2) {
+[e :U 109 ]
+[e $ ! == -> _entrada_Ra `i -> 2 `i 111  ]
+{
+"145
+[; ;main.c: 145:         ADCON0bits.CHS0 = 0; ADCON0bits.CHS1 = 1; ADCON0bits.CHS2 = 0;
+[e = . . _ADCON0bits 1 2 -> -> 0 `i `uc ]
+[e = . . _ADCON0bits 1 3 -> -> 1 `i `uc ]
+[e = . . _ADCON0bits 1 4 -> -> 0 `i `uc ]
+"146
+[; ;main.c: 146:     }
+}
+[e $U 112  ]
+"147
+[; ;main.c: 147:     else if (entrada_Ra == 3) {
+[e :U 111 ]
+[e $ ! == -> _entrada_Ra `i -> 3 `i 113  ]
+{
+"148
+[; ;main.c: 148:         ADCON0bits.CHS0 = 1; ADCON0bits.CHS1 = 1; ADCON0bits.CHS2 = 0;
+[e = . . _ADCON0bits 1 2 -> -> 1 `i `uc ]
+[e = . . _ADCON0bits 1 3 -> -> 1 `i `uc ]
+[e = . . _ADCON0bits 1 4 -> -> 0 `i `uc ]
+"149
+[; ;main.c: 149:     }
+}
+[e :U 113 ]
+[e :U 112 ]
+[e :U 110 ]
+[e :U 108 ]
+"152
+[; ;main.c: 152:     _delay((unsigned long)((20)*(4000000/4000000.0)));
+[e ( __delay (1 -> * -> -> 20 `i `d / -> -> 4000000 `l `d .4000000.0 `ul ]
+"155
+[; ;main.c: 155:     ADCON0bits.GO = 1;
+[e = . . _ADCON0bits 1 1 -> -> 1 `i `uc ]
+"158
+[; ;main.c: 158:     while (ADCON0bits.GO == 1);
+[e $U 114  ]
+[e :U 115 ]
+[e :U 114 ]
+[e $ == -> . . _ADCON0bits 1 1 `i -> 1 `i 115  ]
+[e :U 116 ]
+"161
+[; ;main.c: 161:     return ADRESH;
+[e ) _ADRESH ]
+[e $UE 106  ]
+"162
+[; ;main.c: 162: }
+[e :UE 106 ]
+}
+"164
+[; ;main.c: 164: void ControleCortinas(void)
+[v _ControleCortinas `(v ~T0 @X0 1 ef ]
+"165
+[; ;main.c: 165: {
+{
+[e :U _ControleCortinas ]
+[f ]
+"166
+[; ;main.c: 166:     if(v_ventoEsq > 76 || v_ventoDir > 76)
+[e $ ! || > -> _v_ventoEsq `i -> 76 `i > -> _v_ventoDir `i -> 76 `i 118  ]
+"167
+[; ;main.c: 167:     {
+{
+"168
+[; ;main.c: 168:         if(v_ventoEsq > v_ventoDir)
+[e $ ! > -> _v_ventoEsq `i -> _v_ventoDir `i 119  ]
+"169
+[; ;main.c: 169:         {
+{
+"170
+[; ;main.c: 170:             PORTDbits.RD1 = 1;
+[e = . . _PORTDbits 0 1 -> -> 1 `i `uc ]
+"171
+[; ;main.c: 171:             PORTDbits.RD2 = 1;
+[e = . . _PORTDbits 0 2 -> -> 1 `i `uc ]
+"172
+[; ;main.c: 172:             _delay((unsigned long)((10)*(4000000/4000.0)));
+[e ( __delay (1 -> * -> -> 10 `i `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"173
+[; ;main.c: 173:             PORTDbits.RD1 = 0;
+[e = . . _PORTDbits 0 1 -> -> 0 `i `uc ]
+"174
+[; ;main.c: 174:             PORTDbits.RD2 = 0;
+[e = . . _PORTDbits 0 2 -> -> 0 `i `uc ]
+"175
+[; ;main.c: 175:         }
+}
+[e $U 120  ]
+"176
+[; ;main.c: 176:         else{
+[e :U 119 ]
+{
+"177
+[; ;main.c: 177:             PORTDbits.RD0 = 1;
+[e = . . _PORTDbits 0 0 -> -> 1 `i `uc ]
+"178
+[; ;main.c: 178:             PORTDbits.RD3 = 1;
+[e = . . _PORTDbits 0 3 -> -> 1 `i `uc ]
+"179
+[; ;main.c: 179:             _delay((unsigned long)((10)*(4000000/4000.0)));
+[e ( __delay (1 -> * -> -> 10 `i `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"180
+[; ;main.c: 180:             PORTDbits.RD0 = 0;
+[e = . . _PORTDbits 0 0 -> -> 0 `i `uc ]
+"181
+[; ;main.c: 181:             PORTDbits.RD3 = 0;
+[e = . . _PORTDbits 0 3 -> -> 0 `i `uc ]
+"183
+[; ;main.c: 183:         }
+}
+[e :U 120 ]
+"184
+[; ;main.c: 184:     }
+}
+[e :U 118 ]
+"185
+[; ;main.c: 185: }
+[e :UE 117 ]
 }

@@ -11,9 +11,15 @@
 [v ___eecpymem __eecpymem `(v  1 e 1 0 ]
 "39
 [v ___memcpyee __memcpyee `(v  1 e 1 0 ]
-"44 C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+"53 C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
 [v _main main `(v  1 e 1 0 ]
-[s S86 . 1 `uc 1 RD0 1 0 :1:0 
+"97
+[v _Setup Setup `(v  1 e 1 0 ]
+"130
+[v _Leitura_AD Leitura_AD `(uc  1 e 1 0 ]
+"164
+[v _ControleCortinas ControleCortinas `(v  1 e 1 0 ]
+[s S176 . 1 `uc 1 RD0 1 0 :1:0 
 `uc 1 RD1 1 0 :1:1 
 `uc 1 RD2 1 0 :1:2 
 `uc 1 RD3 1 0 :1:3 
@@ -23,9 +29,9 @@
 `uc 1 RD7 1 0 :1:7 
 ]
 "357 C:/Program Files (x86)/Microchip/MPLABX/v5.35/packs/Microchip/PIC16Fxxx_DFP/1.2.33/xc8\pic\include\proc/pic16f877a.h
-[u S95 . 1 `S86 1 . 1 0 ]
-[v _PORTDbits PORTDbits `VES95  1 e 1 @8 ]
-[s S28 . 1 `uc 1 RBIF 1 0 :1:0 
+[u S185 . 1 `S176 1 . 1 0 ]
+[v _PORTDbits PORTDbits `VES185  1 e 1 @8 ]
+[s S41 . 1 `uc 1 RBIF 1 0 :1:0 
 `uc 1 INTF 1 0 :1:1 
 `uc 1 TMR0IF 1 0 :1:2 
 `uc 1 RBIE 1 0 :1:3 
@@ -35,18 +41,43 @@
 `uc 1 GIE 1 0 :1:7 
 ]
 "477
-[s S37 . 1 `uc 1 . 1 0 :2:0 
+[s S50 . 1 `uc 1 . 1 0 :2:0 
 `uc 1 T0IF 1 0 :1:2 
 `uc 1 . 1 0 :2:3 
 `uc 1 T0IE 1 0 :1:5 
 ]
-[u S42 . 1 `S28 1 . 1 0 `S37 1 . 1 0 ]
-[v _INTCONbits INTCONbits `VES42  1 e 1 @11 ]
+[u S55 . 1 `S41 1 . 1 0 `S50 1 . 1 0 ]
+[v _INTCONbits INTCONbits `VES55  1 e 1 @11 ]
+"1152
+[v _ADRESH ADRESH `VEuc  1 e 1 @30 ]
 "1159
 [v _ADCON0 ADCON0 `VEuc  1 e 1 @31 ]
+[s S123 . 1 `uc 1 ADON 1 0 :1:0 
+`uc 1 . 1 0 :1:1 
+`uc 1 GO_nDONE 1 0 :1:2 
+`uc 1 CHS 1 0 :3:3 
+`uc 1 ADCS 1 0 :2:6 
+]
+"1190
+[s S129 . 1 `uc 1 . 1 0 :2:0 
+`uc 1 GO 1 0 :1:2 
+`uc 1 CHS0 1 0 :1:3 
+`uc 1 CHS1 1 0 :1:4 
+`uc 1 CHS2 1 0 :1:5 
+`uc 1 ADCS0 1 0 :1:6 
+`uc 1 ADCS1 1 0 :1:7 
+]
+[s S137 . 1 `uc 1 . 1 0 :2:0 
+`uc 1 nDONE 1 0 :1:2 
+]
+[s S140 . 1 `uc 1 . 1 0 :2:0 
+`uc 1 GO_DONE 1 0 :1:2 
+]
+[u S143 . 1 `S123 1 . 1 0 `S129 1 . 1 0 `S137 1 . 1 0 `S140 1 . 1 0 ]
+[v _ADCON0bits ADCON0bits `VES143  1 e 1 @31 ]
 "1255
 [v _OPTION_REG OPTION_REG `VEuc  1 e 1 @129 ]
-[s S60 . 1 `uc 1 PS 1 0 :3:0 
+[s S73 . 1 `uc 1 PS 1 0 :3:0 
 `uc 1 PSA 1 0 :1:3 
 `uc 1 T0SE 1 0 :1:4 
 `uc 1 T0CS 1 0 :1:5 
@@ -54,12 +85,12 @@
 `uc 1 nRBPU 1 0 :1:7 
 ]
 "1275
-[s S67 . 1 `uc 1 PS0 1 0 :1:0 
+[s S80 . 1 `uc 1 PS0 1 0 :1:0 
 `uc 1 PS1 1 0 :1:1 
 `uc 1 PS2 1 0 :1:2 
 ]
-[u S71 . 1 `S60 1 . 1 0 `S67 1 . 1 0 ]
-[v _OPTION_REGbits OPTION_REGbits `VES71  1 e 1 @129 ]
+[u S84 . 1 `S73 1 . 1 0 `S80 1 . 1 0 ]
+[v _OPTION_REGbits OPTION_REGbits `VES84  1 e 1 @129 ]
 "1325
 [v _TRISA TRISA `VEuc  1 e 1 @133 ]
 "1375
@@ -68,8 +99,45 @@
 [v _TRISD TRISD `VEuc  1 e 1 @136 ]
 "2229
 [v _ADCON1 ADCON1 `VEuc  1 e 1 @159 ]
-"44 C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+[s S99 . 1 `uc 1 PCFG 1 0 :4:0 
+`uc 1 . 1 0 :2:4 
+`uc 1 ADCS2 1 0 :1:6 
+`uc 1 ADFM 1 0 :1:7 
+]
+"2248
+[s S104 . 1 `uc 1 PCFG0 1 0 :1:0 
+`uc 1 PCFG1 1 0 :1:1 
+`uc 1 PCFG2 1 0 :1:2 
+`uc 1 PCFG3 1 0 :1:3 
+]
+[u S109 . 1 `S99 1 . 1 0 `S104 1 . 1 0 ]
+[v _ADCON1bits ADCON1bits `VES109  1 e 1 @159 ]
+"43 C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+[v _v_gas v_gas `uc  1 e 1 0 ]
+[v _v_peso v_peso `uc  1 e 1 0 ]
+[v _v_ventoEsq v_ventoEsq `uc  1 e 1 0 ]
+[v _v_ventoDir v_ventoDir `uc  1 e 1 0 ]
+"53
 [v _main main `(v  1 e 1 0 ]
 {
-"79
+"95
+} 0
+"97
+[v _Setup Setup `(v  1 e 1 0 ]
+{
+"127
+} 0
+"130
+[v _Leitura_AD Leitura_AD `(uc  1 e 1 0 ]
+{
+[v Leitura_AD@entrada_Ra entrada_Ra `uc  1 p 1 wreg ]
+[v Leitura_AD@entrada_Ra entrada_Ra `uc  1 p 1 wreg ]
+"133
+[v Leitura_AD@entrada_Ra entrada_Ra `uc  1 p 1 1 ]
+"162
+} 1
+"164
+[v _ControleCortinas ControleCortinas `(v  1 e 1 0 ]
+{
+"185
 } 0
