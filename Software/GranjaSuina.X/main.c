@@ -53,12 +53,66 @@ unsigned int contador_timer = 0;
 #define TEMP_QUENTE 28
 #define VENTO_FORTE 76
 #define LIMITE_PESO_BAIXO 51 // ~20% do silo
+#define MOTOR PORTDbits.RD4
+#define BOTAO PORTBbits.RB0
+
+// Variáveis Globais
+volatile unsigned int contador_tempo = 0; // Conta os estouros do Timer
+volatile unsigned char motor_ativo = 0;   // Flag de estado do motor
 
 //cabecalho
 void Setup(void);
 unsigned char Leitura_AD(unsigned char entrada_Ra);
 void Controle_Inteligente(void);
 void Controle_Silo(void);
+void MotorDir_Parar(void);
+void MotorEsq_Parar(void);
+
+void __interrupt() isr(void)
+{
+    // --- Interrupção do Botão (RB0) ---
+    if (INTF) // Se a flag de interrupção externa levantou
+    {
+        if(v_peso > LIMITE_PESO_BAIXO)
+        {
+            MOTOR = 1;              // Liga o motor
+            motor_ativo = 1;        // Marca que o motor está rodando
+            contador_tempo = 0;     // Zera o contador de tempo
+
+            // Reinicia e Liga o Timer1
+            TMR1H = 0x0B;           // Preload para 100ms (veja cálculo abaixo)
+            TMR1L = 0xDC;
+            TMR1ON = 1;             // Liga o Timer1
+               
+        }
+
+            INTF = 0; // Limpa a flag da interrupção externa
+    }
+
+    // --- Interrupção do Timer1 (Contagem de Tempo) ---
+    if (TMR1IF) // Se a flag do Timer1 levantou (estouro)
+    {
+        TMR1IF = 0; // Limpa a flag do Timer1
+        
+        // Recarrega o Timer para contar mais 100ms
+        TMR1H = 0x0B;
+        TMR1L = 0xDC;
+
+        if (motor_ativo)
+        {
+            contador_tempo++; // Incrementa a cada 100ms
+
+            // Se passaram 10 segundos (100 x 100ms = 10000ms = 10s)
+            if (contador_tempo >= 100)
+            {
+                MOTOR = 0;       // Desliga o motor
+                motor_ativo = 0; // Limpa flag
+                TMR1ON = 0;      // Desliga o Timer para economizar processamento
+                contador_tempo = 0;
+            }
+        }
+    }
+}
 
 void main(void) {
     Setup();  
@@ -80,7 +134,7 @@ void main(void) {
 
         // 2. Leitura DHT (Temporizada)
         timer_dht++;
-        if (timer_dht > 50) {
+        if (timer_dht > 10) {
             DHT_Ler_Dados();
             v_temperatura = dht_temperatura;
             v_umidade = dht_umidade;
@@ -92,8 +146,21 @@ void main(void) {
 
         // 3. Controles
         Controle_Inteligente();
-        Controle_Silo();
         
+        if(v_peso < LIMITE_PESO_BAIXO)
+        {
+            alertaComida = 0;
+            Lcd_Clear();                    //limpa LCD
+            Lcd_Set_Cursor(1,1);
+            Lcd_Write_String("SEM COMIDA SUFICIENTE");  //escreve string
+            __delay_ms(1000);
+
+            
+        }
+        else{
+            alertaComida = 1;
+        }
+    
         __delay_ms(10); // Estabilidade do loop
     };
      
@@ -109,6 +176,17 @@ void Setup(void)
     TRISD = 0b00000000; // Tudo Saï¿½da (Motores)
     
     OPTION_REGbits.nRBPU = 0; // Pull-ups ativos (bom para botï¿½es)
+    
+    OPTION_REGbits.INTEDG = 0; // Interrupção na borda de descida (pressionar)
+    INTE = 1;
+    
+    T1CONbits.T1CKPS1 = 1;
+    T1CONbits.T1CKPS0 = 1; 
+    T1CONbits.TMR1CS = 0; 
+    TMR1IE = 1; // Habilita interrupção do Timer1
+    PEIE = 1;   // Habilita interrupções de periféricos
+
+    GIE = 1;
     
     
     // ------------USAR PARA TESTE-------------
@@ -185,42 +263,42 @@ unsigned char Leitura_AD(unsigned char entrada_Ra) {
 //abre pra direita
 //fecha ora esquerda
 //lï¿½gica invertida-->1 desliga, 0 liga
-void MotorEsq_Abrir()
+void MotorEsq_Abrir(void)
 { 
     fechaCortinaEsq = 1; // Garante que FECHAR estï¿½ DESLIGADO
     __delay_ms(20);      // Tempo morto para evitar curto
     abreCortinaEsq = 0;  // LIGA o ABRIR (Nï¿½vel Baixo)
 }
 
-void MotorEsq_Fechar()
+void MotorEsq_Fechar(void)
 {
     abreCortinaEsq = 1;  // Garante que ABRIR estï¿½ DESLIGADO
     __delay_ms(20);      
     fechaCortinaEsq = 0; // LIGA o FECHAR (Nï¿½vel Baixo)
 }
 
-void MotorEsq_Parar()
+void MotorEsq_Parar(void)
 {
     abreCortinaEsq = 1;  // Desliga
     __delay_us(50);
     fechaCortinaEsq = 1; // Desliga
 }
 
-void MotorDir_Abrir()
+void MotorDir_Abrir(void)
 { 
     fechaCortinaDir = 1; // Desliga Fecha
     __delay_ms(20);
     abreCortinaDir = 0;  // Liga Abre
 }
 
-void MotorDir_Fechar()
+void MotorDir_Fechar(void)
 {
     abreCortinaDir = 1;  // Desliga Abre
     __delay_ms(20);
     fechaCortinaDir = 0; // Liga Fecha
 }
 
-void MotorDir_Parar()
+void MotorDir_Parar(void)
 {
     abreCortinaDir = 1;  // Desliga
     __delay_us(50);
@@ -297,16 +375,4 @@ void Controle_Inteligente(void) {
         MotorDir_Parar();
     }
 }
-void Controle_Silo(void)
-{
-    // MotorAlim: Lï¿½gica Normal (1=Liga)
-    //  Lï¿½gica Invertida (0=Liga)
-    
-    if (v_peso < LIMITE_PESO_BAIXO) {
-        motorAlim = 1;    // Liga Motor
-        alertaComida = 0; // Liga Alerta (0V)
-    } else {
-        motorAlim = 0;    // Desliga Motor
-        alertaComida = 1; // Desliga Alerta (5V)
-    }
-}
+

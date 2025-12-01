@@ -2182,11 +2182,63 @@ void Lcd_Shift_Left()
 unsigned char v_gas = 0, v_peso = 0, v_ventoEsq = 0, v_ventoDir = 0;
 unsigned char v_temperatura = 24, v_umidade =0;
 unsigned int contador_timer = 0;
-# 58 "main.c"
+# 60 "main.c"
+volatile unsigned int contador_tempo = 0;
+volatile unsigned char motor_ativo = 0;
+
+
 void Setup(void);
 unsigned char Leitura_AD(unsigned char entrada_Ra);
 void Controle_Inteligente(void);
 void Controle_Silo(void);
+void MotorDir_Parar(void);
+void MotorEsq_Parar(void);
+
+void __attribute__((picinterrupt(("")))) isr(void)
+{
+
+    if (INTF)
+    {
+        if(v_peso > 51)
+        {
+            PORTDbits.RD4 = 1;
+            motor_ativo = 1;
+            contador_tempo = 0;
+
+
+            TMR1H = 0x0B;
+            TMR1L = 0xDC;
+            TMR1ON = 1;
+
+        }
+
+            INTF = 0;
+    }
+
+
+    if (TMR1IF)
+    {
+        TMR1IF = 0;
+
+
+        TMR1H = 0x0B;
+        TMR1L = 0xDC;
+
+        if (motor_ativo)
+        {
+            contador_tempo++;
+
+
+            if (contador_tempo >= 100)
+            {
+                PORTDbits.RD4 = 0;
+                motor_ativo = 0;
+                TMR1ON = 0;
+                contador_tempo = 0;
+            }
+        }
+    }
+}
 
 void main(void) {
     Setup();
@@ -2208,7 +2260,7 @@ void main(void) {
 
 
         timer_dht++;
-        if (timer_dht > 50) {
+        if (timer_dht > 10) {
             DHT_Ler_Dados();
             v_temperatura = dht_temperatura;
             v_umidade = dht_umidade;
@@ -2220,7 +2272,20 @@ void main(void) {
 
 
         Controle_Inteligente();
-        Controle_Silo();
+
+        if(v_peso < 51)
+        {
+            PORTDbits.RD6 = 0;
+            Lcd_Clear();
+            Lcd_Set_Cursor(1,1);
+            Lcd_Write_String("SEM COMIDA SUFICIENTE");
+            _delay((unsigned long)((1000)*(4000000/4000.0)));
+
+
+        }
+        else{
+            PORTDbits.RD6 = 1;
+        }
 
         _delay((unsigned long)((10)*(4000000/4000.0)));
     };
@@ -2237,6 +2302,17 @@ void Setup(void)
     TRISD = 0b00000000;
 
     OPTION_REGbits.nRBPU = 0;
+
+    OPTION_REGbits.INTEDG = 0;
+    INTE = 1;
+
+    T1CONbits.T1CKPS1 = 1;
+    T1CONbits.T1CKPS0 = 1;
+    T1CONbits.TMR1CS = 0;
+    TMR1IE = 1;
+    PEIE = 1;
+
+    GIE = 1;
 
 
 
@@ -2260,7 +2336,7 @@ void Setup(void)
     INTCONbits.INTE = 1;
     INTCONbits.T0IE = 1;
     OPTION_REGbits.INTEDG = 0;
-# 148 "main.c"
+# 226 "main.c"
 }
 
 
@@ -2301,42 +2377,42 @@ unsigned char Leitura_AD(unsigned char entrada_Ra) {
 
 
 
-void MotorEsq_Abrir()
+void MotorEsq_Abrir(void)
 {
     PORTDbits.RD1 = 1;
     _delay((unsigned long)((20)*(4000000/4000.0)));
     PORTDbits.RD0 = 0;
 }
 
-void MotorEsq_Fechar()
+void MotorEsq_Fechar(void)
 {
     PORTDbits.RD0 = 1;
     _delay((unsigned long)((20)*(4000000/4000.0)));
     PORTDbits.RD1 = 0;
 }
 
-void MotorEsq_Parar()
+void MotorEsq_Parar(void)
 {
     PORTDbits.RD0 = 1;
     _delay((unsigned long)((50)*(4000000/4000000.0)));
     PORTDbits.RD1 = 1;
 }
 
-void MotorDir_Abrir()
+void MotorDir_Abrir(void)
 {
     PORTDbits.RD3 = 1;
     _delay((unsigned long)((20)*(4000000/4000.0)));
     PORTDbits.RD2 = 0;
 }
 
-void MotorDir_Fechar()
+void MotorDir_Fechar(void)
 {
     PORTDbits.RD2 = 1;
     _delay((unsigned long)((20)*(4000000/4000.0)));
     PORTDbits.RD3 = 0;
 }
 
-void MotorDir_Parar()
+void MotorDir_Parar(void)
 {
     PORTDbits.RD2 = 1;
     _delay((unsigned long)((50)*(4000000/4000000.0)));
@@ -2411,18 +2487,5 @@ void Controle_Inteligente(void) {
         PORTDbits.RD5 = 0;
         MotorEsq_Parar();
         MotorDir_Parar();
-    }
-}
-void Controle_Silo(void)
-{
-
-
-
-    if (v_peso < 51) {
-        PORTDbits.RD4 = 1;
-        PORTDbits.RD6 = 0;
-    } else {
-        PORTDbits.RD4 = 0;
-        PORTDbits.RD6 = 1;
     }
 }
