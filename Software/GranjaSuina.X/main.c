@@ -8,6 +8,7 @@
 #include <xc.h>          //***inclus?o da biblioteca do compilador
 #include <pic16f877a.h>  //***inclus?o da biblioteca do chip espec?fico
 #include <stdio.h>       //***inclus?o da biblioteca standard padr?o "C"
+#include "dht_granja.h"
 
 #pragma config FOSC = HS        // Oscillator Selection bits (HS oscillator)
 #pragma config WDTE = ON       // Watchdog Timer Enable bit (WDT disabled)
@@ -41,89 +42,106 @@
 
 
 unsigned char v_gas = 0, v_peso = 0, v_ventoEsq = 0, v_ventoDir = 0;
-unsigned char v_temperatura = 0, v_umidade =0; //char guarda um numero de 0 a 255
+unsigned char v_temperatura = 24, v_umidade =0; //char guarda um numero de 0 a 255
 unsigned int contador_timer = 0;
 
+// 153 = 60% (Gás perigoso)
+// 100 = Aprox 20°C (Frio)
+// 150 = Aprox 30°C (Quente)
+#define LIMITE_GAS 153      
+#define TEMP_FRIO  20
+#define TEMP_QUENTE 28
+#define VENTO_FORTE 76
+#define LIMITE_PESO_BAIXO 51 // ~20% do silo
 
 //cabecalho
 void Setup(void);
 unsigned char Leitura_AD(unsigned char entrada_Ra);
-void ControleCortinas(void);
+void Controle_Inteligente(void);
+void Controle_Silo(void);
 
 void main(void) {
     Setup();  
             
     //leitura dos sensores
     //transforma voltagem (0V a 5V) em um número inteiro (0 a 1023).
- 
+    unsigned int timer_dht = 0;
     
     //loop principal
-    while(1)
-    {
-        
+    while(1) {
+        CLRWDT();
+
+        // 1. Leitura Analógica
         v_gas = Leitura_AD(0);
         v_peso = Leitura_AD(1);
         v_ventoEsq = Leitura_AD(2);
         v_ventoDir = Leitura_AD(3);
-        
-        //leitura DHT
-        /*if (contador_timer > 500) { // Exemplo de uso do Timer
-             Ler_DHT22(); 
-             contador_timer = 0;
-        }*/
-        
-        ControleCortinas();
 
+        // 2. Leitura DHT (Temporizada)
+        timer_dht++;
+        if (timer_dht > 50) {
+            DHT_Ler_Dados();
+            v_temperatura = dht_temperatura;
+            v_umidade = dht_umidade;
+            timer_dht = 0;
+            
+            // Debug visual: Se quiser testar sem DHT, descomente abaixo:
+            // v_temperatura = 125; 
+        }
 
-/*TESTE
-        abreCortinaEsq = 1;
-        fechaCortinaEsq = 0;
-        abreCortinaDir = 1;
-        fechaCortinaDir = 0;
-        motorAlim = 1;
-        motorExaust = 1;
-        alertaComida = 0; //lampada com logica invertidda
-*/
+        // 3. Controles
+        Controle_Inteligente();
+        Controle_Silo();
         
-        CLRWDT(); 
+        __delay_ms(10); // Estabilidade do loop
     };
-
-    
-  
+     
 
     return;
 }
 
 void Setup(void)
-{
-    OPTION_REG = 0b11111111; //ativa resistores pull-up
-    TRISD = 0b00000000;
+{  
     TRISA = 0b11111111;
-    TRISB = 0b01000000;
+    TRISB = 0b00000011; // RB0 e RB1 Entrada (DHT/Int), Resto Saída (LCD)
+    TRISD = 0b00000000; // Tudo Saída (Motores)
+    OPTION_REGbits.nRBPU = 0; // Pull-ups ativos (bom para botões)
     
-    ADCON0 = 0b01000001;
-    ADCON1 = 0b10000000;
     
-    INTCONbits.GIE = 1;  // interrupcao global
-    INTCONbits.INTE = 1; // interrupcao externa rb0
-    INTCONbits.T0IE = 1; // interrupcao timer 0
-    OPTION_REGbits.INTEDG = 0; //interrupcao borda descida
+    // ------------USAR PARA TESTE-------------
+    PORTD = 0b11001111;//tudo desligado 
     
-    //entradas analogicas
-    ADCON1bits.PCFG3 = 0;
-    ADCON1bits.PCFG2 = 0;
-    ADCON1bits.PCFG1 = 1;
-    ADCON1bits.PCFG0 = 0;
-   
-   // Modo 8 bits
-    ADCON1bits.ADFM = 0; 
-   
-   
-   // Clock de conversão
-   ADCON0bits.ADCS1 = 0; 
-   ADCON0bits.ADCS0 = 1; //mais estavel
-   
-   ADCON0bits.ADON = 1;     
+
+    ADCON0 = 0b01000001; 
+
+    // ADCON1: 
+    // Bit 7 (ADFM) = 0 -> Justificativa ESQUERDA (Para ler 0-255 no ADRESH)
+    // Bits 3-0 (PCFG) = 0000 -> Configura TODOS (AN0 a AN7) como ANALÓGICOS
+    // Isso garante que RA0, RA1, RA2 e RA3 sejam analógicos.
+    ADCON1 = 0b00000000; 
+    
+    // Desliga comparadores (importante no 877A)
+    CMCON = 0x07;
+    
+    
+    //Interrupções
+    INTCONbits.GIE = 1;  
+    INTCONbits.INTE = 1; 
+    INTCONbits.T0IE = 1; 
+    OPTION_REGbits.INTEDG = 0; 
+    
+    
+/*TESTE
+        abreCortinaEsq = 1; //desligado -> logica inv
+        fechaCortinaEsq = 0;//ligado
+        abreCortinaDir = 1;//desl
+        fechaCortinaDir = 0;//ligado
+ *       motorAlim = 1; / ligado
+        motorExaust = 1;//ligado
+        alertaComida = 0; //lampada com logica invertidda
+*/
+    
+  
 }
 
 
@@ -161,26 +179,122 @@ unsigned char Leitura_AD(unsigned char entrada_Ra) {
     return ADRESH; 
 }
 
-void ControleCortinas(void)
-{
-    if(v_ventoEsq > 76 || v_ventoDir > 76)
-    {
-        if(v_ventoEsq > v_ventoDir)
-        {
-            fechaCortinaEsq = 1;
-            abreCortinaDir = 1;
-            __delay_ms(10);
-            fechaCortinaEsq = 0;
-            abreCortinaDir = 0;
-        }
-        else{
-            abreCortinaEsq = 1;
-            fechaCortinaDir = 1;
-            __delay_ms(10);
-            abreCortinaEsq = 0;
-            fechaCortinaDir = 0;
-
-        }
-    }
+//abre pra direita
+//fecha ora esquerda
+//lógica invertida-->1 desliga, 0 liga
+void MotorEsq_Abrir()
+{ 
+    fechaCortinaEsq = 1; // Garante que FECHAR está DESLIGADO
+    __delay_ms(20);      // Tempo morto para evitar curto
+    abreCortinaEsq = 0;  // LIGA o ABRIR (Nível Baixo)
 }
 
+void MotorEsq_Fechar()
+{
+    abreCortinaEsq = 1;  // Garante que ABRIR está DESLIGADO
+    __delay_ms(20);      
+    fechaCortinaEsq = 0; // LIGA o FECHAR (Nível Baixo)
+}
+
+void MotorEsq_Parar()
+{
+    abreCortinaEsq = 1;  // Desliga
+    __delay_us(50);
+    fechaCortinaEsq = 1; // Desliga
+}
+
+void MotorDir_Abrir()
+{ 
+    fechaCortinaDir = 1; // Desliga Fecha
+    __delay_ms(20);
+    abreCortinaDir = 0;  // Liga Abre
+}
+
+void MotorDir_Fechar()
+{
+    abreCortinaDir = 1;  // Desliga Abre
+    __delay_ms(20);
+    fechaCortinaDir = 0; // Liga Fecha
+}
+
+void MotorDir_Parar()
+{
+    abreCortinaDir = 1;  // Desliga
+    __delay_us(50);
+    fechaCortinaDir = 1; // Desliga
+}
+// --- LÓGICA PRINCIPAL ---
+void Controle_Inteligente(void) {
+    
+    // 1. PRIORIDADE MÁXIMA: GÁS TÓXICO
+    if (v_gas > LIMITE_GAS) {
+        // PERIGO! Liga exaustor no máximo independente da temperatura
+        motorExaust = 1; 
+        
+        // Se estiver FRIO, mantém cortinas fechadas para não congelar os animais
+        // O exaustor fará a troca de ar forçada.
+        if (v_temperatura < TEMP_FRIO) {
+            MotorEsq_Fechar();
+            MotorDir_Fechar();
+        } 
+        // Se NÃO estiver frio, abre tudo para ajudar a limpar o gás rápido
+        else {
+            MotorEsq_Abrir();
+            MotorDir_Abrir();
+        }
+        return; // SAI DA FUNÇÃO AQUI. Não executa o resto (Gás é prioridade).
+    }
+
+    // 2. PRIORIDADE MÉDIA: TEMPERATURA
+    // Se não tem gás, verificamos o conforto térmico
+    
+    // CENÁRIO: CALOR
+    if (v_temperatura > TEMP_QUENTE) {
+        motorExaust = 1; // Ajuda a tirar calor
+        
+        // AQUI ENTRA O VENTO (Túnel de Vento para resfriar)
+        if (v_ventoEsq > VENTO_FORTE && v_ventoEsq > (v_ventoDir + 20)) {
+            // Vento vem da Esquerda: Fecha Esq (Proteção), Abre Dir (Sucção)
+            MotorEsq_Fechar();
+            MotorDir_Abrir();
+        }
+        else if (v_ventoDir > VENTO_FORTE && v_ventoDir > (v_ventoEsq + 20)) {
+            // Vento vem da Direita: Fecha Dir (Proteção), Abre Esq (Sucção)
+            MotorDir_Fechar();
+            MotorEsq_Abrir();
+        }
+        else {
+            // Sem vento forte ou vento igual: Abre tudo para ventilar
+            MotorEsq_Abrir();
+            MotorDir_Abrir();
+        }
+    }
+    
+    // CENÁRIO: FRIO
+    else if (v_temperatura < TEMP_FRIO) {
+        motorExaust = 0; // Desliga ventilador
+        // Fecha tudo para manter calor
+        MotorEsq_Fechar();
+        MotorDir_Fechar();
+    }
+    
+    // CENÁRIO: TEMPERATURA IDEAL (Nem frio, nem calor)
+    else {
+        motorExaust = 0;
+        MotorEsq_Parar(); // Para motores onde estão
+        MotorDir_Parar();
+    }
+}
+void Controle_Silo(void)
+{
+    // MotorAlim: Lógica Normal (1=Liga)
+    //  Lógica Invertida (0=Liga)
+    
+    if (v_peso < LIMITE_PESO_BAIXO) {
+        motorAlim = 1;    // Liga Motor
+        alertaComida = 0; // Liga Alerta (0V)
+    } else {
+        motorAlim = 0;    // Desliga Motor
+        alertaComida = 1; // Desliga Alerta (5V)
+    }
+}

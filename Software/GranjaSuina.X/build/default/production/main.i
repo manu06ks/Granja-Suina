@@ -1979,6 +1979,82 @@ char *ctermid(char *);
 
 char *tempnam(const char *, const char *);
 # 11 "main.c" 2
+# 1 "./dht_granja.h" 1
+# 22 "./dht_granja.h"
+unsigned char dht_temperatura = 0;
+unsigned char dht_umidade = 0;
+
+
+
+void DHT_Start_Signal(void) {
+    TRISBbits.TRISB1 = 0;
+    PORTBbits.RB1 = 0;
+    _delay((unsigned long)((18)*(4000000/4000.0)));
+    PORTBbits.RB1 = 1;
+    _delay((unsigned long)((30)*(4000000/4000000.0)));
+    TRISBbits.TRISB1 = 1;
+}
+
+unsigned char DHT_Check_Response(void) {
+    _delay((unsigned long)((40)*(4000000/4000000.0)));
+    if (PORTBbits.RB1 == 0) {
+        _delay((unsigned long)((80)*(4000000/4000000.0)));
+        if (PORTBbits.RB1 == 1) {
+            _delay((unsigned long)((40)*(4000000/4000000.0)));
+            return 1;
+        }
+    }
+    return 0;
+}
+
+unsigned char DHT_Read_Byte(void) {
+    unsigned char i, resultado = 0;
+    for (i = 0; i < 8; i++) {
+        while(PORTBbits.RB1 == 0);
+
+        _delay((unsigned long)((30)*(4000000/4000000.0)));
+
+        if (PORTBbits.RB1 == 1) {
+
+            resultado = (unsigned char)((resultado << 1) | 1);
+            while(PORTBbits.RB1 == 1);
+        } else {
+
+            resultado = (unsigned char)(resultado << 1);
+        }
+    }
+    return resultado;
+}
+
+
+void DHT_Ler_Dados(void) {
+    unsigned char check;
+    unsigned char rh_int, rh_dec, temp_int, temp_dec, checksum;
+    unsigned int temp_completa;
+
+    DHT_Start_Signal();
+    check = DHT_Check_Response();
+
+    if (check == 1) {
+        rh_int = DHT_Read_Byte();
+        rh_dec = DHT_Read_Byte();
+        temp_int = DHT_Read_Byte();
+        temp_dec = DHT_Read_Byte();
+        checksum = DHT_Read_Byte();
+
+        if (checksum == ((rh_int + rh_dec + temp_int + temp_dec) & 0xFF)) {
+
+
+            temp_completa = (unsigned int)((temp_int << 8) | temp_dec);
+
+            if (temp_completa & 0x8000) temp_completa &= 0x7FFF;
+
+            dht_temperatura = (unsigned char)(temp_completa / 10);
+            dht_umidade = rh_int;
+        }
+    }
+}
+# 12 "main.c" 2
 
 #pragma config FOSC = HS
 #pragma config WDTE = ON
@@ -1988,27 +2064,27 @@ char *tempnam(const char *, const char *);
 #pragma config CPD = OFF
 #pragma config WRT = OFF
 #pragma config CP = OFF
-# 43 "main.c"
+# 44 "main.c"
 unsigned char v_gas = 0, v_peso = 0, v_ventoEsq = 0, v_ventoDir = 0;
-unsigned char v_temperatura = 0, v_umidade =0;
+unsigned char v_temperatura = 24, v_umidade =0;
 unsigned int contador_timer = 0;
-
-
-
+# 58 "main.c"
 void Setup(void);
 unsigned char Leitura_AD(unsigned char entrada_Ra);
-void ControleCortinas(void);
+void Controle_Inteligente(void);
+void Controle_Silo(void);
 
 void main(void) {
     Setup();
 
 
 
+    unsigned int timer_dht = 0;
 
 
+    while(1) {
+        __asm("clrwdt");
 
-    while(1)
-    {
 
         v_gas = Leitura_AD(0);
         v_peso = Leitura_AD(1);
@@ -2016,17 +2092,23 @@ void main(void) {
         v_ventoDir = Leitura_AD(3);
 
 
+        timer_dht++;
+        if (timer_dht > 50) {
+            DHT_Ler_Dados();
+            v_temperatura = dht_temperatura;
+            v_umidade = dht_umidade;
+            timer_dht = 0;
 
 
 
+        }
 
 
-        ControleCortinas();
-# 88 "main.c"
-        __asm("clrwdt");
+        Controle_Inteligente();
+        Controle_Silo();
+
+        _delay((unsigned long)((10)*(4000000/4000.0)));
     };
-
-
 
 
     return;
@@ -2034,34 +2116,34 @@ void main(void) {
 
 void Setup(void)
 {
-    OPTION_REG = 0b11111111;
-    TRISD = 0b00000000;
     TRISA = 0b11111111;
-    TRISB = 0b01000000;
+    TRISB = 0b00000011;
+    TRISD = 0b00000000;
+    OPTION_REGbits.nRBPU = 0;
+
+
+
+    PORTD = 0b11001111;
+
 
     ADCON0 = 0b01000001;
-    ADCON1 = 0b10000000;
+
+
+
+
+
+    ADCON1 = 0b00000000;
+
+
+    CMCON = 0x07;
+
+
 
     INTCONbits.GIE = 1;
     INTCONbits.INTE = 1;
     INTCONbits.T0IE = 1;
     OPTION_REGbits.INTEDG = 0;
-
-
-    ADCON1bits.PCFG3 = 0;
-    ADCON1bits.PCFG2 = 0;
-    ADCON1bits.PCFG1 = 1;
-    ADCON1bits.PCFG0 = 0;
-
-
-    ADCON1bits.ADFM = 0;
-
-
-
-   ADCON0bits.ADCS1 = 0;
-   ADCON0bits.ADCS0 = 1;
-
-   ADCON0bits.ADON = 1;
+# 145 "main.c"
 }
 
 
@@ -2099,25 +2181,122 @@ unsigned char Leitura_AD(unsigned char entrada_Ra) {
     return ADRESH;
 }
 
-void ControleCortinas(void)
-{
-    if(v_ventoEsq > 76 || v_ventoDir > 76)
-    {
-        if(v_ventoEsq > v_ventoDir)
-        {
-            PORTDbits.RD1 = 1;
-            PORTDbits.RD2 = 1;
-            _delay((unsigned long)((10)*(4000000/4000.0)));
-            PORTDbits.RD1 = 0;
-            PORTDbits.RD2 = 0;
-        }
-        else{
-            PORTDbits.RD0 = 1;
-            PORTDbits.RD3 = 1;
-            _delay((unsigned long)((10)*(4000000/4000.0)));
-            PORTDbits.RD0 = 0;
-            PORTDbits.RD3 = 0;
 
+
+
+void MotorEsq_Abrir()
+{
+    PORTDbits.RD1 = 1;
+    _delay((unsigned long)((20)*(4000000/4000.0)));
+    PORTDbits.RD0 = 0;
+}
+
+void MotorEsq_Fechar()
+{
+    PORTDbits.RD0 = 1;
+    _delay((unsigned long)((20)*(4000000/4000.0)));
+    PORTDbits.RD1 = 0;
+}
+
+void MotorEsq_Parar()
+{
+    PORTDbits.RD0 = 1;
+    _delay((unsigned long)((50)*(4000000/4000000.0)));
+    PORTDbits.RD1 = 1;
+}
+
+void MotorDir_Abrir()
+{
+    PORTDbits.RD3 = 1;
+    _delay((unsigned long)((20)*(4000000/4000.0)));
+    PORTDbits.RD2 = 0;
+}
+
+void MotorDir_Fechar()
+{
+    PORTDbits.RD2 = 1;
+    _delay((unsigned long)((20)*(4000000/4000.0)));
+    PORTDbits.RD3 = 0;
+}
+
+void MotorDir_Parar()
+{
+    PORTDbits.RD2 = 1;
+    _delay((unsigned long)((50)*(4000000/4000000.0)));
+    PORTDbits.RD3 = 1;
+}
+
+void Controle_Inteligente(void) {
+
+
+    if (v_gas > 153) {
+
+        PORTDbits.RD5 = 1;
+
+
+
+        if (v_temperatura < 20) {
+            MotorEsq_Fechar();
+            MotorDir_Fechar();
         }
+
+        else {
+            MotorEsq_Abrir();
+            MotorDir_Abrir();
+        }
+        return;
+    }
+
+
+
+
+
+    if (v_temperatura > 28) {
+        PORTDbits.RD5 = 1;
+
+
+        if (v_ventoEsq > 76 && v_ventoEsq > (v_ventoDir + 20)) {
+
+            MotorEsq_Fechar();
+            MotorDir_Abrir();
+        }
+        else if (v_ventoDir > 76 && v_ventoDir > (v_ventoEsq + 20)) {
+
+            MotorDir_Fechar();
+            MotorEsq_Abrir();
+        }
+        else {
+
+            MotorEsq_Abrir();
+            MotorDir_Abrir();
+        }
+    }
+
+
+    else if (v_temperatura < 20) {
+        PORTDbits.RD5 = 0;
+
+        MotorEsq_Fechar();
+        MotorDir_Fechar();
+    }
+
+
+    else {
+        PORTDbits.RD5 = 0;
+        MotorEsq_Parar();
+        MotorDir_Parar();
+    }
+}
+void Controle_Silo(void)
+{
+
+
+
+    if (v_peso < 51) {
+        PORTDbits.RD4 = 1;
+        PORTDbits.RD6 = 0;
+    } else {
+        PORTDbits.RD4 = 0;
+        PORTDbits.RD6 = 1;
     }
 }

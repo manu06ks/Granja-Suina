@@ -1,817 +1,2224 @@
 
 
 Microchip MPLAB XC8 Assembler V3.10 build 20250813170317 
-                                                                                               Sat Nov 29 11:14:04 2025
+                                                                                               Sun Nov 30 22:03:28 2025
 
 Microchip MPLAB XC8 C Compiler v3.10 (Free license) build 20250813170317 Og1 
      1                           	processor	16F877A
      2                           	pagewidth 120
      3                           	opt	flic
-     4                           	psect	nvCOMMON,global,class=COMMON,space=1,delta=1,noexec
-     5                           	psect	cinit,global,class=CODE,space=0,merge=1,delta=2
-     6                           	psect	bssCOMMON,global,class=COMMON,space=1,delta=1,noexec
-     7                           	psect	cstackCOMMON,global,class=COMMON,space=1,delta=1,noexec
-     8                           	psect	maintext,global,class=CODE,space=0,split=1,delta=2
-     9                           	psect	text1,local,class=CODE,space=0,merge=1,delta=2
-    10                           	psect	text2,local,class=CODE,space=0,merge=1,delta=2
-    11                           	psect	text3,local,class=CODE,space=0,merge=1,delta=2
-    12                           	psect	config,global,abs,ovrld,class=CONFIG,space=4,delta=2,noexec
-    13                           	dabs	1,0x7E,2
-    14     0000                     
-    15                           ; Version 2.20
-    16                           ; Generated 12/02/2020 GMT
-    17                           ; 
-    18                           ; Copyright © 2020, Microchip Technology Inc. and its subsidiaries ("Microchip")
-    19                           ; All rights reserved.
-    20                           ; 
-    21                           ; This software is developed by Microchip Technology Inc. and its subsidiaries ("Microch
+     4                           	psect	idataCOMMON,global,class=CODE,space=0,delta=2,noexec
+     5                           	psect	nvCOMMON,global,class=COMMON,space=1,delta=1,noexec
+     6                           	psect	nvBANK0,global,class=BANK0,space=1,delta=1,noexec
+     7                           	psect	cinit,global,class=CODE,space=0,merge=1,delta=2
+     8                           	psect	bssCOMMON,global,class=COMMON,space=1,delta=1,noexec
+     9                           	psect	dataCOMMON,global,class=COMMON,space=1,delta=1,noexec
+    10                           	psect	bssBANK0,global,class=BANK0,space=1,delta=1,noexec
+    11                           	psect	cstackCOMMON,global,class=COMMON,space=1,delta=1,noexec
+    12                           	psect	cstackBANK0,global,class=BANK0,space=1,delta=1,noexec
+    13                           	psect	maintext,global,class=CODE,space=0,split=1,delta=2
+    14                           	psect	text1,local,class=CODE,space=0,merge=1,delta=2
+    15                           	psect	text2,local,class=CODE,space=0,merge=1,delta=2
+    16                           	psect	text3,local,class=CODE,space=0,merge=1,delta=2
+    17                           	psect	text4,local,class=CODE,space=0,merge=1,delta=2,group=1
+    18                           	psect	text5,local,class=CODE,space=0,merge=1,delta=2
+    19                           	psect	text6,local,class=CODE,space=0,merge=1,delta=2
+    20                           	psect	text7,local,class=CODE,space=0,merge=1,delta=2
+    21                           	psect	text8,local,class=CODE,space=0,merge=1,delta=2
+    22                           	psect	text9,local,class=CODE,space=0,merge=1,delta=2
+    23                           	psect	text10,local,class=CODE,space=0,merge=1,delta=2
+    24                           	psect	text11,local,class=CODE,space=0,merge=1,delta=2
+    25                           	psect	text12,local,class=CODE,space=0,merge=1,delta=2
+    26                           	psect	text13,local,class=CODE,space=0,merge=1,delta=2
+    27                           	psect	text14,local,class=CODE,space=0,merge=1,delta=2
+    28                           	psect	text15,local,class=CODE,space=0,merge=1,delta=2
+    29                           	psect	config,global,abs,ovrld,class=CONFIG,space=4,delta=2,noexec
+    30                           	dabs	1,0x7E,2
+    31     0000                     
+    32                           ; Version 2.20
+    33                           ; Generated 12/02/2020 GMT
+    34                           ; 
+    35                           ; Copyright © 2020, Microchip Technology Inc. and its subsidiaries ("Microchip")
+    36                           ; All rights reserved.
+    37                           ; 
+    38                           ; This software is developed by Microchip Technology Inc. and its subsidiaries ("Microch
       +                          ip").
-    22                           ; 
-    23                           ; Redistribution and use in source and binary forms, with or without modification, are
-    24                           ; permitted provided that the following conditions are met:
-    25                           ; 
-    26                           ;     1. Redistributions of source code must retain the above copyright notice, this lis
+    39                           ; 
+    40                           ; Redistribution and use in source and binary forms, with or without modification, are
+    41                           ; permitted provided that the following conditions are met:
+    42                           ; 
+    43                           ;     1. Redistributions of source code must retain the above copyright notice, this lis
       +                          t of
-    27                           ;        conditions and the following disclaimer.
-    28                           ; 
-    29                           ;     2. Redistributions in binary form must reproduce the above copyright notice, this 
-      +                          list
-    30                           ;        of conditions and the following disclaimer in the documentation and/or other
-    31                           ;        materials provided with the distribution.
-    32                           ; 
-    33                           ;     3. Microchip's name may not be used to endorse or promote products derived from th
-      +                          is
-    34                           ;        software without specific prior written permission.
-    35                           ; 
-    36                           ; THIS SOFTWARE IS PROVIDED BY MICROCHIP "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES,
-    37                           ; INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS F
-      +                          OR
-    38                           ; PURPOSE ARE DISCLAIMED.  IN NO EVENT SHALL MICROCHIP BE LIABLE FOR ANY DIRECT, INDIREC
-      +                          T,
-    39                           ; INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING BUT NOT LIMITED TO
-    40                           ; PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA OR PROFITS; OR BUSINESS
-    41                           ; INTERRUPTION) HOWSOEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, ST
-      +                          RICT
-    42                           ; LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE U
-      +                          SE OF
-    43                           ; THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
-    44                           ; 
+    44                           ;        conditions and the following disclaimer.
     45                           ; 
-    46                           ; Code-generator required, PIC16F877A Definitions
-    47                           ; 
-    48                           ; SFR Addresses
-    49     0004                     fsr             equ	4
-    50     0004                     fsr0            equ	4
-    51     0000                     indf            equ	0
-    52     0000                     indf0           equ	0
-    53     0002                     pc              equ	2
-    54     0002                     pcl             equ	2
-    55     000A                     pclath          equ	10
-    56     0003                     status          equ	3
-    57     0000                     INDF            equ	0	;# 
-    58     0001                     TMR0            equ	1	;# 
-    59     0002                     PCL             equ	2	;# 
-    60     0003                     STATUS          equ	3	;# 
-    61     0004                     FSR             equ	4	;# 
-    62     0005                     PORTA           equ	5	;# 
-    63     0006                     PORTB           equ	6	;# 
-    64     0007                     PORTC           equ	7	;# 
-    65     0008                     PORTD           equ	8	;# 
-    66     0009                     PORTE           equ	9	;# 
-    67     000A                     PCLATH          equ	10	;# 
-    68     000B                     INTCON          equ	11	;# 
-    69     000C                     PIR1            equ	12	;# 
-    70     000D                     PIR2            equ	13	;# 
-    71     000E                     TMR1            equ	14	;# 
-    72     000E                     TMR1L           equ	14	;# 
-    73     000F                     TMR1H           equ	15	;# 
-    74     0010                     T1CON           equ	16	;# 
-    75     0011                     TMR2            equ	17	;# 
-    76     0012                     T2CON           equ	18	;# 
-    77     0013                     SSPBUF          equ	19	;# 
-    78     0014                     SSPCON          equ	20	;# 
-    79     0015                     CCPR1           equ	21	;# 
-    80     0015                     CCPR1L          equ	21	;# 
-    81     0016                     CCPR1H          equ	22	;# 
-    82     0017                     CCP1CON         equ	23	;# 
-    83     0018                     RCSTA           equ	24	;# 
-    84     0019                     TXREG           equ	25	;# 
-    85     001A                     RCREG           equ	26	;# 
-    86     001B                     CCPR2           equ	27	;# 
-    87     001B                     CCPR2L          equ	27	;# 
-    88     001C                     CCPR2H          equ	28	;# 
-    89     001D                     CCP2CON         equ	29	;# 
-    90     001E                     ADRESH          equ	30	;# 
-    91     001F                     ADCON0          equ	31	;# 
-    92     0081                     OPTION_REG      equ	129	;# 
-    93     0085                     TRISA           equ	133	;# 
-    94     0086                     TRISB           equ	134	;# 
-    95     0087                     TRISC           equ	135	;# 
-    96     0088                     TRISD           equ	136	;# 
-    97     0089                     TRISE           equ	137	;# 
-    98     008C                     PIE1            equ	140	;# 
-    99     008D                     PIE2            equ	141	;# 
-   100     008E                     PCON            equ	142	;# 
-   101     0091                     SSPCON2         equ	145	;# 
-   102     0092                     PR2             equ	146	;# 
-   103     0093                     SSPADD          equ	147	;# 
-   104     0094                     SSPSTAT         equ	148	;# 
-   105     0098                     TXSTA           equ	152	;# 
-   106     0099                     SPBRG           equ	153	;# 
-   107     009C                     CMCON           equ	156	;# 
-   108     009D                     CVRCON          equ	157	;# 
-   109     009E                     ADRESL          equ	158	;# 
-   110     009F                     ADCON1          equ	159	;# 
-   111     010C                     EEDATA          equ	268	;# 
-   112     010D                     EEADR           equ	269	;# 
-   113     010E                     EEDATH          equ	270	;# 
-   114     010F                     EEADRH          equ	271	;# 
-   115     018C                     EECON1          equ	396	;# 
-   116     018D                     EECON2          equ	397	;# 
-   117     0000                     INDF            equ	0	;# 
-   118     0001                     TMR0            equ	1	;# 
-   119     0002                     PCL             equ	2	;# 
-   120     0003                     STATUS          equ	3	;# 
-   121     0004                     FSR             equ	4	;# 
-   122     0005                     PORTA           equ	5	;# 
-   123     0006                     PORTB           equ	6	;# 
-   124     0007                     PORTC           equ	7	;# 
-   125     0008                     PORTD           equ	8	;# 
-   126     0009                     PORTE           equ	9	;# 
-   127     000A                     PCLATH          equ	10	;# 
-   128     000B                     INTCON          equ	11	;# 
-   129     000C                     PIR1            equ	12	;# 
-   130     000D                     PIR2            equ	13	;# 
-   131     000E                     TMR1            equ	14	;# 
-   132     000E                     TMR1L           equ	14	;# 
-   133     000F                     TMR1H           equ	15	;# 
-   134     0010                     T1CON           equ	16	;# 
-   135     0011                     TMR2            equ	17	;# 
-   136     0012                     T2CON           equ	18	;# 
-   137     0013                     SSPBUF          equ	19	;# 
-   138     0014                     SSPCON          equ	20	;# 
-   139     0015                     CCPR1           equ	21	;# 
-   140     0015                     CCPR1L          equ	21	;# 
-   141     0016                     CCPR1H          equ	22	;# 
-   142     0017                     CCP1CON         equ	23	;# 
-   143     0018                     RCSTA           equ	24	;# 
-   144     0019                     TXREG           equ	25	;# 
-   145     001A                     RCREG           equ	26	;# 
-   146     001B                     CCPR2           equ	27	;# 
-   147     001B                     CCPR2L          equ	27	;# 
-   148     001C                     CCPR2H          equ	28	;# 
-   149     001D                     CCP2CON         equ	29	;# 
-   150     001E                     ADRESH          equ	30	;# 
-   151     001F                     ADCON0          equ	31	;# 
-   152     0081                     OPTION_REG      equ	129	;# 
-   153     0085                     TRISA           equ	133	;# 
-   154     0086                     TRISB           equ	134	;# 
-   155     0087                     TRISC           equ	135	;# 
-   156     0088                     TRISD           equ	136	;# 
-   157     0089                     TRISE           equ	137	;# 
-   158     008C                     PIE1            equ	140	;# 
-   159     008D                     PIE2            equ	141	;# 
-   160     008E                     PCON            equ	142	;# 
-   161     0091                     SSPCON2         equ	145	;# 
-   162     0092                     PR2             equ	146	;# 
-   163     0093                     SSPADD          equ	147	;# 
-   164     0094                     SSPSTAT         equ	148	;# 
-   165     0098                     TXSTA           equ	152	;# 
-   166     0099                     SPBRG           equ	153	;# 
-   167     009C                     CMCON           equ	156	;# 
-   168     009D                     CVRCON          equ	157	;# 
-   169     009E                     ADRESL          equ	158	;# 
-   170     009F                     ADCON1          equ	159	;# 
-   171     010C                     EEDATA          equ	268	;# 
-   172     010D                     EEADR           equ	269	;# 
-   173     010E                     EEDATH          equ	270	;# 
-   174     010F                     EEADRH          equ	271	;# 
-   175     018C                     EECON1          equ	396	;# 
-   176     018D                     EECON2          equ	397	;# 
-   177                           
-   178                           	psect	nvCOMMON
-   179     0070                     __pnvCOMMON:
-   180     0070                     _v_ventoDir:
-   181     0070                     	ds	1
-   182     0071                     _v_ventoEsq:
-   183     0071                     	ds	1
-   184     0072                     _v_peso:
-   185     0072                     	ds	1
-   186     0073                     _v_gas:
-   187     0073                     	ds	1
-   188     0008                     _PORTDbits      set	8
-   189     001E                     _ADRESH         set	30
-   190     001F                     _ADCON0bits     set	31
-   191     000B                     _INTCONbits     set	11
-   192     001F                     _ADCON0         set	31
-   193     009F                     _ADCON1bits     set	159
-   194     0081                     _OPTION_REGbits set	129
-   195     009F                     _ADCON1         set	159
-   196     0086                     _TRISB          set	134
-   197     0085                     _TRISA          set	133
-   198     0088                     _TRISD          set	136
-   199     0081                     _OPTION_REG     set	129
+    46                           ;     2. Redistributions in binary form must reproduce the above copyright notice, this 
+      +                          list
+    47                           ;        of conditions and the following disclaimer in the documentation and/or other
+    48                           ;        materials provided with the distribution.
+    49                           ; 
+    50                           ;     3. Microchip's name may not be used to endorse or promote products derived from th
+      +                          is
+    51                           ;        software without specific prior written permission.
+    52                           ; 
+    53                           ; THIS SOFTWARE IS PROVIDED BY MICROCHIP "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES,
+    54                           ; INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS F
+      +                          OR
+    55                           ; PURPOSE ARE DISCLAIMED.  IN NO EVENT SHALL MICROCHIP BE LIABLE FOR ANY DIRECT, INDIREC
+      +                          T,
+    56                           ; INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING BUT NOT LIMITED TO
+    57                           ; PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA OR PROFITS; OR BUSINESS
+    58                           ; INTERRUPTION) HOWSOEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, ST
+      +                          RICT
+    59                           ; LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE U
+      +                          SE OF
+    60                           ; THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+    61                           ; 
+    62                           ; 
+    63                           ; Code-generator required, PIC16F877A Definitions
+    64                           ; 
+    65                           ; SFR Addresses
+    66     0004                     fsr             equ	4
+    67     0004                     fsr0            equ	4
+    68     0000                     indf            equ	0
+    69     0000                     indf0           equ	0
+    70     0002                     pc              equ	2
+    71     0002                     pcl             equ	2
+    72     000A                     pclath          equ	10
+    73     0003                     status          equ	3
+    74     0000                     INDF            equ	0	;# 
+    75     0001                     TMR0            equ	1	;# 
+    76     0002                     PCL             equ	2	;# 
+    77     0003                     STATUS          equ	3	;# 
+    78     0004                     FSR             equ	4	;# 
+    79     0005                     PORTA           equ	5	;# 
+    80     0006                     PORTB           equ	6	;# 
+    81     0007                     PORTC           equ	7	;# 
+    82     0008                     PORTD           equ	8	;# 
+    83     0009                     PORTE           equ	9	;# 
+    84     000A                     PCLATH          equ	10	;# 
+    85     000B                     INTCON          equ	11	;# 
+    86     000C                     PIR1            equ	12	;# 
+    87     000D                     PIR2            equ	13	;# 
+    88     000E                     TMR1            equ	14	;# 
+    89     000E                     TMR1L           equ	14	;# 
+    90     000F                     TMR1H           equ	15	;# 
+    91     0010                     T1CON           equ	16	;# 
+    92     0011                     TMR2            equ	17	;# 
+    93     0012                     T2CON           equ	18	;# 
+    94     0013                     SSPBUF          equ	19	;# 
+    95     0014                     SSPCON          equ	20	;# 
+    96     0015                     CCPR1           equ	21	;# 
+    97     0015                     CCPR1L          equ	21	;# 
+    98     0016                     CCPR1H          equ	22	;# 
+    99     0017                     CCP1CON         equ	23	;# 
+   100     0018                     RCSTA           equ	24	;# 
+   101     0019                     TXREG           equ	25	;# 
+   102     001A                     RCREG           equ	26	;# 
+   103     001B                     CCPR2           equ	27	;# 
+   104     001B                     CCPR2L          equ	27	;# 
+   105     001C                     CCPR2H          equ	28	;# 
+   106     001D                     CCP2CON         equ	29	;# 
+   107     001E                     ADRESH          equ	30	;# 
+   108     001F                     ADCON0          equ	31	;# 
+   109     0081                     OPTION_REG      equ	129	;# 
+   110     0085                     TRISA           equ	133	;# 
+   111     0086                     TRISB           equ	134	;# 
+   112     0087                     TRISC           equ	135	;# 
+   113     0088                     TRISD           equ	136	;# 
+   114     0089                     TRISE           equ	137	;# 
+   115     008C                     PIE1            equ	140	;# 
+   116     008D                     PIE2            equ	141	;# 
+   117     008E                     PCON            equ	142	;# 
+   118     0091                     SSPCON2         equ	145	;# 
+   119     0092                     PR2             equ	146	;# 
+   120     0093                     SSPADD          equ	147	;# 
+   121     0094                     SSPSTAT         equ	148	;# 
+   122     0098                     TXSTA           equ	152	;# 
+   123     0099                     SPBRG           equ	153	;# 
+   124     009C                     CMCON           equ	156	;# 
+   125     009D                     CVRCON          equ	157	;# 
+   126     009E                     ADRESL          equ	158	;# 
+   127     009F                     ADCON1          equ	159	;# 
+   128     010C                     EEDATA          equ	268	;# 
+   129     010D                     EEADR           equ	269	;# 
+   130     010E                     EEDATH          equ	270	;# 
+   131     010F                     EEADRH          equ	271	;# 
+   132     018C                     EECON1          equ	396	;# 
+   133     018D                     EECON2          equ	397	;# 
+   134     0000                     INDF            equ	0	;# 
+   135     0001                     TMR0            equ	1	;# 
+   136     0002                     PCL             equ	2	;# 
+   137     0003                     STATUS          equ	3	;# 
+   138     0004                     FSR             equ	4	;# 
+   139     0005                     PORTA           equ	5	;# 
+   140     0006                     PORTB           equ	6	;# 
+   141     0007                     PORTC           equ	7	;# 
+   142     0008                     PORTD           equ	8	;# 
+   143     0009                     PORTE           equ	9	;# 
+   144     000A                     PCLATH          equ	10	;# 
+   145     000B                     INTCON          equ	11	;# 
+   146     000C                     PIR1            equ	12	;# 
+   147     000D                     PIR2            equ	13	;# 
+   148     000E                     TMR1            equ	14	;# 
+   149     000E                     TMR1L           equ	14	;# 
+   150     000F                     TMR1H           equ	15	;# 
+   151     0010                     T1CON           equ	16	;# 
+   152     0011                     TMR2            equ	17	;# 
+   153     0012                     T2CON           equ	18	;# 
+   154     0013                     SSPBUF          equ	19	;# 
+   155     0014                     SSPCON          equ	20	;# 
+   156     0015                     CCPR1           equ	21	;# 
+   157     0015                     CCPR1L          equ	21	;# 
+   158     0016                     CCPR1H          equ	22	;# 
+   159     0017                     CCP1CON         equ	23	;# 
+   160     0018                     RCSTA           equ	24	;# 
+   161     0019                     TXREG           equ	25	;# 
+   162     001A                     RCREG           equ	26	;# 
+   163     001B                     CCPR2           equ	27	;# 
+   164     001B                     CCPR2L          equ	27	;# 
+   165     001C                     CCPR2H          equ	28	;# 
+   166     001D                     CCP2CON         equ	29	;# 
+   167     001E                     ADRESH          equ	30	;# 
+   168     001F                     ADCON0          equ	31	;# 
+   169     0081                     OPTION_REG      equ	129	;# 
+   170     0085                     TRISA           equ	133	;# 
+   171     0086                     TRISB           equ	134	;# 
+   172     0087                     TRISC           equ	135	;# 
+   173     0088                     TRISD           equ	136	;# 
+   174     0089                     TRISE           equ	137	;# 
+   175     008C                     PIE1            equ	140	;# 
+   176     008D                     PIE2            equ	141	;# 
+   177     008E                     PCON            equ	142	;# 
+   178     0091                     SSPCON2         equ	145	;# 
+   179     0092                     PR2             equ	146	;# 
+   180     0093                     SSPADD          equ	147	;# 
+   181     0094                     SSPSTAT         equ	148	;# 
+   182     0098                     TXSTA           equ	152	;# 
+   183     0099                     SPBRG           equ	153	;# 
+   184     009C                     CMCON           equ	156	;# 
+   185     009D                     CVRCON          equ	157	;# 
+   186     009E                     ADRESL          equ	158	;# 
+   187     009F                     ADCON1          equ	159	;# 
+   188     010C                     EEDATA          equ	268	;# 
+   189     010D                     EEADR           equ	269	;# 
+   190     010E                     EEDATH          equ	270	;# 
+   191     010F                     EEADRH          equ	271	;# 
+   192     018C                     EECON1          equ	396	;# 
+   193     018D                     EECON2          equ	397	;# 
+   194                           
+   195                           	psect	idataCOMMON
+   196     0521                     __pidataCOMMON:
+   197                           
+   198                           ;initializer for _v_temperatura
+   199     0521  3418               	retlw	24
    200                           
-   201                           	psect	cinit
-   202     07F8                     start_initialization:	
-   203                           ; #config settings
-   204                           
-   205     07F8                     __initialization:
-   206                           
-   207                           ; Clear objects allocated to COMMON
-   208     07F8  01F4               	clrf	__pbssCOMMON& (0+127)
-   209     07F9  01F5               	clrf	(__pbssCOMMON+1)& (0+127)
-   210     07FA  01F6               	clrf	(__pbssCOMMON+2)& (0+127)
-   211     07FB  01F7               	clrf	(__pbssCOMMON+3)& (0+127)
-   212     07FC                     end_of_initialization:	
-   213                           ;End of C runtime variable initialization code
-   214                           
-   215     07FC                     __end_of__initialization:
-   216     07FC  0183               	clrf	3
-   217     07FD  120A  118A  2F5E   	ljmp	_main	;jump to C main() function
-   218                           
-   219                           	psect	bssCOMMON
-   220     0074                     __pbssCOMMON:
-   221     0074                     _contador_timer:
-   222     0074                     	ds	2
-   223     0076                     _v_umidade:
-   224     0076                     	ds	1
-   225     0077                     _v_temperatura:
-   226     0077                     	ds	1
-   227                           
-   228                           	psect	cstackCOMMON
-   229     0078                     __pcstackCOMMON:
-   230     0078                     ?_Setup:
-   231     0078                     ?_Leitura_AD:	
-   232                           ; 1 bytes @ 0x0
-   233                           
-   234     0078                     ?_ControleCortinas:	
-   235                           ; 1 bytes @ 0x0
-   236                           
-   237     0078                     ?_main:	
-   238                           ; 1 bytes @ 0x0
-   239                           
-   240     0078                     ??_Setup:	
-   241                           ; 1 bytes @ 0x0
-   242                           
-   243     0078                     ??_Leitura_AD:	
-   244                           ; 1 bytes @ 0x0
-   245                           
-   246     0078                     ??_ControleCortinas:	
-   247                           ; 1 bytes @ 0x0
-   248                           
+   201                           	psect	nvCOMMON
+   202     007B                     __pnvCOMMON:
+   203     007B                     _v_ventoEsq:
+   204     007B                     	ds	1
+   205                           
+   206                           	psect	nvBANK0
+   207     0036                     __pnvBANK0:
+   208     0036                     _v_ventoDir:
+   209     0036                     	ds	1
+   210     0037                     _v_peso:
+   211     0037                     	ds	1
+   212     0038                     _v_gas:
+   213     0038                     	ds	1
+   214     0008                     _PORTDbits      set	8
+   215     001E                     _ADRESH         set	30
+   216     001F                     _ADCON0bits     set	31
+   217     000B                     _INTCONbits     set	11
+   218     001F                     _ADCON0         set	31
+   219     0008                     _PORTD          set	8
+   220     0006                     _PORTBbits      set	6
+   221     009C                     _CMCON          set	156
+   222     009F                     _ADCON1         set	159
+   223     0081                     _OPTION_REGbits set	129
+   224     0088                     _TRISD          set	136
+   225     0086                     _TRISB          set	134
+   226     0085                     _TRISA          set	133
+   227     0086                     _TRISBbits      set	134
+   228                           
+   229                           	psect	cinit
+   230     07F1                     start_initialization:	
+   231                           ; #config settings
+   232                           
+   233     07F1                     __initialization:
+   234                           
+   235                           ; Initialize objects allocated to COMMON
+   236     07F1  120A  118A  2521  120A  118A  	fcall	__pidataCOMMON	;fetch initializer
+   237     07F6  00FD               	movwf	__pdataCOMMON& (0+127)
+   238                           
+   239                           ; Clear objects allocated to BANK0
+   240     07F7  01B2               	clrf	__pbssBANK0& (0+127)
+   241     07F8  01B3               	clrf	(__pbssBANK0+1)& (0+127)
+   242     07F9  01B4               	clrf	(__pbssBANK0+2)& (0+127)
+   243     07FA  01B5               	clrf	(__pbssBANK0+3)& (0+127)
+   244                           
+   245                           ; Clear objects allocated to COMMON
+   246     07FB  01FC               	clrf	__pbssCOMMON& (0+127)
+   247     07FC                     end_of_initialization:	
+   248                           ;End of C runtime variable initialization code
    249                           
-   250                           ; 1 bytes @ 0x0
-   251     0078                     	ds	1
-   252     0079                     Leitura_AD@entrada_Ra:
+   250     07FC                     __end_of__initialization:
+   251     07FC  0183               	clrf	3
+   252     07FD  120A  118A  2E7B   	ljmp	_main	;jump to C main() function
    253                           
-   254                           ; 1 bytes @ 0x1
-   255     0079                     	ds	1
-   256     007A                     ??_main:
-   257                           
-   258                           	psect	maintext
-   259     075E                     __pmaintext:	
-   260                           ; 1 bytes @ 0x2
-   261 ;;
-   262 ;;Main: autosize = 0, tempsize = 0, incstack = 0, save=0
-   263 ;;
-   264 ;; *************** function _main *****************
-   265 ;; Defined at:
-   266 ;;		line 53 in file "main.c"
-   267 ;; Parameters:    Size  Location     Type
-   268 ;;		None
-   269 ;; Auto vars:     Size  Location     Type
-   270 ;;		None
-   271 ;; Return value:  Size  Location     Type
-   272 ;;                  1    wreg      void 
-   273 ;; Registers used:
-   274 ;;		wreg, status,2, status,0, pclath, cstack
-   275 ;; Tracked objects:
-   276 ;;		On entry : B00/0
-   277 ;;		On exit  : 0/0
-   278 ;;		Unchanged: 0/0
-   279 ;; Data sizes:     COMMON   BANK0   BANK1   BANK3   BANK2
-   280 ;;      Params:         0       0       0       0       0
-   281 ;;      Locals:         0       0       0       0       0
-   282 ;;      Temps:          0       0       0       0       0
-   283 ;;      Totals:         0       0       0       0       0
-   284 ;;Total ram usage:        0 bytes
-   285 ;; Hardware stack levels required when called: 1
-   286 ;; This function calls:
-   287 ;;		_ControleCortinas
-   288 ;;		_Leitura_AD
-   289 ;;		_Setup
-   290 ;; This function is called by:
-   291 ;;		Startup code after reset
-   292 ;; This function uses a non-reentrant model
-   293 ;;
-   294                           
-   295     075E                     _main:	
-   296                           ;psect for function _main
-   297                           
-   298     075E                     l704:	
-   299                           ;incstack = 0
-   300                           ; Regs used in _main: [wreg+status,2+status,0+pclath+cstack]
-   301                           
+   254                           	psect	bssCOMMON
+   255     007C                     __pbssCOMMON:
+   256     007C                     _v_umidade:
+   257     007C                     	ds	1
+   258                           
+   259                           	psect	dataCOMMON
+   260     007D                     __pdataCOMMON:
+   261     007D                     _v_temperatura:
+   262     007D                     	ds	1
+   263                           
+   264                           	psect	bssBANK0
+   265     0032                     __pbssBANK0:
+   266     0032                     _contador_timer:
+   267     0032                     	ds	2
+   268     0034                     _dht_umidade:
+   269     0034                     	ds	1
+   270     0035                     _dht_temperatura:
+   271     0035                     	ds	1
+   272                           
+   273                           	psect	cstackCOMMON
+   274     0070                     __pcstackCOMMON:
+   275     0070                     ?_Setup:
+   276     0070                     ?_Leitura_AD:	
+   277                           ; 1 bytes @ 0x0
+   278                           
+   279     0070                     ?_Controle_Inteligente:	
+   280                           ; 1 bytes @ 0x0
+   281                           
+   282     0070                     ?_Controle_Silo:	
+   283                           ; 1 bytes @ 0x0
+   284                           
+   285     0070                     ?_DHT_Start_Signal:	
+   286                           ; 1 bytes @ 0x0
+   287                           
+   288     0070                     ?_DHT_Check_Response:	
+   289                           ; 1 bytes @ 0x0
+   290                           
+   291     0070                     ?_DHT_Read_Byte:	
+   292                           ; 1 bytes @ 0x0
+   293                           
+   294     0070                     ?_DHT_Ler_Dados:	
+   295                           ; 1 bytes @ 0x0
+   296                           
+   297     0070                     ?_main:	
+   298                           ; 1 bytes @ 0x0
+   299                           
+   300     0070                     ?_MotorEsq_Abrir:	
+   301                           ; 1 bytes @ 0x0
    302                           
-   303                           ;main.c: 54:     Setup();
-   304     075E  120A  118A  273E  120A  118A  	fcall	_Setup
-   305     0763                     l706:
-   306                           
-   307                           ;main.c: 62:     {;main.c: 64:         v_gas = Leitura_AD(0);
-   308     0763  3000               	movlw	0
-   309     0764  120A  118A  27BF  120A  118A  	fcall	_Leitura_AD
-   310     0769  00F3               	movwf	_v_gas
-   311     076A                     l708:
-   312                           
-   313                           ;main.c: 65:         v_peso = Leitura_AD(1);
-   314     076A  3001               	movlw	1
-   315     076B  120A  118A  27BF  120A  118A  	fcall	_Leitura_AD
-   316     0770  00F2               	movwf	_v_peso
-   317     0771                     l710:
-   318                           
-   319                           ;main.c: 66:         v_ventoEsq = Leitura_AD(2);
-   320     0771  3002               	movlw	2
-   321     0772  120A  118A  27BF  120A  118A  	fcall	_Leitura_AD
-   322     0777  00F1               	movwf	_v_ventoEsq
-   323     0778                     l712:
-   324                           
-   325                           ;main.c: 67:         v_ventoDir = Leitura_AD(3);
-   326     0778  3003               	movlw	3
-   327     0779  120A  118A  27BF  120A  118A  	fcall	_Leitura_AD
-   328     077E  00F0               	movwf	_v_ventoDir
-   329     077F                     l714:
-   330                           
-   331                           ;main.c: 75:         ControleCortinas();
-   332     077F  120A  118A  2789  120A  118A  	fcall	_ControleCortinas
-   333     0784  0064               	clrwdt	;# 
-   334     0785  2F63               	goto	l706
-   335     0786  120A  118A  2800   	ljmp	start
-   336     0789                     __end_of_main:
-   337                           
-   338                           	psect	text1
-   339     073E                     __ptext1:	
-   340 ;; *************** function _Setup *****************
-   341 ;; Defined at:
-   342 ;;		line 97 in file "main.c"
-   343 ;; Parameters:    Size  Location     Type
-   344 ;;		None
-   345 ;; Auto vars:     Size  Location     Type
-   346 ;;		None
-   347 ;; Return value:  Size  Location     Type
-   348 ;;                  1    wreg      void 
-   349 ;; Registers used:
-   350 ;;		status,2
-   351 ;; Tracked objects:
-   352 ;;		On entry : 0/0
-   353 ;;		On exit  : 0/0
-   354 ;;		Unchanged: 0/0
-   355 ;; Data sizes:     COMMON   BANK0   BANK1   BANK3   BANK2
-   356 ;;      Params:         0       0       0       0       0
-   357 ;;      Locals:         0       0       0       0       0
-   358 ;;      Temps:          0       0       0       0       0
-   359 ;;      Totals:         0       0       0       0       0
-   360 ;;Total ram usage:        0 bytes
-   361 ;; Hardware stack levels used: 1
-   362 ;; This function calls:
-   363 ;;		Nothing
-   364 ;; This function is called by:
-   365 ;;		_main
-   366 ;; This function uses a non-reentrant model
-   367 ;;
-   368                           
-   369     073E                     _Setup:	
-   370                           ;psect for function _Setup
-   371                           
-   372     073E                     l622:	
-   373                           ;incstack = 0
-   374                           ; Regs used in _Setup: [status,2]
-   375                           
+   303     0070                     ?_MotorEsq_Fechar:	
+   304                           ; 1 bytes @ 0x0
+   305                           
+   306     0070                     ?_MotorEsq_Parar:	
+   307                           ; 1 bytes @ 0x0
+   308                           
+   309     0070                     ?_MotorDir_Abrir:	
+   310                           ; 1 bytes @ 0x0
+   311                           
+   312     0070                     ?_MotorDir_Fechar:	
+   313                           ; 1 bytes @ 0x0
+   314                           
+   315     0070                     ?_MotorDir_Parar:	
+   316                           ; 1 bytes @ 0x0
+   317                           
+   318     0070                     ?___lwdiv:	
+   319                           ; 1 bytes @ 0x0
+   320                           
+   321     0070                     ___lwdiv@divisor:	
+   322                           ; 2 bytes @ 0x0
+   323                           
+   324     0070                     ??_Setup:	
+   325                           ; 2 bytes @ 0x0
+   326                           
+   327     0070                     ??_Leitura_AD:	
+   328                           ; 1 bytes @ 0x0
+   329                           
+   330     0070                     ??_Controle_Silo:	
+   331                           ; 1 bytes @ 0x0
+   332                           
+   333     0070                     ??_DHT_Start_Signal:	
+   334                           ; 1 bytes @ 0x0
+   335                           
+   336     0070                     ??_DHT_Check_Response:	
+   337                           ; 1 bytes @ 0x0
+   338                           
+   339     0070                     ??_DHT_Read_Byte:	
+   340                           ; 1 bytes @ 0x0
+   341                           
+   342     0070                     ??_MotorEsq_Abrir:	
+   343                           ; 1 bytes @ 0x0
+   344                           
+   345     0070                     ??_MotorEsq_Fechar:	
+   346                           ; 1 bytes @ 0x0
+   347                           
+   348     0070                     ??_MotorEsq_Parar:	
+   349                           ; 1 bytes @ 0x0
+   350                           
+   351     0070                     ??_MotorDir_Abrir:	
+   352                           ; 1 bytes @ 0x0
+   353                           
+   354     0070                     ??_MotorDir_Fechar:	
+   355                           ; 1 bytes @ 0x0
+   356                           
+   357     0070                     ??_MotorDir_Parar:	
+   358                           ; 1 bytes @ 0x0
+   359                           
+   360                           
+   361                           ; 1 bytes @ 0x0
+   362     0070                     	ds	1
+   363     0071                     DHT_Read_Byte@i:
+   364     0071                     Leitura_AD@entrada_Ra:	
+   365                           ; 1 bytes @ 0x1
+   366                           
+   367                           
+   368                           ; 1 bytes @ 0x1
+   369     0071                     	ds	1
+   370     0072                     DHT_Read_Byte@resultado:
+   371     0072                     ___lwdiv@dividend:	
+   372                           ; 1 bytes @ 0x2
+   373                           
+   374     0072                     ??_Controle_Inteligente:	
+   375                           ; 2 bytes @ 0x2
    376                           
-   377                           ;main.c: 99:     OPTION_REG = 0b11111111;
-   378     073E  30FF               	movlw	255
-   379     073F  1683               	bsf	3,5	;RP0=1, select bank1
-   380     0740  1303               	bcf	3,6	;RP1=0, select bank1
-   381     0741  0081               	movwf	1	;volatile
-   382     0742                     l624:
+   377                           
+   378                           ; 1 bytes @ 0x2
+   379     0072                     	ds	2
+   380     0074                     ___lwdiv@quotient:
+   381     0074                     ??___lwdiv:	
+   382                           ; 2 bytes @ 0x4
    383                           
-   384                           ;main.c: 100:     TRISD = 0b00000000;
-   385     0742  0188               	clrf	8	;volatile
-   386     0743                     l626:
-   387                           
-   388                           ;main.c: 101:     TRISA = 0b11111111;
-   389     0743  30FF               	movlw	255
-   390     0744  0085               	movwf	5	;volatile
-   391     0745                     l628:
+   384                           
+   385                           ; 1 bytes @ 0x4
+   386     0074                     	ds	2
+   387     0076                     ___lwdiv@counter:
+   388                           
+   389                           ; 1 bytes @ 0x6
+   390     0076                     	ds	1
+   391     0077                     ??_main:
    392                           
-   393                           ;main.c: 102:     TRISB = 0b01000000;
-   394     0745  3040               	movlw	64
-   395     0746  0086               	movwf	6	;volatile
-   396     0747                     l630:
-   397                           
-   398                           ;main.c: 104:     ADCON0 = 0b01000001;
-   399     0747  3041               	movlw	65
-   400     0748  1283               	bcf	3,5	;RP0=0, select bank0
-   401     0749  1303               	bcf	3,6	;RP1=0, select bank0
-   402     074A  009F               	movwf	31	;volatile
-   403     074B                     l632:
-   404                           
-   405                           ;main.c: 105:     ADCON1 = 0b10000000;
-   406     074B  3080               	movlw	128
-   407     074C  1683               	bsf	3,5	;RP0=1, select bank1
-   408     074D  1303               	bcf	3,6	;RP1=0, select bank1
-   409     074E  009F               	movwf	31	;volatile
-   410     074F                     l634:
+   393                           ; 1 bytes @ 0x7
+   394     0077                     	ds	2
+   395     0079                     main@timer_dht:
+   396                           
+   397                           ; 2 bytes @ 0x9
+   398     0079                     	ds	2
+   399                           
+   400                           	psect	cstackBANK0
+   401     0020                     __pcstackBANK0:
+   402     0020                     ??_DHT_Ler_Dados:
+   403                           
+   404                           ; 1 bytes @ 0x0
+   405     0020                     	ds	10
+   406     002A                     DHT_Ler_Dados@check:
+   407                           
+   408                           ; 1 bytes @ 0xA
+   409     002A                     	ds	1
+   410     002B                     DHT_Ler_Dados@rh_dec:
    411                           
-   412                           ;main.c: 107:     INTCONbits.GIE = 1;
-   413     074F  178B               	bsf	11,7	;volatile
-   414     0750                     l636:
+   412                           ; 1 bytes @ 0xB
+   413     002B                     	ds	1
+   414     002C                     DHT_Ler_Dados@checksum:
    415                           
-   416                           ;main.c: 108:     INTCONbits.INTE = 1;
-   417     0750  160B               	bsf	11,4	;volatile
-   418     0751                     l638:
+   416                           ; 1 bytes @ 0xC
+   417     002C                     	ds	1
+   418     002D                     DHT_Ler_Dados@temp_completa:
    419                           
-   420                           ;main.c: 109:     INTCONbits.T0IE = 1;
-   421     0751  168B               	bsf	11,5	;volatile
-   422     0752                     l640:
+   420                           ; 2 bytes @ 0xD
+   421     002D                     	ds	2
+   422     002F                     DHT_Ler_Dados@rh_int:
    423                           
-   424                           ;main.c: 110:     OPTION_REGbits.INTEDG = 0;
-   425     0752  1301               	bcf	1,6	;volatile
-   426     0753                     l642:
+   424                           ; 1 bytes @ 0xF
+   425     002F                     	ds	1
+   426     0030                     DHT_Ler_Dados@temp_int:
    427                           
-   428                           ;main.c: 113:     ADCON1bits.PCFG3 = 0;
-   429     0753  119F               	bcf	31,3	;volatile
-   430     0754                     l644:
+   428                           ; 1 bytes @ 0x10
+   429     0030                     	ds	1
+   430     0031                     DHT_Ler_Dados@temp_dec:
    431                           
-   432                           ;main.c: 114:     ADCON1bits.PCFG2 = 0;
-   433     0754  111F               	bcf	31,2	;volatile
-   434     0755                     l646:
-   435                           
-   436                           ;main.c: 115:     ADCON1bits.PCFG1 = 1;
-   437     0755  149F               	bsf	31,1	;volatile
-   438     0756                     l648:
-   439                           
-   440                           ;main.c: 116:     ADCON1bits.PCFG0 = 0;
-   441     0756  101F               	bcf	31,0	;volatile
-   442     0757                     l650:
-   443                           
-   444                           ;main.c: 119:     ADCON1bits.ADFM = 0;
-   445     0757  139F               	bcf	31,7	;volatile
-   446     0758                     l652:
-   447                           
-   448                           ;main.c: 123:    ADCON0bits.ADCS1 = 0;
-   449     0758  1283               	bcf	3,5	;RP0=0, select bank0
-   450     0759  1303               	bcf	3,6	;RP1=0, select bank0
-   451     075A  139F               	bcf	31,7	;volatile
-   452     075B                     l654:
-   453                           
-   454                           ;main.c: 124:    ADCON0bits.ADCS0 = 1;
-   455     075B  171F               	bsf	31,6	;volatile
-   456     075C                     l656:
-   457                           
-   458                           ;main.c: 126:    ADCON0bits.ADON = 1;
-   459     075C  141F               	bsf	31,0	;volatile
-   460     075D                     l57:
-   461     075D  0008               	return
-   462     075E                     __end_of_Setup:
-   463                           
-   464                           	psect	text2
-   465     07BF                     __ptext2:	
-   466 ;; *************** function _Leitura_AD *****************
-   467 ;; Defined at:
-   468 ;;		line 130 in file "main.c"
-   469 ;; Parameters:    Size  Location     Type
-   470 ;;  entrada_Ra      1    wreg     unsigned char 
-   471 ;; Auto vars:     Size  Location     Type
-   472 ;;  entrada_Ra      1    1[COMMON] unsigned char 
-   473 ;; Return value:  Size  Location     Type
-   474 ;;                  1    wreg      unsigned char 
-   475 ;; Registers used:
-   476 ;;		wreg, status,2, status,0
-   477 ;; Tracked objects:
-   478 ;;		On entry : 0/0
-   479 ;;		On exit  : 0/0
-   480 ;;		Unchanged: 0/0
-   481 ;; Data sizes:     COMMON   BANK0   BANK1   BANK3   BANK2
-   482 ;;      Params:         0       0       0       0       0
-   483 ;;      Locals:         1       0       0       0       0
-   484 ;;      Temps:          1       0       0       0       0
-   485 ;;      Totals:         2       0       0       0       0
-   486 ;;Total ram usage:        2 bytes
-   487 ;; Hardware stack levels used: 1
-   488 ;; This function calls:
-   489 ;;		Nothing
-   490 ;; This function is called by:
-   491 ;;		_main
-   492 ;; This function uses a non-reentrant model
-   493 ;;
-   494                           
-   495     07BF                     _Leitura_AD:	
-   496                           ;psect for function _Leitura_AD
-   497                           
-   498                           
-   499                           ;incstack = 0
-   500                           ; Regs used in _Leitura_AD: [wreg+status,2+status,0]
-   501                           ;Leitura_AD@entrada_Ra stored from wreg
-   502     07BF  00F9               	movwf	Leitura_AD@entrada_Ra
-   503     07C0                     l658:
-   504                           
-   505                           ;main.c: 133:     ADCON0bits.CHS2 = 0;
-   506     07C0  1283               	bcf	3,5	;RP0=0, select bank0
-   507     07C1  1303               	bcf	3,6	;RP1=0, select bank0
-   508     07C2  129F               	bcf	31,5	;volatile
+   432                           ; 1 bytes @ 0x11
+   433     0031                     	ds	1
+   434                           
+   435                           	psect	maintext
+   436     067B                     __pmaintext:	
+   437 ;;
+   438 ;;Main: autosize = 0, tempsize = 2, incstack = 0, save=0
+   439 ;;
+   440 ;; *************** function _main *****************
+   441 ;; Defined at:
+   442 ;;		line 63 in file "main.c"
+   443 ;; Parameters:    Size  Location     Type
+   444 ;;		None
+   445 ;; Auto vars:     Size  Location     Type
+   446 ;;  timer_dht       2    9[COMMON] unsigned int 
+   447 ;; Return value:  Size  Location     Type
+   448 ;;                  1    wreg      void 
+   449 ;; Registers used:
+   450 ;;		wreg, status,2, status,0, pclath, btemp1, cstack
+   451 ;; Tracked objects:
+   452 ;;		On entry : B00/0
+   453 ;;		On exit  : 0/0
+   454 ;;		Unchanged: 0/0
+   455 ;; Data sizes:     COMMON   BANK0   BANK1   BANK3   BANK2
+   456 ;;      Params:         0       0       0       0       0
+   457 ;;      Locals:         2       0       0       0       0
+   458 ;;      Temps:          2       0       0       0       0
+   459 ;;      Totals:         4       0       0       0       0
+   460 ;;Total ram usage:        4 bytes
+   461 ;; Hardware stack levels required when called: 2
+   462 ;; This function calls:
+   463 ;;		_Controle_Inteligente
+   464 ;;		_Controle_Silo
+   465 ;;		_DHT_Ler_Dados
+   466 ;;		_Leitura_AD
+   467 ;;		_Setup
+   468 ;; This function is called by:
+   469 ;;		Startup code after reset
+   470 ;; This function uses a non-reentrant model
+   471 ;;
+   472                           
+   473     067B                     _main:	
+   474                           ;psect for function _main
+   475                           
+   476     067B                     l1147:	
+   477                           ;incstack = 0
+   478                           ; Regs used in _main: [wreg+status,2+status,0+pclath+btemp1+cstack]
+   479                           
+   480                           
+   481                           ;main.c: 64:     Setup();
+   482     067B  120A  118A  2588  120A  118A  	fcall	_Setup
+   483     0680                     l1149:
+   484                           
+   485                           ;main.c: 68:     unsigned int timer_dht = 0;
+   486     0680  01F9               	clrf	main@timer_dht
+   487     0681  01FA               	clrf	main@timer_dht+1
+   488     0682                     l88:	
+   489                           ;main.c: 71:     while(1) {
+   490                           
+   491     0682  0064               	clrwdt	;# 
+   492     0683                     l1151:
+   493                           
+   494                           ;main.c: 75:         v_gas = Leitura_AD(0);
+   495     0683  3000               	movlw	0
+   496     0684  120A  118A  2600  120A  118A  	fcall	_Leitura_AD
+   497     0689  1283               	bcf	3,5	;RP0=0, select bank0
+   498     068A  1303               	bcf	3,6	;RP1=0, select bank0
+   499     068B  00B8               	movwf	_v_gas
+   500     068C                     l1153:
+   501                           
+   502                           ;main.c: 76:         v_peso = Leitura_AD(1);
+   503     068C  3001               	movlw	1
+   504     068D  120A  118A  2600  120A  118A  	fcall	_Leitura_AD
+   505     0692  1283               	bcf	3,5	;RP0=0, select bank0
+   506     0693  1303               	bcf	3,6	;RP1=0, select bank0
+   507     0694  00B7               	movwf	_v_peso
+   508     0695                     l1155:
    509                           
-   510                           ;main.c: 134:     ADCON0bits.CHS1 = 0;
-   511     07C3  121F               	bcf	31,4	;volatile
-   512                           
-   513                           ;main.c: 135:     ADCON0bits.CHS0 = 0;
-   514     07C4  119F               	bcf	31,3	;volatile
-   515     07C5                     l660:
-   516                           
-   517                           ;main.c: 138:     if (entrada_Ra == 0) {
-   518     07C5  0879               	movf	Leitura_AD@entrada_Ra,w
-   519     07C6  1D03               	btfss	3,2
-   520     07C7  2FC9               	goto	u11
-   521     07C8  2FCA               	goto	u10
-   522     07C9                     u11:
-   523     07C9  2FCE               	goto	l664
-   524     07CA                     u10:
-   525     07CA                     l662:
-   526                           
-   527                           ;main.c: 139:         ADCON0bits.CHS0 = 0; ADCON0bits.CHS1 = 0; ADCON0bits.CHS2 = 0;
-   528     07CA  119F               	bcf	31,3	;volatile
-   529     07CB  121F               	bcf	31,4	;volatile
-   530     07CC  129F               	bcf	31,5	;volatile
-   531                           
-   532                           ;main.c: 140:     }
-   533     07CD  2FEA               	goto	l676
-   534     07CE                     l664:
-   535     07CE  0379               	decf	Leitura_AD@entrada_Ra,w
-   536     07CF  1D03               	btfss	3,2
-   537     07D0  2FD2               	goto	u21
-   538     07D1  2FD3               	goto	u20
-   539     07D2                     u21:
-   540     07D2  2FD7               	goto	l668
-   541     07D3                     u20:
-   542     07D3                     l666:
-   543                           
-   544                           ;main.c: 142:         ADCON0bits.CHS0 = 1; ADCON0bits.CHS1 = 0; ADCON0bits.CHS2 = 0;
-   545     07D3  159F               	bsf	31,3	;volatile
-   546     07D4  121F               	bcf	31,4	;volatile
-   547     07D5  129F               	bcf	31,5	;volatile
-   548                           
-   549                           ;main.c: 143:     }
-   550     07D6  2FEA               	goto	l676
-   551     07D7                     l668:
-   552     07D7  3002               	movlw	2
-   553     07D8  0679               	xorwf	Leitura_AD@entrada_Ra,w
-   554     07D9  1D03               	btfss	3,2
-   555     07DA  2FDC               	goto	u31
-   556     07DB  2FDD               	goto	u30
-   557     07DC                     u31:
-   558     07DC  2FE1               	goto	l672
-   559     07DD                     u30:
-   560     07DD                     l670:
-   561                           
-   562                           ;main.c: 145:         ADCON0bits.CHS0 = 0; ADCON0bits.CHS1 = 1; ADCON0bits.CHS2 = 0;
-   563     07DD  119F               	bcf	31,3	;volatile
-   564     07DE  161F               	bsf	31,4	;volatile
-   565     07DF  129F               	bcf	31,5	;volatile
-   566                           
-   567                           ;main.c: 146:     }
-   568     07E0  2FEA               	goto	l676
-   569     07E1                     l672:
-   570     07E1  3003               	movlw	3
-   571     07E2  0679               	xorwf	Leitura_AD@entrada_Ra,w
-   572     07E3  1D03               	btfss	3,2
-   573     07E4  2FE6               	goto	u41
-   574     07E5  2FE7               	goto	u40
-   575     07E6                     u41:
-   576     07E6  2FEA               	goto	l676
-   577     07E7                     u40:
-   578     07E7                     l674:
-   579                           
-   580                           ;main.c: 148:         ADCON0bits.CHS0 = 1; ADCON0bits.CHS1 = 1; ADCON0bits.CHS2 = 0;
-   581     07E7  159F               	bsf	31,3	;volatile
-   582     07E8  161F               	bsf	31,4	;volatile
-   583     07E9  129F               	bcf	31,5	;volatile
-   584     07EA                     l676:
-   585                           
-   586                           ;main.c: 152:     _delay((unsigned long)((20)*(4000000/4000000.0)));
-   587     07EA  3006               	movlw	6
-   588     07EB  00F8               	movwf	??_Leitura_AD
-   589     07EC                     u97:
-   590     07EC  0BF8               	decfsz	??_Leitura_AD,f
-   591     07ED  2FEC               	goto	u97
-   592     07EE  0000               	nop
-   593     07EF                     l678:
-   594                           
-   595                           ;main.c: 155:     ADCON0bits.GO = 1;
-   596     07EF  1283               	bcf	3,5	;RP0=0, select bank0
-   597     07F0  1303               	bcf	3,6	;RP1=0, select bank0
-   598     07F1  151F               	bsf	31,2	;volatile
-   599     07F2                     l67:	
-   600                           ;main.c: 158:     while (ADCON0bits.GO == 1);
-   601                           
-   602     07F2  191F               	btfsc	31,2	;volatile
-   603     07F3  2FF5               	goto	u51
-   604     07F4  2FF6               	goto	u50
-   605     07F5                     u51:
-   606     07F5  2FF2               	goto	l67
-   607     07F6                     u50:
-   608     07F6                     l680:
-   609                           
-   610                           ;main.c: 161:     return ADRESH;
-   611     07F6  081E               	movf	30,w	;volatile
-   612     07F7                     l70:
-   613     07F7  0008               	return
-   614     07F8                     __end_of_Leitura_AD:
-   615                           
-   616                           	psect	text3
-   617     0789                     __ptext3:	
-   618 ;; *************** function _ControleCortinas *****************
-   619 ;; Defined at:
-   620 ;;		line 164 in file "main.c"
-   621 ;; Parameters:    Size  Location     Type
-   622 ;;		None
-   623 ;; Auto vars:     Size  Location     Type
-   624 ;;		None
-   625 ;; Return value:  Size  Location     Type
-   626 ;;                  1    wreg      void 
-   627 ;; Registers used:
-   628 ;;		wreg
-   629 ;; Tracked objects:
-   630 ;;		On entry : 0/0
-   631 ;;		On exit  : 0/0
-   632 ;;		Unchanged: 0/0
-   633 ;; Data sizes:     COMMON   BANK0   BANK1   BANK3   BANK2
-   634 ;;      Params:         0       0       0       0       0
-   635 ;;      Locals:         0       0       0       0       0
-   636 ;;      Temps:          2       0       0       0       0
-   637 ;;      Totals:         2       0       0       0       0
-   638 ;;Total ram usage:        2 bytes
-   639 ;; Hardware stack levels used: 1
-   640 ;; This function calls:
-   641 ;;		Nothing
-   642 ;; This function is called by:
-   643 ;;		_main
-   644 ;; This function uses a non-reentrant model
-   645 ;;
-   646                           
-   647     0789                     _ControleCortinas:	
-   648                           ;psect for function _ControleCortinas
-   649                           
-   650     0789                     l684:	
-   651                           ;incstack = 0
-   652                           ; Regs used in _ControleCortinas: [wreg]
-   653                           
-   654                           
-   655                           ;main.c: 166:     if(v_ventoEsq > 76 || v_ventoDir > 76)
-   656     0789  304D               	movlw	77
-   657     078A  0271               	subwf	_v_ventoEsq,w
-   658     078B  1803               	skipnc
-   659     078C  2F8E               	goto	u61
-   660     078D  2F8F               	goto	u60
-   661     078E                     u61:
-   662     078E  2F95               	goto	l688
-   663     078F                     u60:
-   664     078F                     l686:
-   665     078F  304D               	movlw	77
-   666     0790  0270               	subwf	_v_ventoDir,w
-   667     0791  1C03               	skipc
-   668     0792  2F94               	goto	u71
-   669     0793  2F95               	goto	u70
-   670     0794                     u71:
-   671     0794  2FBE               	goto	l78
-   672     0795                     u70:
-   673     0795                     l688:
+   510                           ;main.c: 77:         v_ventoEsq = Leitura_AD(2);
+   511     0695  3002               	movlw	2
+   512     0696  120A  118A  2600  120A  118A  	fcall	_Leitura_AD
+   513     069B  00FB               	movwf	_v_ventoEsq
+   514     069C                     l1157:
+   515                           
+   516                           ;main.c: 78:         v_ventoDir = Leitura_AD(3);
+   517     069C  3003               	movlw	3
+   518     069D  120A  118A  2600  120A  118A  	fcall	_Leitura_AD
+   519     06A2  1283               	bcf	3,5	;RP0=0, select bank0
+   520     06A3  1303               	bcf	3,6	;RP1=0, select bank0
+   521     06A4  00B6               	movwf	_v_ventoDir
+   522     06A5                     l1159:
+   523                           
+   524                           ;main.c: 81:         timer_dht++;
+   525     06A5  3001               	movlw	1
+   526     06A6  07F9               	addwf	main@timer_dht,f
+   527     06A7  1803               	skipnc
+   528     06A8  0AFA               	incf	main@timer_dht+1,f
+   529     06A9  3000               	movlw	0
+   530     06AA  07FA               	addwf	main@timer_dht+1,f
+   531     06AB                     l1161:
+   532                           
+   533                           ;main.c: 82:         if (timer_dht > 50) {
+   534     06AB  3000               	movlw	0
+   535     06AC  027A               	subwf	main@timer_dht+1,w
+   536     06AD  3033               	movlw	51
+   537     06AE  1903               	skipnz
+   538     06AF  0279               	subwf	main@timer_dht,w
+   539     06B0  1C03               	skipc
+   540     06B1  2EB3               	goto	u621
+   541     06B2  2EB4               	goto	u620
+   542     06B3                     u621:
+   543     06B3  2EC1               	goto	l1171
+   544     06B4                     u620:
+   545     06B4                     l1163:
+   546                           
+   547                           ;main.c: 83:             DHT_Ler_Dados();
+   548     06B4  120A  118A  2764  120A  118A  	fcall	_DHT_Ler_Dados
+   549     06B9                     l1165:
+   550                           
+   551                           ;main.c: 84:             v_temperatura = dht_temperatura;
+   552     06B9  1283               	bcf	3,5	;RP0=0, select bank0
+   553     06BA  1303               	bcf	3,6	;RP1=0, select bank0
+   554     06BB  0835               	movf	_dht_temperatura,w
+   555     06BC  00FD               	movwf	_v_temperatura
+   556     06BD                     l1167:
+   557                           
+   558                           ;main.c: 85:             v_umidade = dht_umidade;
+   559     06BD  0834               	movf	_dht_umidade,w
+   560     06BE  00FC               	movwf	_v_umidade
+   561     06BF                     l1169:
+   562                           
+   563                           ;main.c: 86:             timer_dht = 0;
+   564     06BF  01F9               	clrf	main@timer_dht
+   565     06C0  01FA               	clrf	main@timer_dht+1
+   566     06C1                     l1171:
+   567                           
+   568                           ;main.c: 93:         Controle_Inteligente();
+   569     06C1  120A  118A  26D8  120A  118A  	fcall	_Controle_Inteligente
+   570     06C6                     l1173:
+   571                           
+   572                           ;main.c: 94:         Controle_Silo();
+   573     06C6  120A  118A  253A  120A  118A  	fcall	_Controle_Silo
+   574     06CB                     l1175:
+   575                           
+   576                           ;main.c: 96:         _delay((unsigned long)((10)*(4000000/4000.0)));
+   577     06CB  300D               	movlw	13
+   578     06CC  00F8               	movwf	??_main+1
+   579     06CD  30FB               	movlw	251
+   580     06CE  00F7               	movwf	??_main
+   581     06CF                     u637:
+   582     06CF  0BF7               	decfsz	??_main,f
+   583     06D0  2ECF               	goto	u637
+   584     06D1  0BF8               	decfsz	??_main+1,f
+   585     06D2  2ECF               	goto	u637
+   586     06D3  2ED4               	nop2
+   587     06D4  2E82               	goto	l88
+   588     06D5  120A  118A  2800   	ljmp	start
+   589     06D8                     __end_of_main:
+   590                           
+   591                           	psect	text1
+   592     0588                     __ptext1:	
+   593 ;; *************** function _Setup *****************
+   594 ;; Defined at:
+   595 ;;		line 103 in file "main.c"
+   596 ;; Parameters:    Size  Location     Type
+   597 ;;		None
+   598 ;; Auto vars:     Size  Location     Type
+   599 ;;		None
+   600 ;; Return value:  Size  Location     Type
+   601 ;;                  1    wreg      void 
+   602 ;; Registers used:
+   603 ;;		status,2
+   604 ;; Tracked objects:
+   605 ;;		On entry : 0/0
+   606 ;;		On exit  : 0/0
+   607 ;;		Unchanged: 0/0
+   608 ;; Data sizes:     COMMON   BANK0   BANK1   BANK3   BANK2
+   609 ;;      Params:         0       0       0       0       0
+   610 ;;      Locals:         0       0       0       0       0
+   611 ;;      Temps:          0       0       0       0       0
+   612 ;;      Totals:         0       0       0       0       0
+   613 ;;Total ram usage:        0 bytes
+   614 ;; Hardware stack levels used: 1
+   615 ;; This function calls:
+   616 ;;		Nothing
+   617 ;; This function is called by:
+   618 ;;		_main
+   619 ;; This function uses a non-reentrant model
+   620 ;;
+   621                           
+   622     0588                     _Setup:	
+   623                           ;psect for function _Setup
+   624                           
+   625     0588                     l1059:	
+   626                           ;incstack = 0
+   627                           ; Regs used in _Setup: [status,2]
+   628                           
+   629                           
+   630                           ;main.c: 105:     TRISA = 0b11111111;
+   631     0588  30FF               	movlw	255
+   632     0589  1683               	bsf	3,5	;RP0=1, select bank1
+   633     058A  1303               	bcf	3,6	;RP1=0, select bank1
+   634     058B  0085               	movwf	5	;volatile
+   635                           
+   636                           ;main.c: 106:     TRISB = 0b00000011;
+   637     058C  3003               	movlw	3
+   638     058D  0086               	movwf	6	;volatile
+   639     058E                     l1061:
+   640                           
+   641                           ;main.c: 107:     TRISD = 0b00000000;
+   642     058E  0188               	clrf	8	;volatile
+   643     058F                     l1063:
+   644                           
+   645                           ;main.c: 108:     OPTION_REGbits.nRBPU = 0;
+   646     058F  1381               	bcf	1,7	;volatile
+   647     0590                     l1065:
+   648                           
+   649                           ;main.c: 112:     PORTD = 0b11001111;
+   650     0590  30CF               	movlw	207
+   651     0591  1283               	bcf	3,5	;RP0=0, select bank0
+   652     0592  1303               	bcf	3,6	;RP1=0, select bank0
+   653     0593  0088               	movwf	8	;volatile
+   654     0594                     l1067:
+   655                           
+   656                           ;main.c: 115:     ADCON0 = 0b01000001;
+   657     0594  3041               	movlw	65
+   658     0595  009F               	movwf	31	;volatile
+   659                           
+   660                           ;main.c: 121:     ADCON1 = 0b00000000;
+   661     0596  1683               	bsf	3,5	;RP0=1, select bank1
+   662     0597  1303               	bcf	3,6	;RP1=0, select bank1
+   663     0598  019F               	clrf	31	;volatile
+   664     0599                     l1069:
+   665                           
+   666                           ;main.c: 124:     CMCON = 0x07;
+   667     0599  3007               	movlw	7
+   668     059A  009C               	movwf	28	;volatile
+   669     059B                     l1071:
+   670                           
+   671                           ;main.c: 128:     INTCONbits.GIE = 1;
+   672     059B  178B               	bsf	11,7	;volatile
+   673     059C                     l1073:
    674                           
-   675                           ;main.c: 167:     {;main.c: 168:         if(v_ventoEsq > v_ventoDir)
-   676     0795  0871               	movf	_v_ventoEsq,w
-   677     0796  0270               	subwf	_v_ventoDir,w
-   678     0797  1803               	skipnc
-   679     0798  2F9A               	goto	u81
-   680     0799  2F9B               	goto	u80
-   681     079A                     u81:
-   682     079A  2FAD               	goto	l76
-   683     079B                     u80:
-   684     079B                     l690:
-   685                           
-   686                           ;main.c: 169:         {;main.c: 170:             PORTDbits.RD1 = 1;
-   687     079B  1283               	bcf	3,5	;RP0=0, select bank0
-   688     079C  1303               	bcf	3,6	;RP1=0, select bank0
-   689     079D  1488               	bsf	8,1	;volatile
-   690                           
-   691                           ;main.c: 171:             PORTDbits.RD2 = 1;
-   692     079E  1508               	bsf	8,2	;volatile
-   693     079F                     l692:
-   694                           
-   695                           ;main.c: 172:             _delay((unsigned long)((10)*(4000000/4000.0)));
-   696     079F  300D               	movlw	13
-   697     07A0  00F9               	movwf	??_ControleCortinas+1
-   698     07A1  30FB               	movlw	251
-   699     07A2  00F8               	movwf	??_ControleCortinas
-   700     07A3                     u107:
-   701     07A3  0BF8               	decfsz	??_ControleCortinas,f
-   702     07A4  2FA3               	goto	u107
-   703     07A5  0BF9               	decfsz	??_ControleCortinas+1,f
-   704     07A6  2FA3               	goto	u107
-   705     07A7  2FA8               	nop2
-   706     07A8                     l694:
-   707                           
-   708                           ;main.c: 173:             PORTDbits.RD1 = 0;
-   709     07A8  1283               	bcf	3,5	;RP0=0, select bank0
-   710     07A9  1303               	bcf	3,6	;RP1=0, select bank0
-   711     07AA  1088               	bcf	8,1	;volatile
-   712     07AB                     l696:
-   713                           
-   714                           ;main.c: 174:             PORTDbits.RD2 = 0;
-   715     07AB  1108               	bcf	8,2	;volatile
-   716                           
-   717                           ;main.c: 175:         }
-   718     07AC  2FBE               	goto	l78
-   719     07AD                     l76:	
-   720                           ;main.c: 176:         else{
-   721                           
+   675                           ;main.c: 129:     INTCONbits.INTE = 1;
+   676     059C  160B               	bsf	11,4	;volatile
+   677     059D                     l1075:
+   678                           
+   679                           ;main.c: 130:     INTCONbits.T0IE = 1;
+   680     059D  168B               	bsf	11,5	;volatile
+   681     059E                     l1077:
+   682                           
+   683                           ;main.c: 131:     OPTION_REGbits.INTEDG = 0;
+   684     059E  1301               	bcf	1,6	;volatile
+   685     059F                     l95:
+   686     059F  0008               	return
+   687     05A0                     __end_of_Setup:
+   688                           
+   689                           	psect	text2
+   690     0600                     __ptext2:	
+   691 ;; *************** function _Leitura_AD *****************
+   692 ;; Defined at:
+   693 ;;		line 148 in file "main.c"
+   694 ;; Parameters:    Size  Location     Type
+   695 ;;  entrada_Ra      1    wreg     unsigned char 
+   696 ;; Auto vars:     Size  Location     Type
+   697 ;;  entrada_Ra      1    1[COMMON] unsigned char 
+   698 ;; Return value:  Size  Location     Type
+   699 ;;                  1    wreg      unsigned char 
+   700 ;; Registers used:
+   701 ;;		wreg, status,2, status,0
+   702 ;; Tracked objects:
+   703 ;;		On entry : 0/0
+   704 ;;		On exit  : 0/0
+   705 ;;		Unchanged: 0/0
+   706 ;; Data sizes:     COMMON   BANK0   BANK1   BANK3   BANK2
+   707 ;;      Params:         0       0       0       0       0
+   708 ;;      Locals:         1       0       0       0       0
+   709 ;;      Temps:          1       0       0       0       0
+   710 ;;      Totals:         2       0       0       0       0
+   711 ;;Total ram usage:        2 bytes
+   712 ;; Hardware stack levels used: 1
+   713 ;; This function calls:
+   714 ;;		Nothing
+   715 ;; This function is called by:
+   716 ;;		_main
+   717 ;; This function uses a non-reentrant model
+   718 ;;
+   719                           
+   720     0600                     _Leitura_AD:	
+   721                           ;psect for function _Leitura_AD
    722                           
-   723                           ;main.c: 177:             PORTDbits.RD0 = 1;
-   724     07AD  1283               	bcf	3,5	;RP0=0, select bank0
-   725     07AE  1303               	bcf	3,6	;RP1=0, select bank0
-   726     07AF  1408               	bsf	8,0	;volatile
-   727                           
-   728                           ;main.c: 178:             PORTDbits.RD3 = 1;
-   729     07B0  1588               	bsf	8,3	;volatile
-   730     07B1                     l698:
-   731                           
-   732                           ;main.c: 179:             _delay((unsigned long)((10)*(4000000/4000.0)));
-   733     07B1  300D               	movlw	13
-   734     07B2  00F9               	movwf	??_ControleCortinas+1
-   735     07B3  30FB               	movlw	251
-   736     07B4  00F8               	movwf	??_ControleCortinas
-   737     07B5                     u117:
-   738     07B5  0BF8               	decfsz	??_ControleCortinas,f
-   739     07B6  2FB5               	goto	u117
-   740     07B7  0BF9               	decfsz	??_ControleCortinas+1,f
-   741     07B8  2FB5               	goto	u117
-   742     07B9  2FBA               	nop2
-   743     07BA                     l700:
-   744                           
-   745                           ;main.c: 180:             PORTDbits.RD0 = 0;
-   746     07BA  1283               	bcf	3,5	;RP0=0, select bank0
-   747     07BB  1303               	bcf	3,6	;RP1=0, select bank0
-   748     07BC  1008               	bcf	8,0	;volatile
-   749     07BD                     l702:
-   750                           
-   751                           ;main.c: 181:             PORTDbits.RD3 = 0;
-   752     07BD  1188               	bcf	8,3	;volatile
-   753     07BE                     l78:
-   754     07BE  0008               	return
-   755     07BF                     __end_of_ControleCortinas:
-   756     0002                     ___latbits      equ	2
-   757     007E                     btemp           set	126	;btemp
-   758     007E                     btemp0          set	126
-   759     007F                     btemp1          set	127
-   760     007E                     wtemp0          set	126
-   761     007F                     wtemp0a         set	127
-   762     007F                     ttemp0a         set	127
-   763     0080                     ltemp0a         set	128
-   764                           
-   765                           	psect	config
-   766                           
-   767                           ;Config register CONFIG @ 0x2007
-   768                           ;	Oscillator Selection bits
-   769                           ;	FOSC = HS, HS oscillator
-   770                           ;	Watchdog Timer Enable bit
-   771                           ;	WDTE = ON, WDT enabled
-   772                           ;	Power-up Timer Enable bit
-   773                           ;	PWRTE = ON, PWRT enabled
-   774                           ;	Brown-out Reset Enable bit
-   775                           ;	BOREN = ON, BOR enabled
-   776                           ;	Low-Voltage (Single-Supply) In-Circuit Serial Programming Enable bit
-   777                           ;	LVP = OFF, RB3 is digital I/O, HV on MCLR must be used for programming
-   778                           ;	Data EEPROM Memory Code Protection bit
-   779                           ;	CPD = OFF, Data EEPROM code protection off
-   780                           ;	Flash Program Memory Write Enable bits
-   781                           ;	WRT = OFF, Write protection off; all program memory may be written to by EECON control
-   782                           ;	In-Circuit Debugger Mode bit
-   783                           ;	DEBUG = 0x1, unprogrammed default
-   784                           ;	Flash Program Memory Code Protection bit
-   785                           ;	CP = OFF, Code protection off
-   786     2007                     	org	8199
-   787     2007  3F76               	dw	16246
+   723                           
+   724                           ;incstack = 0
+   725                           ; Regs used in _Leitura_AD: [wreg+status,2+status,0]
+   726                           ;Leitura_AD@entrada_Ra stored from wreg
+   727     0600  00F1               	movwf	Leitura_AD@entrada_Ra
+   728     0601                     l1079:
+   729                           
+   730                           ;main.c: 151:     ADCON0bits.CHS2 = 0;
+   731     0601  1283               	bcf	3,5	;RP0=0, select bank0
+   732     0602  1303               	bcf	3,6	;RP1=0, select bank0
+   733     0603  129F               	bcf	31,5	;volatile
+   734                           
+   735                           ;main.c: 152:     ADCON0bits.CHS1 = 0;
+   736     0604  121F               	bcf	31,4	;volatile
+   737                           
+   738                           ;main.c: 153:     ADCON0bits.CHS0 = 0;
+   739     0605  119F               	bcf	31,3	;volatile
+   740     0606                     l1081:
+   741                           
+   742                           ;main.c: 156:     if (entrada_Ra == 0) {
+   743     0606  0871               	movf	Leitura_AD@entrada_Ra,w
+   744     0607  1D03               	btfss	3,2
+   745     0608  2E0A               	goto	u481
+   746     0609  2E0B               	goto	u480
+   747     060A                     u481:
+   748     060A  2E0F               	goto	l1085
+   749     060B                     u480:
+   750     060B                     l1083:
+   751                           
+   752                           ;main.c: 157:         ADCON0bits.CHS0 = 0; ADCON0bits.CHS1 = 0; ADCON0bits.CHS2 = 0;
+   753     060B  119F               	bcf	31,3	;volatile
+   754     060C  121F               	bcf	31,4	;volatile
+   755     060D  129F               	bcf	31,5	;volatile
+   756                           
+   757                           ;main.c: 158:     }
+   758     060E  2E2B               	goto	l1097
+   759     060F                     l1085:
+   760     060F  0371               	decf	Leitura_AD@entrada_Ra,w
+   761     0610  1D03               	btfss	3,2
+   762     0611  2E13               	goto	u491
+   763     0612  2E14               	goto	u490
+   764     0613                     u491:
+   765     0613  2E18               	goto	l1089
+   766     0614                     u490:
+   767     0614                     l1087:
+   768                           
+   769                           ;main.c: 160:         ADCON0bits.CHS0 = 1; ADCON0bits.CHS1 = 0; ADCON0bits.CHS2 = 0;
+   770     0614  159F               	bsf	31,3	;volatile
+   771     0615  121F               	bcf	31,4	;volatile
+   772     0616  129F               	bcf	31,5	;volatile
+   773                           
+   774                           ;main.c: 161:     }
+   775     0617  2E2B               	goto	l1097
+   776     0618                     l1089:
+   777     0618  3002               	movlw	2
+   778     0619  0671               	xorwf	Leitura_AD@entrada_Ra,w
+   779     061A  1D03               	btfss	3,2
+   780     061B  2E1D               	goto	u501
+   781     061C  2E1E               	goto	u500
+   782     061D                     u501:
+   783     061D  2E22               	goto	l1093
+   784     061E                     u500:
+   785     061E                     l1091:
+   786                           
+   787                           ;main.c: 163:         ADCON0bits.CHS0 = 0; ADCON0bits.CHS1 = 1; ADCON0bits.CHS2 = 0;
+   788     061E  119F               	bcf	31,3	;volatile
+   789     061F  161F               	bsf	31,4	;volatile
+   790     0620  129F               	bcf	31,5	;volatile
+   791                           
+   792                           ;main.c: 164:     }
+   793     0621  2E2B               	goto	l1097
+   794     0622                     l1093:
+   795     0622  3003               	movlw	3
+   796     0623  0671               	xorwf	Leitura_AD@entrada_Ra,w
+   797     0624  1D03               	btfss	3,2
+   798     0625  2E27               	goto	u511
+   799     0626  2E28               	goto	u510
+   800     0627                     u511:
+   801     0627  2E2B               	goto	l1097
+   802     0628                     u510:
+   803     0628                     l1095:
+   804                           
+   805                           ;main.c: 166:         ADCON0bits.CHS0 = 1; ADCON0bits.CHS1 = 1; ADCON0bits.CHS2 = 0;
+   806     0628  159F               	bsf	31,3	;volatile
+   807     0629  161F               	bsf	31,4	;volatile
+   808     062A  129F               	bcf	31,5	;volatile
+   809     062B                     l1097:
+   810                           
+   811                           ;main.c: 170:     _delay((unsigned long)((20)*(4000000/4000000.0)));
+   812     062B  3006               	movlw	6
+   813     062C  00F0               	movwf	??_Leitura_AD
+   814     062D                     u647:
+   815     062D  0BF0               	decfsz	??_Leitura_AD,f
+   816     062E  2E2D               	goto	u647
+   817     062F  0000               	nop
+   818     0630                     l1099:
+   819                           
+   820                           ;main.c: 173:     ADCON0bits.GO = 1;
+   821     0630  1283               	bcf	3,5	;RP0=0, select bank0
+   822     0631  1303               	bcf	3,6	;RP1=0, select bank0
+   823     0632  151F               	bsf	31,2	;volatile
+   824     0633                     l105:	
+   825                           ;main.c: 176:     while (ADCON0bits.GO == 1);
+   826                           
+   827     0633  191F               	btfsc	31,2	;volatile
+   828     0634  2E36               	goto	u521
+   829     0635  2E37               	goto	u520
+   830     0636                     u521:
+   831     0636  2E33               	goto	l105
+   832     0637                     u520:
+   833     0637                     l1101:
+   834                           
+   835                           ;main.c: 179:     return ADRESH;
+   836     0637  081E               	movf	30,w	;volatile
+   837     0638                     l108:
+   838     0638  0008               	return
+   839     0639                     __end_of_Leitura_AD:
+   840                           
+   841                           	psect	text3
+   842     0764                     __ptext3:	
+   843 ;; *************** function _DHT_Ler_Dados *****************
+   844 ;; Defined at:
+   845 ;;		line 68 in file "./dht_granja.h"
+   846 ;; Parameters:    Size  Location     Type
+   847 ;;		None
+   848 ;; Auto vars:     Size  Location     Type
+   849 ;;  temp_complet    2   13[BANK0 ] unsigned int 
+   850 ;;  temp_dec        1   17[BANK0 ] unsigned char 
+   851 ;;  temp_int        1   16[BANK0 ] unsigned char 
+   852 ;;  rh_int          1   15[BANK0 ] unsigned char 
+   853 ;;  checksum        1   12[BANK0 ] unsigned char 
+   854 ;;  rh_dec          1   11[BANK0 ] unsigned char 
+   855 ;;  check           1   10[BANK0 ] unsigned char 
+   856 ;; Return value:  Size  Location     Type
+   857 ;;                  1    wreg      void 
+   858 ;; Registers used:
+   859 ;;		wreg, status,2, status,0, pclath, btemp1, cstack
+   860 ;; Tracked objects:
+   861 ;;		On entry : 0/0
+   862 ;;		On exit  : 0/0
+   863 ;;		Unchanged: 0/0
+   864 ;; Data sizes:     COMMON   BANK0   BANK1   BANK3   BANK2
+   865 ;;      Params:         0       0       0       0       0
+   866 ;;      Locals:         0       8       0       0       0
+   867 ;;      Temps:          0      10       0       0       0
+   868 ;;      Totals:         0      18       0       0       0
+   869 ;;Total ram usage:       18 bytes
+   870 ;; Hardware stack levels used: 1
+   871 ;; Hardware stack levels required when called: 1
+   872 ;; This function calls:
+   873 ;;		_DHT_Check_Response
+   874 ;;		_DHT_Read_Byte
+   875 ;;		_DHT_Start_Signal
+   876 ;;		___lwdiv
+   877 ;; This function is called by:
+   878 ;;		_main
+   879 ;; This function uses a non-reentrant model
+   880 ;;
+   881                           
+   882     0764                     _DHT_Ler_Dados:	
+   883                           ;psect for function _DHT_Ler_Dados
+   884                           
+   885     0764                     l1039:	
+   886                           ;incstack = 0
+   887                           ; Regs used in _DHT_Ler_Dados: [wreg+status,2+status,0+pclath+btemp1+cstack]
+   888                           
+   889                           
+   890                           ;./dht_granja.h: 69:     unsigned char check;;./dht_granja.h: 70:     unsigned char rh_i
+      +                          nt, rh_dec, temp_int, temp_dec, checksum;;./dht_granja.h: 71:     unsigned int temp_comp
+      +                          leta;;./dht_granja.h: 73:     DHT_Start_Signal();
+   891     0764  120A  118A  25A0  120A  118A  	fcall	_DHT_Start_Signal
+   892     0769                     l1041:
+   893                           
+   894                           ;./dht_granja.h: 74:     check = DHT_Check_Response();
+   895     0769  120A  118A  25BA  120A  118A  	fcall	_DHT_Check_Response
+   896     076E  1283               	bcf	3,5	;RP0=0, select bank0
+   897     076F  1303               	bcf	3,6	;RP1=0, select bank0
+   898     0770  00AA               	movwf	DHT_Ler_Dados@check
+   899     0771                     l1043:
+   900                           
+   901                           ;./dht_granja.h: 76:     if (check == 1) {
+   902     0771  032A               	decf	DHT_Ler_Dados@check,w
+   903     0772  1D03               	btfss	3,2
+   904     0773  2F75               	goto	u451
+   905     0774  2F76               	goto	u450
+   906     0775                     u451:
+   907     0775  2FF0               	goto	l69
+   908     0776                     u450:
+   909     0776                     l1045:
+   910                           
+   911                           ;./dht_granja.h: 77:         rh_int = DHT_Read_Byte();
+   912     0776  120A  118A  25D7  120A  118A  	fcall	_DHT_Read_Byte
+   913     077B  1283               	bcf	3,5	;RP0=0, select bank0
+   914     077C  1303               	bcf	3,6	;RP1=0, select bank0
+   915     077D  00AF               	movwf	DHT_Ler_Dados@rh_int
+   916                           
+   917                           ;./dht_granja.h: 78:         rh_dec = DHT_Read_Byte();
+   918     077E  120A  118A  25D7  120A  118A  	fcall	_DHT_Read_Byte
+   919     0783  1283               	bcf	3,5	;RP0=0, select bank0
+   920     0784  1303               	bcf	3,6	;RP1=0, select bank0
+   921     0785  00AB               	movwf	DHT_Ler_Dados@rh_dec
+   922                           
+   923                           ;./dht_granja.h: 79:         temp_int = DHT_Read_Byte();
+   924     0786  120A  118A  25D7  120A  118A  	fcall	_DHT_Read_Byte
+   925     078B  1283               	bcf	3,5	;RP0=0, select bank0
+   926     078C  1303               	bcf	3,6	;RP1=0, select bank0
+   927     078D  00B0               	movwf	DHT_Ler_Dados@temp_int
+   928                           
+   929                           ;./dht_granja.h: 80:         temp_dec = DHT_Read_Byte();
+   930     078E  120A  118A  25D7  120A  118A  	fcall	_DHT_Read_Byte
+   931     0793  1283               	bcf	3,5	;RP0=0, select bank0
+   932     0794  1303               	bcf	3,6	;RP1=0, select bank0
+   933     0795  00B1               	movwf	DHT_Ler_Dados@temp_dec
+   934                           
+   935                           ;./dht_granja.h: 81:         checksum = DHT_Read_Byte();
+   936     0796  120A  118A  25D7  120A  118A  	fcall	_DHT_Read_Byte
+   937     079B  1283               	bcf	3,5	;RP0=0, select bank0
+   938     079C  1303               	bcf	3,6	;RP1=0, select bank0
+   939     079D  00AC               	movwf	DHT_Ler_Dados@checksum
+   940     079E                     l1047:
+   941                           
+   942                           ;./dht_granja.h: 83:         if (checksum == ((rh_int + rh_dec + temp_int + temp_dec) & 
+      +                          0xFF)) {
+   943     079E  082F               	movf	DHT_Ler_Dados@rh_int,w
+   944     079F  072B               	addwf	DHT_Ler_Dados@rh_dec,w
+   945     07A0  00A0               	movwf	??_DHT_Ler_Dados
+   946     07A1  01A1               	clrf	??_DHT_Ler_Dados+1
+   947     07A2  0DA1               	rlf	??_DHT_Ler_Dados+1,f
+   948     07A3  0830               	movf	DHT_Ler_Dados@temp_int,w
+   949     07A4  0720               	addwf	??_DHT_Ler_Dados,w
+   950     07A5  00A2               	movwf	??_DHT_Ler_Dados+2
+   951     07A6  3000               	movlw	0
+   952     07A7  1803               	skipnc
+   953     07A8  3001               	movlw	1
+   954     07A9  0721               	addwf	??_DHT_Ler_Dados+1,w
+   955     07AA  00A3               	movwf	??_DHT_Ler_Dados+3
+   956     07AB  0831               	movf	DHT_Ler_Dados@temp_dec,w
+   957     07AC  0722               	addwf	??_DHT_Ler_Dados+2,w
+   958     07AD  00A4               	movwf	??_DHT_Ler_Dados+4
+   959     07AE  3000               	movlw	0
+   960     07AF  1803               	skipnc
+   961     07B0  3001               	movlw	1
+   962     07B1  0723               	addwf	??_DHT_Ler_Dados+3,w
+   963     07B2  00A5               	movwf	??_DHT_Ler_Dados+5
+   964     07B3  30FF               	movlw	255
+   965     07B4  0524               	andwf	??_DHT_Ler_Dados+4,w
+   966     07B5  00A6               	movwf	??_DHT_Ler_Dados+6
+   967     07B6  3000               	movlw	0
+   968     07B7  0525               	andwf	??_DHT_Ler_Dados+5,w
+   969     07B8  00A7               	movwf	??_DHT_Ler_Dados+7
+   970     07B9  082C               	movf	DHT_Ler_Dados@checksum,w
+   971     07BA  00A8               	movwf	??_DHT_Ler_Dados+8
+   972     07BB  01A9               	clrf	??_DHT_Ler_Dados+9
+   973     07BC  0827               	movf	??_DHT_Ler_Dados+7,w
+   974     07BD  0629               	xorwf	??_DHT_Ler_Dados+9,w
+   975     07BE  1D03               	skipz
+   976     07BF  2FC2               	goto	u465
+   977     07C0  0826               	movf	??_DHT_Ler_Dados+6,w
+   978     07C1  0628               	xorwf	??_DHT_Ler_Dados+8,w
+   979     07C2                     u465:
+   980     07C2  1D03               	skipz
+   981     07C3  2FC5               	goto	u461
+   982     07C4  2FC6               	goto	u460
+   983     07C5                     u461:
+   984     07C5  2FF0               	goto	l69
+   985     07C6                     u460:
+   986     07C6                     l1049:
+   987                           
+   988                           ;./dht_granja.h: 86:             temp_completa = (unsigned int)((temp_int << 8) | temp_d
+      +                          ec);
+   989     07C6  0831               	movf	DHT_Ler_Dados@temp_dec,w
+   990     07C7  00A0               	movwf	??_DHT_Ler_Dados
+   991     07C8  01A1               	clrf	??_DHT_Ler_Dados+1
+   992     07C9  0830               	movf	DHT_Ler_Dados@temp_int,w
+   993     07CA  00A2               	movwf	??_DHT_Ler_Dados+2
+   994     07CB  01A3               	clrf	??_DHT_Ler_Dados+3
+   995     07CC  0822               	movf	??_DHT_Ler_Dados+2,w
+   996     07CD  00A3               	movwf	??_DHT_Ler_Dados+3
+   997     07CE  01A2               	clrf	??_DHT_Ler_Dados+2
+   998     07CF  0820               	movf	??_DHT_Ler_Dados,w
+   999     07D0  0422               	iorwf	??_DHT_Ler_Dados+2,w
+  1000     07D1  00AD               	movwf	DHT_Ler_Dados@temp_completa
+  1001     07D2  0821               	movf	??_DHT_Ler_Dados+1,w
+  1002     07D3  0423               	iorwf	??_DHT_Ler_Dados+3,w
+  1003     07D4  00AE               	movwf	DHT_Ler_Dados@temp_completa+1
+  1004     07D5                     l1051:
+  1005                           
+  1006                           ;./dht_granja.h: 88:             if (temp_completa & 0x8000) temp_completa &= 0x7FFF;
+  1007     07D5  1FAE               	btfss	DHT_Ler_Dados@temp_completa+1,7
+  1008     07D6  2FD8               	goto	u471
+  1009     07D7  2FD9               	goto	u470
+  1010     07D8                     u471:
+  1011     07D8  2FDD               	goto	l1055
+  1012     07D9                     u470:
+  1013     07D9                     l1053:
+  1014     07D9  30FF               	movlw	255
+  1015     07DA  05AD               	andwf	DHT_Ler_Dados@temp_completa,f
+  1016     07DB  307F               	movlw	127
+  1017     07DC  05AE               	andwf	DHT_Ler_Dados@temp_completa+1,f
+  1018     07DD                     l1055:
+  1019                           
+  1020                           ;./dht_granja.h: 90:             dht_temperatura = (unsigned char)(temp_completa / 10);
+  1021     07DD  300A               	movlw	10
+  1022     07DE  00F0               	movwf	___lwdiv@divisor
+  1023     07DF  3000               	movlw	0
+  1024     07E0  00F1               	movwf	___lwdiv@divisor+1
+  1025     07E1  082E               	movf	DHT_Ler_Dados@temp_completa+1,w
+  1026     07E2  00F3               	movwf	___lwdiv@dividend+1
+  1027     07E3  082D               	movf	DHT_Ler_Dados@temp_completa,w
+  1028     07E4  00F2               	movwf	___lwdiv@dividend
+  1029     07E5  120A  118A  2639  120A  118A  	fcall	___lwdiv
+  1030     07EA  0870               	movf	?___lwdiv,w
+  1031     07EB  1283               	bcf	3,5	;RP0=0, select bank0
+  1032     07EC  1303               	bcf	3,6	;RP1=0, select bank0
+  1033     07ED  00B5               	movwf	_dht_temperatura
+  1034     07EE                     l1057:
+  1035                           
+  1036                           ;./dht_granja.h: 91:             dht_umidade = rh_int;
+  1037     07EE  082F               	movf	DHT_Ler_Dados@rh_int,w
+  1038     07EF  00B4               	movwf	_dht_umidade
+  1039     07F0                     l69:
+  1040     07F0  0008               	return
+  1041     07F1                     __end_of_DHT_Ler_Dados:
+  1042                           
+  1043                           	psect	text4
+  1044     0639                     __ptext4:	
+  1045 ;; *************** function ___lwdiv *****************
+  1046 ;; Defined at:
+  1047 ;;		line 5 in file "C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwdiv.c"
+  1048 ;; Parameters:    Size  Location     Type
+  1049 ;;  divisor         2    0[COMMON] unsigned int 
+  1050 ;;  dividend        2    2[COMMON] unsigned int 
+  1051 ;; Auto vars:     Size  Location     Type
+  1052 ;;  quotient        2    4[COMMON] unsigned int 
+  1053 ;;  counter         1    6[COMMON] unsigned char 
+  1054 ;; Return value:  Size  Location     Type
+  1055 ;;                  2    0[COMMON] unsigned int 
+  1056 ;; Registers used:
+  1057 ;;		wreg, status,2, status,0
+  1058 ;; Tracked objects:
+  1059 ;;		On entry : 0/0
+  1060 ;;		On exit  : 0/0
+  1061 ;;		Unchanged: 0/0
+  1062 ;; Data sizes:     COMMON   BANK0   BANK1   BANK3   BANK2
+  1063 ;;      Params:         4       0       0       0       0
+  1064 ;;      Locals:         3       0       0       0       0
+  1065 ;;      Temps:          0       0       0       0       0
+  1066 ;;      Totals:         7       0       0       0       0
+  1067 ;;Total ram usage:        7 bytes
+  1068 ;; Hardware stack levels used: 1
+  1069 ;; This function calls:
+  1070 ;;		Nothing
+  1071 ;; This function is called by:
+  1072 ;;		_DHT_Ler_Dados
+  1073 ;; This function uses a non-reentrant model
+  1074 ;;
+  1075                           
+  1076     0639                     ___lwdiv:	
+  1077                           ;psect for function ___lwdiv
+  1078                           
+  1079     0639                     l1013:	
+  1080                           ;incstack = 0
+  1081                           ; Regs used in ___lwdiv: [wreg+status,2+status,0]
+  1082                           
+  1083     0639  01F4               	clrf	___lwdiv@quotient
+  1084     063A  01F5               	clrf	___lwdiv@quotient+1
+  1085     063B                     l1015:
+  1086     063B  0870               	movf	___lwdiv@divisor,w
+  1087     063C  0471               	iorwf	___lwdiv@divisor+1,w
+  1088     063D  1903               	btfsc	3,2
+  1089     063E  2E40               	goto	u381
+  1090     063F  2E41               	goto	u380
+  1091     0640                     u381:
+  1092     0640  2E76               	goto	l1035
+  1093     0641                     u380:
+  1094     0641                     l1017:
+  1095     0641  3001               	movlw	1
+  1096     0642  00F6               	movwf	___lwdiv@counter
+  1097     0643  2E4D               	goto	l1023
+  1098     0644                     l1019:
+  1099     0644  3001               	movlw	1
+  1100     0645                     u395:
+  1101     0645  1003               	clrc
+  1102     0646  0DF0               	rlf	___lwdiv@divisor,f
+  1103     0647  0DF1               	rlf	___lwdiv@divisor+1,f
+  1104     0648  3EFF               	addlw	-1
+  1105     0649  1D03               	skipz
+  1106     064A  2E45               	goto	u395
+  1107     064B                     l1021:
+  1108     064B  3001               	movlw	1
+  1109     064C  07F6               	addwf	___lwdiv@counter,f
+  1110     064D                     l1023:
+  1111     064D  1FF1               	btfss	___lwdiv@divisor+1,7
+  1112     064E  2E50               	goto	u401
+  1113     064F  2E51               	goto	u400
+  1114     0650                     u401:
+  1115     0650  2E44               	goto	l1019
+  1116     0651                     u400:
+  1117     0651                     l1025:
+  1118     0651  3001               	movlw	1
+  1119     0652                     u415:
+  1120     0652  1003               	clrc
+  1121     0653  0DF4               	rlf	___lwdiv@quotient,f
+  1122     0654  0DF5               	rlf	___lwdiv@quotient+1,f
+  1123     0655  3EFF               	addlw	-1
+  1124     0656  1D03               	skipz
+  1125     0657  2E52               	goto	u415
+  1126     0658  0871               	movf	___lwdiv@divisor+1,w
+  1127     0659  0273               	subwf	___lwdiv@dividend+1,w
+  1128     065A  1D03               	skipz
+  1129     065B  2E5E               	goto	u425
+  1130     065C  0870               	movf	___lwdiv@divisor,w
+  1131     065D  0272               	subwf	___lwdiv@dividend,w
+  1132     065E                     u425:
+  1133     065E  1C03               	skipc
+  1134     065F  2E61               	goto	u421
+  1135     0660  2E62               	goto	u420
+  1136     0661                     u421:
+  1137     0661  2E69               	goto	l1031
+  1138     0662                     u420:
+  1139     0662                     l1027:
+  1140     0662  0870               	movf	___lwdiv@divisor,w
+  1141     0663  02F2               	subwf	___lwdiv@dividend,f
+  1142     0664  0871               	movf	___lwdiv@divisor+1,w
+  1143     0665  1C03               	skipc
+  1144     0666  03F3               	decf	___lwdiv@dividend+1,f
+  1145     0667  02F3               	subwf	___lwdiv@dividend+1,f
+  1146     0668                     l1029:
+  1147     0668  1474               	bsf	___lwdiv@quotient,0
+  1148     0669                     l1031:
+  1149     0669  3001               	movlw	1
+  1150     066A                     u435:
+  1151     066A  1003               	clrc
+  1152     066B  0CF1               	rrf	___lwdiv@divisor+1,f
+  1153     066C  0CF0               	rrf	___lwdiv@divisor,f
+  1154     066D  3EFF               	addlw	-1
+  1155     066E  1D03               	skipz
+  1156     066F  2E6A               	goto	u435
+  1157     0670                     l1033:
+  1158     0670  3001               	movlw	1
+  1159     0671  02F6               	subwf	___lwdiv@counter,f
+  1160     0672  1D03               	btfss	3,2
+  1161     0673  2E75               	goto	u441
+  1162     0674  2E76               	goto	u440
+  1163     0675                     u441:
+  1164     0675  2E51               	goto	l1025
+  1165     0676                     u440:
+  1166     0676                     l1035:
+  1167     0676  0875               	movf	___lwdiv@quotient+1,w
+  1168     0677  00F1               	movwf	?___lwdiv+1
+  1169     0678  0874               	movf	___lwdiv@quotient,w
+  1170     0679  00F0               	movwf	?___lwdiv
+  1171     067A                     l511:
+  1172     067A  0008               	return
+  1173     067B                     __end_of___lwdiv:
+  1174                           
+  1175                           	psect	text5
+  1176     05A0                     __ptext5:	
+  1177 ;; *************** function _DHT_Start_Signal *****************
+  1178 ;; Defined at:
+  1179 ;;		line 27 in file "./dht_granja.h"
+  1180 ;; Parameters:    Size  Location     Type
+  1181 ;;		None
+  1182 ;; Auto vars:     Size  Location     Type
+  1183 ;;		None
+  1184 ;; Return value:  Size  Location     Type
+  1185 ;;                  1    wreg      void 
+  1186 ;; Registers used:
+  1187 ;;		wreg
+  1188 ;; Tracked objects:
+  1189 ;;		On entry : 0/0
+  1190 ;;		On exit  : 0/0
+  1191 ;;		Unchanged: 0/0
+  1192 ;; Data sizes:     COMMON   BANK0   BANK1   BANK3   BANK2
+  1193 ;;      Params:         0       0       0       0       0
+  1194 ;;      Locals:         0       0       0       0       0
+  1195 ;;      Temps:          2       0       0       0       0
+  1196 ;;      Totals:         2       0       0       0       0
+  1197 ;;Total ram usage:        2 bytes
+  1198 ;; Hardware stack levels used: 1
+  1199 ;; This function calls:
+  1200 ;;		Nothing
+  1201 ;; This function is called by:
+  1202 ;;		_DHT_Ler_Dados
+  1203 ;; This function uses a non-reentrant model
+  1204 ;;
+  1205                           
+  1206     05A0                     _DHT_Start_Signal:	
+  1207                           ;psect for function _DHT_Start_Signal
+  1208                           
+  1209     05A0                     l933:	
+  1210                           ;incstack = 0
+  1211                           ; Regs used in _DHT_Start_Signal: [wreg]
+  1212                           
+  1213                           
+  1214                           ;./dht_granja.h: 28:     TRISBbits.TRISB1 = 0;
+  1215     05A0  1683               	bsf	3,5	;RP0=1, select bank1
+  1216     05A1  1303               	bcf	3,6	;RP1=0, select bank1
+  1217     05A2  1086               	bcf	6,1	;volatile
+  1218                           
+  1219                           ;./dht_granja.h: 29:     PORTBbits.RB1 = 0;
+  1220     05A3  1283               	bcf	3,5	;RP0=0, select bank0
+  1221     05A4  1303               	bcf	3,6	;RP1=0, select bank0
+  1222     05A5  1086               	bcf	6,1	;volatile
+  1223     05A6                     l935:
+  1224                           
+  1225                           ;./dht_granja.h: 30:     _delay((unsigned long)((18)*(4000000/4000.0)));
+  1226     05A6  3018               	movlw	24
+  1227     05A7  00F1               	movwf	??_DHT_Start_Signal+1
+  1228     05A8  305F               	movlw	95
+  1229     05A9  00F0               	movwf	??_DHT_Start_Signal
+  1230     05AA                     u657:
+  1231     05AA  0BF0               	decfsz	??_DHT_Start_Signal,f
+  1232     05AB  2DAA               	goto	u657
+  1233     05AC  0BF1               	decfsz	??_DHT_Start_Signal+1,f
+  1234     05AD  2DAA               	goto	u657
+  1235     05AE                     l937:
+  1236                           
+  1237                           ;./dht_granja.h: 31:     PORTBbits.RB1 = 1;
+  1238     05AE  1283               	bcf	3,5	;RP0=0, select bank0
+  1239     05AF  1303               	bcf	3,6	;RP1=0, select bank0
+  1240     05B0  1486               	bsf	6,1	;volatile
+  1241                           
+  1242                           ;./dht_granja.h: 32:     _delay((unsigned long)((30)*(4000000/4000000.0)));
+  1243     05B1  3009               	movlw	9
+  1244     05B2  00F0               	movwf	??_DHT_Start_Signal
+  1245     05B3                     u667:
+  1246     05B3  0BF0               	decfsz	??_DHT_Start_Signal,f
+  1247     05B4  2DB3               	goto	u667
+  1248     05B5  2DB6               	nop2
+  1249     05B6                     l939:
+  1250                           
+  1251                           ;./dht_granja.h: 33:     TRISBbits.TRISB1 = 1;
+  1252     05B6  1683               	bsf	3,5	;RP0=1, select bank1
+  1253     05B7  1303               	bcf	3,6	;RP1=0, select bank1
+  1254     05B8  1486               	bsf	6,1	;volatile
+  1255     05B9                     l45:
+  1256     05B9  0008               	return
+  1257     05BA                     __end_of_DHT_Start_Signal:
+  1258                           
+  1259                           	psect	text6
+  1260     05D7                     __ptext6:	
+  1261 ;; *************** function _DHT_Read_Byte *****************
+  1262 ;; Defined at:
+  1263 ;;		line 48 in file "./dht_granja.h"
+  1264 ;; Parameters:    Size  Location     Type
+  1265 ;;		None
+  1266 ;; Auto vars:     Size  Location     Type
+  1267 ;;  resultado       1    2[COMMON] unsigned char 
+  1268 ;;  i               1    1[COMMON] unsigned char 
+  1269 ;; Return value:  Size  Location     Type
+  1270 ;;                  1    wreg      unsigned char 
+  1271 ;; Registers used:
+  1272 ;;		wreg, status,2, status,0
+  1273 ;; Tracked objects:
+  1274 ;;		On entry : 0/0
+  1275 ;;		On exit  : 0/0
+  1276 ;;		Unchanged: 0/0
+  1277 ;; Data sizes:     COMMON   BANK0   BANK1   BANK3   BANK2
+  1278 ;;      Params:         0       0       0       0       0
+  1279 ;;      Locals:         2       0       0       0       0
+  1280 ;;      Temps:          1       0       0       0       0
+  1281 ;;      Totals:         3       0       0       0       0
+  1282 ;;Total ram usage:        3 bytes
+  1283 ;; Hardware stack levels used: 1
+  1284 ;; This function calls:
+  1285 ;;		Nothing
+  1286 ;; This function is called by:
+  1287 ;;		_DHT_Ler_Dados
+  1288 ;; This function uses a non-reentrant model
+  1289 ;;
+  1290                           
+  1291     05D7                     _DHT_Read_Byte:	
+  1292                           ;psect for function _DHT_Read_Byte
+  1293                           
+  1294     05D7                     l957:	
+  1295                           ;incstack = 0
+  1296                           ; Regs used in _DHT_Read_Byte: [wreg+status,2+status,0]
+  1297                           
+  1298                           
+  1299                           ;./dht_granja.h: 49:     unsigned char i, resultado = 0;
+  1300     05D7  01F2               	clrf	DHT_Read_Byte@resultado
+  1301                           
+  1302                           ;./dht_granja.h: 50:     for (i = 0; i < 8; i++) {
+  1303     05D8  01F1               	clrf	DHT_Read_Byte@i
+  1304     05D9                     l55:
+  1305     05D9  1283               	bcf	3,5	;RP0=0, select bank0
+  1306     05DA  1303               	bcf	3,6	;RP1=0, select bank0
+  1307     05DB  1C86               	btfss	6,1	;volatile
+  1308     05DC  2DDE               	goto	u341
+  1309     05DD  2DDF               	goto	u340
+  1310     05DE                     u341:
+  1311     05DE  2DD9               	goto	l55
+  1312     05DF                     u340:
+  1313     05DF                     l963:
+  1314                           
+  1315                           ;./dht_granja.h: 53:         _delay((unsigned long)((30)*(4000000/4000000.0)));
+  1316     05DF  3009               	movlw	9
+  1317     05E0  00F0               	movwf	??_DHT_Read_Byte
+  1318     05E1                     u677:
+  1319     05E1  0BF0               	decfsz	??_DHT_Read_Byte,f
+  1320     05E2  2DE1               	goto	u677
+  1321     05E3  2DE4               	nop2
+  1322     05E4                     l965:
+  1323                           
+  1324                           ;./dht_granja.h: 55:         if (PORTBbits.RB1 == 1) {
+  1325     05E4  1283               	bcf	3,5	;RP0=0, select bank0
+  1326     05E5  1303               	bcf	3,6	;RP1=0, select bank0
+  1327     05E6  1C86               	btfss	6,1	;volatile
+  1328     05E7  2DE9               	goto	u351
+  1329     05E8  2DEA               	goto	u350
+  1330     05E9                     u351:
+  1331     05E9  2DF2               	goto	l969
+  1332     05EA                     u350:
+  1333     05EA                     l967:
+  1334                           
+  1335                           ;./dht_granja.h: 57:             resultado = (unsigned char)((resultado << 1) | 1);
+  1336     05EA  1403               	setc
+  1337     05EB  0D72               	rlf	DHT_Read_Byte@resultado,w
+  1338     05EC  00F2               	movwf	DHT_Read_Byte@resultado
+  1339     05ED                     l59:	
+  1340                           ;./dht_granja.h: 58:             while(PORTBbits.RB1 == 1);
+  1341                           
+  1342     05ED  1886               	btfsc	6,1	;volatile
+  1343     05EE  2DF0               	goto	u361
+  1344     05EF  2DF1               	goto	u360
+  1345     05F0                     u361:
+  1346     05F0  2DED               	goto	l59
+  1347     05F1                     u360:
+  1348     05F1  2DF6               	goto	l62
+  1349     05F2                     l969:
+  1350                           
+  1351                           ;./dht_granja.h: 61:             resultado = (unsigned char)(resultado << 1);
+  1352     05F2  0872               	movf	DHT_Read_Byte@resultado,w
+  1353     05F3  00F0               	movwf	??_DHT_Read_Byte
+  1354     05F4  0770               	addwf	??_DHT_Read_Byte,w
+  1355     05F5  00F2               	movwf	DHT_Read_Byte@resultado
+  1356     05F6                     l62:	
+  1357                           ;./dht_granja.h: 62:         }
+  1358                           
+  1359                           
+  1360                           ;./dht_granja.h: 63:     }
+  1361     05F6  3001               	movlw	1
+  1362     05F7  07F1               	addwf	DHT_Read_Byte@i,f
+  1363     05F8                     l971:
+  1364     05F8  3008               	movlw	8
+  1365     05F9  0271               	subwf	DHT_Read_Byte@i,w
+  1366     05FA  1C03               	skipc
+  1367     05FB  2DFD               	goto	u371
+  1368     05FC  2DFE               	goto	u370
+  1369     05FD                     u371:
+  1370     05FD  2DD9               	goto	l55
+  1371     05FE                     u370:
+  1372     05FE                     l973:
+  1373                           
+  1374                           ;./dht_granja.h: 64:     return resultado;
+  1375     05FE  0872               	movf	DHT_Read_Byte@resultado,w
+  1376     05FF                     l63:
+  1377     05FF  0008               	return
+  1378     0600                     __end_of_DHT_Read_Byte:
+  1379                           
+  1380                           	psect	text7
+  1381     05BA                     __ptext7:	
+  1382 ;; *************** function _DHT_Check_Response *****************
+  1383 ;; Defined at:
+  1384 ;;		line 36 in file "./dht_granja.h"
+  1385 ;; Parameters:    Size  Location     Type
+  1386 ;;		None
+  1387 ;; Auto vars:     Size  Location     Type
+  1388 ;;		None
+  1389 ;; Return value:  Size  Location     Type
+  1390 ;;                  1    wreg      unsigned char 
+  1391 ;; Registers used:
+  1392 ;;		wreg
+  1393 ;; Tracked objects:
+  1394 ;;		On entry : 0/0
+  1395 ;;		On exit  : 0/0
+  1396 ;;		Unchanged: 0/0
+  1397 ;; Data sizes:     COMMON   BANK0   BANK1   BANK3   BANK2
+  1398 ;;      Params:         0       0       0       0       0
+  1399 ;;      Locals:         0       0       0       0       0
+  1400 ;;      Temps:          1       0       0       0       0
+  1401 ;;      Totals:         1       0       0       0       0
+  1402 ;;Total ram usage:        1 bytes
+  1403 ;; Hardware stack levels used: 1
+  1404 ;; This function calls:
+  1405 ;;		Nothing
+  1406 ;; This function is called by:
+  1407 ;;		_DHT_Ler_Dados
+  1408 ;; This function uses a non-reentrant model
+  1409 ;;
+  1410                           
+  1411     05BA                     _DHT_Check_Response:	
+  1412                           ;psect for function _DHT_Check_Response
+  1413                           
+  1414     05BA                     l941:	
+  1415                           ;incstack = 0
+  1416                           ; Regs used in _DHT_Check_Response: [wreg]
+  1417                           
+  1418                           
+  1419                           ;./dht_granja.h: 37:     _delay((unsigned long)((40)*(4000000/4000000.0)));
+  1420     05BA  300D               	movlw	13
+  1421     05BB  00F0               	movwf	??_DHT_Check_Response
+  1422     05BC                     u687:
+  1423     05BC  0BF0               	decfsz	??_DHT_Check_Response,f
+  1424     05BD  2DBC               	goto	u687
+  1425     05BE                     l943:
+  1426                           
+  1427                           ;./dht_granja.h: 38:     if (PORTBbits.RB1 == 0) {
+  1428     05BE  1283               	bcf	3,5	;RP0=0, select bank0
+  1429     05BF  1303               	bcf	3,6	;RP1=0, select bank0
+  1430     05C0  1886               	btfsc	6,1	;volatile
+  1431     05C1  2DC3               	goto	u321
+  1432     05C2  2DC4               	goto	u320
+  1433     05C3                     u321:
+  1434     05C3  2DD5               	goto	l953
+  1435     05C4                     u320:
+  1436     05C4                     l945:
+  1437                           
+  1438                           ;./dht_granja.h: 39:         _delay((unsigned long)((80)*(4000000/4000000.0)));
+  1439     05C4  301A               	movlw	26
+  1440     05C5  00F0               	movwf	??_DHT_Check_Response
+  1441     05C6                     u697:
+  1442     05C6  0BF0               	decfsz	??_DHT_Check_Response,f
+  1443     05C7  2DC6               	goto	u697
+  1444     05C8  0000               	nop
+  1445     05C9                     l947:
+  1446                           
+  1447                           ;./dht_granja.h: 40:         if (PORTBbits.RB1 == 1) {
+  1448     05C9  1283               	bcf	3,5	;RP0=0, select bank0
+  1449     05CA  1303               	bcf	3,6	;RP1=0, select bank0
+  1450     05CB  1C86               	btfss	6,1	;volatile
+  1451     05CC  2DCE               	goto	u331
+  1452     05CD  2DCF               	goto	u330
+  1453     05CE                     u331:
+  1454     05CE  2DD5               	goto	l953
+  1455     05CF                     u330:
+  1456     05CF                     l949:
+  1457                           
+  1458                           ;./dht_granja.h: 41:             _delay((unsigned long)((40)*(4000000/4000000.0)));
+  1459     05CF  300D               	movlw	13
+  1460     05D0  00F0               	movwf	??_DHT_Check_Response
+  1461     05D1                     u707:
+  1462     05D1  0BF0               	decfsz	??_DHT_Check_Response,f
+  1463     05D2  2DD1               	goto	u707
+  1464                           
+  1465                           ;./dht_granja.h: 42:             return 1;
+  1466     05D3  3001               	movlw	1
+  1467     05D4  2DD6               	goto	l50
+  1468     05D5                     l953:
+  1469                           
+  1470                           ;./dht_granja.h: 45:     return 0;
+  1471     05D5  3000               	movlw	0
+  1472     05D6                     l50:
+  1473     05D6  0008               	return
+  1474     05D7                     __end_of_DHT_Check_Response:
+  1475                           
+  1476                           	psect	text8
+  1477     053A                     __ptext8:	
+  1478 ;; *************** function _Controle_Silo *****************
+  1479 ;; Defined at:
+  1480 ;;		line 288 in file "main.c"
+  1481 ;; Parameters:    Size  Location     Type
+  1482 ;;		None
+  1483 ;; Auto vars:     Size  Location     Type
+  1484 ;;		None
+  1485 ;; Return value:  Size  Location     Type
+  1486 ;;                  1    wreg      void 
+  1487 ;; Registers used:
+  1488 ;;		wreg
+  1489 ;; Tracked objects:
+  1490 ;;		On entry : 0/0
+  1491 ;;		On exit  : 0/0
+  1492 ;;		Unchanged: 0/0
+  1493 ;; Data sizes:     COMMON   BANK0   BANK1   BANK3   BANK2
+  1494 ;;      Params:         0       0       0       0       0
+  1495 ;;      Locals:         0       0       0       0       0
+  1496 ;;      Temps:          0       0       0       0       0
+  1497 ;;      Totals:         0       0       0       0       0
+  1498 ;;Total ram usage:        0 bytes
+  1499 ;; Hardware stack levels used: 1
+  1500 ;; This function calls:
+  1501 ;;		Nothing
+  1502 ;; This function is called by:
+  1503 ;;		_main
+  1504 ;; This function uses a non-reentrant model
+  1505 ;;
+  1506                           
+  1507     053A                     _Controle_Silo:	
+  1508                           ;psect for function _Controle_Silo
+  1509                           
+  1510     053A                     l1143:	
+  1511                           ;incstack = 0
+  1512                           ; Regs used in _Controle_Silo: [wreg]
+  1513                           
+  1514                           
+  1515                           ;main.c: 293:     if (v_peso < 51) {
+  1516     053A  3033               	movlw	51
+  1517     053B  1283               	bcf	3,5	;RP0=0, select bank0
+  1518     053C  1303               	bcf	3,6	;RP1=0, select bank0
+  1519     053D  0237               	subwf	_v_peso,w
+  1520     053E  1803               	skipnc
+  1521     053F  2D41               	goto	u611
+  1522     0540  2D42               	goto	u610
+  1523     0541                     u611:
+  1524     0541  2D45               	goto	l143
+  1525     0542                     u610:
+  1526     0542                     l1145:
+  1527                           
+  1528                           ;main.c: 294:         PORTDbits.RD4 = 1;
+  1529     0542  1608               	bsf	8,4	;volatile
+  1530                           
+  1531                           ;main.c: 295:         PORTDbits.RD6 = 0;
+  1532     0543  1308               	bcf	8,6	;volatile
+  1533                           
+  1534                           ;main.c: 296:     } else {
+  1535     0544  2D47               	goto	l145
+  1536     0545                     l143:
+  1537                           
+  1538                           ;main.c: 297:         PORTDbits.RD4 = 0;
+  1539     0545  1208               	bcf	8,4	;volatile
+  1540                           
+  1541                           ;main.c: 298:         PORTDbits.RD6 = 1;
+  1542     0546  1708               	bsf	8,6	;volatile
+  1543     0547                     l145:
+  1544     0547  0008               	return
+  1545     0548                     __end_of_Controle_Silo:
+  1546                           
+  1547                           	psect	text9
+  1548     06D8                     __ptext9:	
+  1549 ;; *************** function _Controle_Inteligente *****************
+  1550 ;; Defined at:
+  1551 ;;		line 227 in file "main.c"
+  1552 ;; Parameters:    Size  Location     Type
+  1553 ;;		None
+  1554 ;; Auto vars:     Size  Location     Type
+  1555 ;;		None
+  1556 ;; Return value:  Size  Location     Type
+  1557 ;;                  1    wreg      void 
+  1558 ;; Registers used:
+  1559 ;;		wreg, status,2, status,0, pclath, cstack
+  1560 ;; Tracked objects:
+  1561 ;;		On entry : 0/0
+  1562 ;;		On exit  : 0/0
+  1563 ;;		Unchanged: 0/0
+  1564 ;; Data sizes:     COMMON   BANK0   BANK1   BANK3   BANK2
+  1565 ;;      Params:         0       0       0       0       0
+  1566 ;;      Locals:         0       0       0       0       0
+  1567 ;;      Temps:          3       0       0       0       0
+  1568 ;;      Totals:         3       0       0       0       0
+  1569 ;;Total ram usage:        3 bytes
+  1570 ;; Hardware stack levels used: 1
+  1571 ;; Hardware stack levels required when called: 1
+  1572 ;; This function calls:
+  1573 ;;		_MotorDir_Abrir
+  1574 ;;		_MotorDir_Fechar
+  1575 ;;		_MotorDir_Parar
+  1576 ;;		_MotorEsq_Abrir
+  1577 ;;		_MotorEsq_Fechar
+  1578 ;;		_MotorEsq_Parar
+  1579 ;; This function is called by:
+  1580 ;;		_main
+  1581 ;; This function uses a non-reentrant model
+  1582 ;;
+  1583                           
+  1584     06D8                     _Controle_Inteligente:	
+  1585                           ;psect for function _Controle_Inteligente
+  1586                           
+  1587     06D8                     l1105:	
+  1588                           ;incstack = 0
+  1589                           ; Regs used in _Controle_Inteligente: [wreg+status,2+status,0+pclath+cstack]
+  1590                           
+  1591                           
+  1592                           ;main.c: 230:     if (v_gas > 153) {
+  1593     06D8  309A               	movlw	154
+  1594     06D9  1283               	bcf	3,5	;RP0=0, select bank0
+  1595     06DA  1303               	bcf	3,6	;RP1=0, select bank0
+  1596     06DB  0238               	subwf	_v_gas,w
+  1597     06DC  1C03               	skipc
+  1598     06DD  2EDF               	goto	u531
+  1599     06DE  2EE0               	goto	u530
+  1600     06DF                     u531:
+  1601     06DF  2EFD               	goto	l1117
+  1602     06E0                     u530:
+  1603     06E0                     l1107:
+  1604                           
+  1605                           ;main.c: 232:         PORTDbits.RD5 = 1;
+  1606     06E0  1688               	bsf	8,5	;volatile
+  1607     06E1                     l1109:
+  1608                           
+  1609                           ;main.c: 236:         if (v_temperatura < 20) {
+  1610     06E1  3014               	movlw	20
+  1611     06E2  027D               	subwf	_v_temperatura,w
+  1612     06E3  1803               	skipnc
+  1613     06E4  2EE6               	goto	u541
+  1614     06E5  2EE7               	goto	u540
+  1615     06E6                     u541:
+  1616     06E6  2EF2               	goto	l1113
+  1617     06E7                     u540:
+  1618     06E7                     l1111:
+  1619                           
+  1620                           ;main.c: 237:             MotorEsq_Fechar();
+  1621     06E7  120A  118A  2578  120A  118A  	fcall	_MotorEsq_Fechar
+  1622                           
+  1623                           ;main.c: 238:             MotorDir_Fechar();
+  1624     06EC  120A  118A  2558  120A  118A  	fcall	_MotorDir_Fechar
+  1625                           
+  1626                           ;main.c: 239:         }
+  1627     06F1  2F63               	goto	l132
+  1628     06F2                     l1113:
+  1629                           
+  1630                           ;main.c: 242:             MotorEsq_Abrir();
+  1631     06F2  120A  118A  2568  120A  118A  	fcall	_MotorEsq_Abrir
+  1632                           
+  1633                           ;main.c: 243:             MotorDir_Abrir();
+  1634     06F7  120A  118A  2548  120A  118A  	fcall	_MotorDir_Abrir
+  1635     06FC  2F63               	goto	l132
+  1636     06FD                     l1117:
+  1637                           
+  1638                           ;main.c: 252:     if (v_temperatura > 28) {
+  1639     06FD  301D               	movlw	29
+  1640     06FE  027D               	subwf	_v_temperatura,w
+  1641     06FF  1C03               	skipc
+  1642     0700  2F02               	goto	u551
+  1643     0701  2F03               	goto	u550
+  1644     0702                     u551:
+  1645     0702  2F50               	goto	l1135
+  1646     0703                     u550:
+  1647     0703                     l1119:
+  1648                           
+  1649                           ;main.c: 253:         PORTDbits.RD5 = 1;
+  1650     0703  1688               	bsf	8,5	;volatile
+  1651     0704                     l1121:
+  1652                           
+  1653                           ;main.c: 256:         if (v_ventoEsq > 76 && v_ventoEsq > (v_ventoDir + 20)) {
+  1654     0704  304D               	movlw	77
+  1655     0705  027B               	subwf	_v_ventoEsq,w
+  1656     0706  1C03               	skipc
+  1657     0707  2F09               	goto	u561
+  1658     0708  2F0A               	goto	u560
+  1659     0709                     u561:
+  1660     0709  2F29               	goto	l1127
+  1661     070A                     u560:
+  1662     070A                     l1123:
+  1663     070A  0836               	movf	_v_ventoDir,w
+  1664     070B  3E14               	addlw	20
+  1665     070C  00F2               	movwf	??_Controle_Inteligente
+  1666     070D  3000               	movlw	0
+  1667     070E  1803               	skipnc
+  1668     070F  3001               	movlw	1
+  1669     0710  00F3               	movwf	??_Controle_Inteligente+1
+  1670     0711  0873               	movf	??_Controle_Inteligente+1,w
+  1671     0712  3A80               	xorlw	128
+  1672     0713  00F4               	movwf	??_Controle_Inteligente+2
+  1673     0714  3080               	movlw	128
+  1674     0715  0274               	subwf	??_Controle_Inteligente+2,w
+  1675     0716  1D03               	skipz
+  1676     0717  2F1A               	goto	u575
+  1677     0718  087B               	movf	_v_ventoEsq,w
+  1678     0719  0272               	subwf	??_Controle_Inteligente,w
+  1679     071A                     u575:
+  1680     071A  1803               	skipnc
+  1681     071B  2F1D               	goto	u571
+  1682     071C  2F1E               	goto	u570
+  1683     071D                     u571:
+  1684     071D  2F29               	goto	l1127
+  1685     071E                     u570:
+  1686     071E                     l1125:
+  1687                           
+  1688                           ;main.c: 258:             MotorEsq_Fechar();
+  1689     071E  120A  118A  2578  120A  118A  	fcall	_MotorEsq_Fechar
+  1690                           
+  1691                           ;main.c: 259:             MotorDir_Abrir();
+  1692     0723  120A  118A  2548  120A  118A  	fcall	_MotorDir_Abrir
+  1693                           
+  1694                           ;main.c: 260:         }
+  1695     0728  2F63               	goto	l132
+  1696     0729                     l1127:
+  1697     0729  304D               	movlw	77
+  1698     072A  1283               	bcf	3,5	;RP0=0, select bank0
+  1699     072B  1303               	bcf	3,6	;RP1=0, select bank0
+  1700     072C  0236               	subwf	_v_ventoDir,w
+  1701     072D  1C03               	skipc
+  1702     072E  2F30               	goto	u581
+  1703     072F  2F31               	goto	u580
+  1704     0730                     u581:
+  1705     0730  2EF2               	goto	l1113
+  1706     0731                     u580:
+  1707     0731                     l1129:
+  1708     0731  087B               	movf	_v_ventoEsq,w
+  1709     0732  3E14               	addlw	20
+  1710     0733  00F2               	movwf	??_Controle_Inteligente
+  1711     0734  3000               	movlw	0
+  1712     0735  1803               	skipnc
+  1713     0736  3001               	movlw	1
+  1714     0737  00F3               	movwf	??_Controle_Inteligente+1
+  1715     0738  0873               	movf	??_Controle_Inteligente+1,w
+  1716     0739  3A80               	xorlw	128
+  1717     073A  00F4               	movwf	??_Controle_Inteligente+2
+  1718     073B  3080               	movlw	128
+  1719     073C  0274               	subwf	??_Controle_Inteligente+2,w
+  1720     073D  1D03               	skipz
+  1721     073E  2F41               	goto	u595
+  1722     073F  0836               	movf	_v_ventoDir,w
+  1723     0740  0272               	subwf	??_Controle_Inteligente,w
+  1724     0741                     u595:
+  1725     0741  1803               	skipnc
+  1726     0742  2F44               	goto	u591
+  1727     0743  2F45               	goto	u590
+  1728     0744                     u591:
+  1729     0744  2EF2               	goto	l1113
+  1730     0745                     u590:
+  1731     0745                     l1131:
+  1732                           
+  1733                           ;main.c: 263:             MotorDir_Fechar();
+  1734     0745  120A  118A  2558  120A  118A  	fcall	_MotorDir_Fechar
+  1735                           
+  1736                           ;main.c: 264:             MotorEsq_Abrir();
+  1737     074A  120A  118A  2568  120A  118A  	fcall	_MotorEsq_Abrir
+  1738                           
+  1739                           ;main.c: 265:         }
+  1740     074F  2F63               	goto	l132
+  1741     0750                     l1135:
+  1742     0750  3014               	movlw	20
+  1743     0751  027D               	subwf	_v_temperatura,w
+  1744     0752  1803               	skipnc
+  1745     0753  2F55               	goto	u601
+  1746     0754  2F56               	goto	u600
+  1747     0755                     u601:
+  1748     0755  2F58               	goto	l139
+  1749     0756                     u600:
+  1750     0756                     l1137:
+  1751                           
+  1752                           ;main.c: 275:         PORTDbits.RD5 = 0;
+  1753     0756  1288               	bcf	8,5	;volatile
+  1754     0757  2EE7               	goto	l1111
+  1755     0758                     l139:	
+  1756                           ;main.c: 282:     else {
+  1757                           
+  1758                           
+  1759                           ;main.c: 283:         PORTDbits.RD5 = 0;
+  1760     0758  1288               	bcf	8,5	;volatile
+  1761     0759                     l1141:
+  1762                           
+  1763                           ;main.c: 284:         MotorEsq_Parar();
+  1764     0759  120A  118A  252E  120A  118A  	fcall	_MotorEsq_Parar
+  1765                           
+  1766                           ;main.c: 285:         MotorDir_Parar();
+  1767     075E  120A  118A  2522  120A  118A  	fcall	_MotorDir_Parar
+  1768     0763                     l132:
+  1769     0763  0008               	return
+  1770     0764                     __end_of_Controle_Inteligente:
+  1771                           
+  1772                           	psect	text10
+  1773     052E                     __ptext10:	
+  1774 ;; *************** function _MotorEsq_Parar *****************
+  1775 ;; Defined at:
+  1776 ;;		line 199 in file "main.c"
+  1777 ;; Parameters:    Size  Location     Type
+  1778 ;;		None
+  1779 ;; Auto vars:     Size  Location     Type
+  1780 ;;		None
+  1781 ;; Return value:  Size  Location     Type
+  1782 ;;                  1    wreg      void 
+  1783 ;; Registers used:
+  1784 ;;		wreg
+  1785 ;; Tracked objects:
+  1786 ;;		On entry : 0/0
+  1787 ;;		On exit  : 0/0
+  1788 ;;		Unchanged: 0/0
+  1789 ;; Data sizes:     COMMON   BANK0   BANK1   BANK3   BANK2
+  1790 ;;      Params:         0       0       0       0       0
+  1791 ;;      Locals:         0       0       0       0       0
+  1792 ;;      Temps:          1       0       0       0       0
+  1793 ;;      Totals:         1       0       0       0       0
+  1794 ;;Total ram usage:        1 bytes
+  1795 ;; Hardware stack levels used: 1
+  1796 ;; This function calls:
+  1797 ;;		Nothing
+  1798 ;; This function is called by:
+  1799 ;;		_Controle_Inteligente
+  1800 ;; This function uses a non-reentrant model
+  1801 ;;
+  1802                           
+  1803     052E                     _MotorEsq_Parar:	
+  1804                           ;psect for function _MotorEsq_Parar
+  1805                           
+  1806     052E                     l989:	
+  1807                           ;incstack = 0
+  1808                           ; Regs used in _MotorEsq_Parar: [wreg]
+  1809                           
+  1810                           
+  1811                           ;main.c: 201:     PORTDbits.RD0 = 1;
+  1812     052E  1283               	bcf	3,5	;RP0=0, select bank0
+  1813     052F  1303               	bcf	3,6	;RP1=0, select bank0
+  1814     0530  1408               	bsf	8,0	;volatile
+  1815     0531                     l991:
+  1816                           
+  1817                           ;main.c: 202:     _delay((unsigned long)((50)*(4000000/4000000.0)));
+  1818     0531  3010               	movlw	16
+  1819     0532  00F0               	movwf	??_MotorEsq_Parar
+  1820     0533                     u717:
+  1821     0533  0BF0               	decfsz	??_MotorEsq_Parar,f
+  1822     0534  2D33               	goto	u717
+  1823     0535  0000               	nop
+  1824     0536                     l993:
+  1825                           
+  1826                           ;main.c: 203:     PORTDbits.RD1 = 1;
+  1827     0536  1283               	bcf	3,5	;RP0=0, select bank0
+  1828     0537  1303               	bcf	3,6	;RP1=0, select bank0
+  1829     0538  1488               	bsf	8,1	;volatile
+  1830     0539                     l117:
+  1831     0539  0008               	return
+  1832     053A                     __end_of_MotorEsq_Parar:
+  1833                           
+  1834                           	psect	text11
+  1835     0578                     __ptext11:	
+  1836 ;; *************** function _MotorEsq_Fechar *****************
+  1837 ;; Defined at:
+  1838 ;;		line 192 in file "main.c"
+  1839 ;; Parameters:    Size  Location     Type
+  1840 ;;		None
+  1841 ;; Auto vars:     Size  Location     Type
+  1842 ;;		None
+  1843 ;; Return value:  Size  Location     Type
+  1844 ;;                  1    wreg      void 
+  1845 ;; Registers used:
+  1846 ;;		wreg
+  1847 ;; Tracked objects:
+  1848 ;;		On entry : 0/0
+  1849 ;;		On exit  : 0/0
+  1850 ;;		Unchanged: 0/0
+  1851 ;; Data sizes:     COMMON   BANK0   BANK1   BANK3   BANK2
+  1852 ;;      Params:         0       0       0       0       0
+  1853 ;;      Locals:         0       0       0       0       0
+  1854 ;;      Temps:          2       0       0       0       0
+  1855 ;;      Totals:         2       0       0       0       0
+  1856 ;;Total ram usage:        2 bytes
+  1857 ;; Hardware stack levels used: 1
+  1858 ;; This function calls:
+  1859 ;;		Nothing
+  1860 ;; This function is called by:
+  1861 ;;		_Controle_Inteligente
+  1862 ;; This function uses a non-reentrant model
+  1863 ;;
+  1864                           
+  1865     0578                     _MotorEsq_Fechar:	
+  1866                           ;psect for function _MotorEsq_Fechar
+  1867                           
+  1868     0578                     l983:	
+  1869                           ;incstack = 0
+  1870                           ; Regs used in _MotorEsq_Fechar: [wreg]
+  1871                           
+  1872                           
+  1873                           ;main.c: 194:     PORTDbits.RD0 = 1;
+  1874     0578  1283               	bcf	3,5	;RP0=0, select bank0
+  1875     0579  1303               	bcf	3,6	;RP1=0, select bank0
+  1876     057A  1408               	bsf	8,0	;volatile
+  1877     057B                     l985:
+  1878                           
+  1879                           ;main.c: 195:     _delay((unsigned long)((20)*(4000000/4000.0)));
+  1880     057B  301A               	movlw	26
+  1881     057C  00F1               	movwf	??_MotorEsq_Fechar+1
+  1882     057D  30F8               	movlw	248
+  1883     057E  00F0               	movwf	??_MotorEsq_Fechar
+  1884     057F                     u727:
+  1885     057F  0BF0               	decfsz	??_MotorEsq_Fechar,f
+  1886     0580  2D7F               	goto	u727
+  1887     0581  0BF1               	decfsz	??_MotorEsq_Fechar+1,f
+  1888     0582  2D7F               	goto	u727
+  1889     0583  0000               	nop
+  1890     0584                     l987:
+  1891                           
+  1892                           ;main.c: 196:     PORTDbits.RD1 = 0;
+  1893     0584  1283               	bcf	3,5	;RP0=0, select bank0
+  1894     0585  1303               	bcf	3,6	;RP1=0, select bank0
+  1895     0586  1088               	bcf	8,1	;volatile
+  1896     0587                     l114:
+  1897     0587  0008               	return
+  1898     0588                     __end_of_MotorEsq_Fechar:
+  1899                           
+  1900                           	psect	text12
+  1901     0568                     __ptext12:	
+  1902 ;; *************** function _MotorEsq_Abrir *****************
+  1903 ;; Defined at:
+  1904 ;;		line 185 in file "main.c"
+  1905 ;; Parameters:    Size  Location     Type
+  1906 ;;		None
+  1907 ;; Auto vars:     Size  Location     Type
+  1908 ;;		None
+  1909 ;; Return value:  Size  Location     Type
+  1910 ;;                  1    wreg      void 
+  1911 ;; Registers used:
+  1912 ;;		wreg
+  1913 ;; Tracked objects:
+  1914 ;;		On entry : 0/0
+  1915 ;;		On exit  : 0/0
+  1916 ;;		Unchanged: 0/0
+  1917 ;; Data sizes:     COMMON   BANK0   BANK1   BANK3   BANK2
+  1918 ;;      Params:         0       0       0       0       0
+  1919 ;;      Locals:         0       0       0       0       0
+  1920 ;;      Temps:          2       0       0       0       0
+  1921 ;;      Totals:         2       0       0       0       0
+  1922 ;;Total ram usage:        2 bytes
+  1923 ;; Hardware stack levels used: 1
+  1924 ;; This function calls:
+  1925 ;;		Nothing
+  1926 ;; This function is called by:
+  1927 ;;		_Controle_Inteligente
+  1928 ;; This function uses a non-reentrant model
+  1929 ;;
+  1930                           
+  1931     0568                     _MotorEsq_Abrir:	
+  1932                           ;psect for function _MotorEsq_Abrir
+  1933                           
+  1934     0568                     l977:	
+  1935                           ;incstack = 0
+  1936                           ; Regs used in _MotorEsq_Abrir: [wreg]
+  1937                           
+  1938                           
+  1939                           ;main.c: 187:     PORTDbits.RD1 = 1;
+  1940     0568  1283               	bcf	3,5	;RP0=0, select bank0
+  1941     0569  1303               	bcf	3,6	;RP1=0, select bank0
+  1942     056A  1488               	bsf	8,1	;volatile
+  1943     056B                     l979:
+  1944                           
+  1945                           ;main.c: 188:     _delay((unsigned long)((20)*(4000000/4000.0)));
+  1946     056B  301A               	movlw	26
+  1947     056C  00F1               	movwf	??_MotorEsq_Abrir+1
+  1948     056D  30F8               	movlw	248
+  1949     056E  00F0               	movwf	??_MotorEsq_Abrir
+  1950     056F                     u737:
+  1951     056F  0BF0               	decfsz	??_MotorEsq_Abrir,f
+  1952     0570  2D6F               	goto	u737
+  1953     0571  0BF1               	decfsz	??_MotorEsq_Abrir+1,f
+  1954     0572  2D6F               	goto	u737
+  1955     0573  0000               	nop
+  1956     0574                     l981:
+  1957                           
+  1958                           ;main.c: 189:     PORTDbits.RD0 = 0;
+  1959     0574  1283               	bcf	3,5	;RP0=0, select bank0
+  1960     0575  1303               	bcf	3,6	;RP1=0, select bank0
+  1961     0576  1008               	bcf	8,0	;volatile
+  1962     0577                     l111:
+  1963     0577  0008               	return
+  1964     0578                     __end_of_MotorEsq_Abrir:
+  1965                           
+  1966                           	psect	text13
+  1967     0522                     __ptext13:	
+  1968 ;; *************** function _MotorDir_Parar *****************
+  1969 ;; Defined at:
+  1970 ;;		line 220 in file "main.c"
+  1971 ;; Parameters:    Size  Location     Type
+  1972 ;;		None
+  1973 ;; Auto vars:     Size  Location     Type
+  1974 ;;		None
+  1975 ;; Return value:  Size  Location     Type
+  1976 ;;                  1    wreg      void 
+  1977 ;; Registers used:
+  1978 ;;		wreg
+  1979 ;; Tracked objects:
+  1980 ;;		On entry : 0/0
+  1981 ;;		On exit  : 0/0
+  1982 ;;		Unchanged: 0/0
+  1983 ;; Data sizes:     COMMON   BANK0   BANK1   BANK3   BANK2
+  1984 ;;      Params:         0       0       0       0       0
+  1985 ;;      Locals:         0       0       0       0       0
+  1986 ;;      Temps:          1       0       0       0       0
+  1987 ;;      Totals:         1       0       0       0       0
+  1988 ;;Total ram usage:        1 bytes
+  1989 ;; Hardware stack levels used: 1
+  1990 ;; This function calls:
+  1991 ;;		Nothing
+  1992 ;; This function is called by:
+  1993 ;;		_Controle_Inteligente
+  1994 ;; This function uses a non-reentrant model
+  1995 ;;
+  1996                           
+  1997     0522                     _MotorDir_Parar:	
+  1998                           ;psect for function _MotorDir_Parar
+  1999                           
+  2000     0522                     l1007:	
+  2001                           ;incstack = 0
+  2002                           ; Regs used in _MotorDir_Parar: [wreg]
+  2003                           
+  2004                           
+  2005                           ;main.c: 222:     PORTDbits.RD2 = 1;
+  2006     0522  1283               	bcf	3,5	;RP0=0, select bank0
+  2007     0523  1303               	bcf	3,6	;RP1=0, select bank0
+  2008     0524  1508               	bsf	8,2	;volatile
+  2009     0525                     l1009:
+  2010                           
+  2011                           ;main.c: 223:     _delay((unsigned long)((50)*(4000000/4000000.0)));
+  2012     0525  3010               	movlw	16
+  2013     0526  00F0               	movwf	??_MotorDir_Parar
+  2014     0527                     u747:
+  2015     0527  0BF0               	decfsz	??_MotorDir_Parar,f
+  2016     0528  2D27               	goto	u747
+  2017     0529  0000               	nop
+  2018     052A                     l1011:
+  2019                           
+  2020                           ;main.c: 224:     PORTDbits.RD3 = 1;
+  2021     052A  1283               	bcf	3,5	;RP0=0, select bank0
+  2022     052B  1303               	bcf	3,6	;RP1=0, select bank0
+  2023     052C  1588               	bsf	8,3	;volatile
+  2024     052D                     l126:
+  2025     052D  0008               	return
+  2026     052E                     __end_of_MotorDir_Parar:
+  2027                           
+  2028                           	psect	text14
+  2029     0558                     __ptext14:	
+  2030 ;; *************** function _MotorDir_Fechar *****************
+  2031 ;; Defined at:
+  2032 ;;		line 213 in file "main.c"
+  2033 ;; Parameters:    Size  Location     Type
+  2034 ;;		None
+  2035 ;; Auto vars:     Size  Location     Type
+  2036 ;;		None
+  2037 ;; Return value:  Size  Location     Type
+  2038 ;;                  1    wreg      void 
+  2039 ;; Registers used:
+  2040 ;;		wreg
+  2041 ;; Tracked objects:
+  2042 ;;		On entry : 0/0
+  2043 ;;		On exit  : 0/0
+  2044 ;;		Unchanged: 0/0
+  2045 ;; Data sizes:     COMMON   BANK0   BANK1   BANK3   BANK2
+  2046 ;;      Params:         0       0       0       0       0
+  2047 ;;      Locals:         0       0       0       0       0
+  2048 ;;      Temps:          2       0       0       0       0
+  2049 ;;      Totals:         2       0       0       0       0
+  2050 ;;Total ram usage:        2 bytes
+  2051 ;; Hardware stack levels used: 1
+  2052 ;; This function calls:
+  2053 ;;		Nothing
+  2054 ;; This function is called by:
+  2055 ;;		_Controle_Inteligente
+  2056 ;; This function uses a non-reentrant model
+  2057 ;;
+  2058                           
+  2059     0558                     _MotorDir_Fechar:	
+  2060                           ;psect for function _MotorDir_Fechar
+  2061                           
+  2062     0558                     l1001:	
+  2063                           ;incstack = 0
+  2064                           ; Regs used in _MotorDir_Fechar: [wreg]
+  2065                           
+  2066                           
+  2067                           ;main.c: 215:     PORTDbits.RD2 = 1;
+  2068     0558  1283               	bcf	3,5	;RP0=0, select bank0
+  2069     0559  1303               	bcf	3,6	;RP1=0, select bank0
+  2070     055A  1508               	bsf	8,2	;volatile
+  2071     055B                     l1003:
+  2072                           
+  2073                           ;main.c: 216:     _delay((unsigned long)((20)*(4000000/4000.0)));
+  2074     055B  301A               	movlw	26
+  2075     055C  00F1               	movwf	??_MotorDir_Fechar+1
+  2076     055D  30F8               	movlw	248
+  2077     055E  00F0               	movwf	??_MotorDir_Fechar
+  2078     055F                     u757:
+  2079     055F  0BF0               	decfsz	??_MotorDir_Fechar,f
+  2080     0560  2D5F               	goto	u757
+  2081     0561  0BF1               	decfsz	??_MotorDir_Fechar+1,f
+  2082     0562  2D5F               	goto	u757
+  2083     0563  0000               	nop
+  2084     0564                     l1005:
+  2085                           
+  2086                           ;main.c: 217:     PORTDbits.RD3 = 0;
+  2087     0564  1283               	bcf	3,5	;RP0=0, select bank0
+  2088     0565  1303               	bcf	3,6	;RP1=0, select bank0
+  2089     0566  1188               	bcf	8,3	;volatile
+  2090     0567                     l123:
+  2091     0567  0008               	return
+  2092     0568                     __end_of_MotorDir_Fechar:
+  2093                           
+  2094                           	psect	text15
+  2095     0548                     __ptext15:	
+  2096 ;; *************** function _MotorDir_Abrir *****************
+  2097 ;; Defined at:
+  2098 ;;		line 206 in file "main.c"
+  2099 ;; Parameters:    Size  Location     Type
+  2100 ;;		None
+  2101 ;; Auto vars:     Size  Location     Type
+  2102 ;;		None
+  2103 ;; Return value:  Size  Location     Type
+  2104 ;;                  1    wreg      void 
+  2105 ;; Registers used:
+  2106 ;;		wreg
+  2107 ;; Tracked objects:
+  2108 ;;		On entry : 0/0
+  2109 ;;		On exit  : 0/0
+  2110 ;;		Unchanged: 0/0
+  2111 ;; Data sizes:     COMMON   BANK0   BANK1   BANK3   BANK2
+  2112 ;;      Params:         0       0       0       0       0
+  2113 ;;      Locals:         0       0       0       0       0
+  2114 ;;      Temps:          2       0       0       0       0
+  2115 ;;      Totals:         2       0       0       0       0
+  2116 ;;Total ram usage:        2 bytes
+  2117 ;; Hardware stack levels used: 1
+  2118 ;; This function calls:
+  2119 ;;		Nothing
+  2120 ;; This function is called by:
+  2121 ;;		_Controle_Inteligente
+  2122 ;; This function uses a non-reentrant model
+  2123 ;;
+  2124                           
+  2125     0548                     _MotorDir_Abrir:	
+  2126                           ;psect for function _MotorDir_Abrir
+  2127                           
+  2128     0548                     l995:	
+  2129                           ;incstack = 0
+  2130                           ; Regs used in _MotorDir_Abrir: [wreg]
+  2131                           
+  2132                           
+  2133                           ;main.c: 208:     PORTDbits.RD3 = 1;
+  2134     0548  1283               	bcf	3,5	;RP0=0, select bank0
+  2135     0549  1303               	bcf	3,6	;RP1=0, select bank0
+  2136     054A  1588               	bsf	8,3	;volatile
+  2137     054B                     l997:
+  2138                           
+  2139                           ;main.c: 209:     _delay((unsigned long)((20)*(4000000/4000.0)));
+  2140     054B  301A               	movlw	26
+  2141     054C  00F1               	movwf	??_MotorDir_Abrir+1
+  2142     054D  30F8               	movlw	248
+  2143     054E  00F0               	movwf	??_MotorDir_Abrir
+  2144     054F                     u767:
+  2145     054F  0BF0               	decfsz	??_MotorDir_Abrir,f
+  2146     0550  2D4F               	goto	u767
+  2147     0551  0BF1               	decfsz	??_MotorDir_Abrir+1,f
+  2148     0552  2D4F               	goto	u767
+  2149     0553  0000               	nop
+  2150     0554                     l999:
+  2151                           
+  2152                           ;main.c: 210:     PORTDbits.RD2 = 0;
+  2153     0554  1283               	bcf	3,5	;RP0=0, select bank0
+  2154     0555  1303               	bcf	3,6	;RP1=0, select bank0
+  2155     0556  1108               	bcf	8,2	;volatile
+  2156     0557                     l120:
+  2157     0557  0008               	return
+  2158     0558                     __end_of_MotorDir_Abrir:
+  2159     0002                     ___latbits      equ	2
+  2160     007E                     btemp           set	126	;btemp
+  2161     007E                     btemp0          set	126
+  2162     007F                     btemp1          set	127
+  2163     007E                     wtemp0          set	126
+  2164     007F                     wtemp0a         set	127
+  2165     007F                     ttemp0a         set	127
+  2166     0080                     ltemp0a         set	128
+  2167                           
+  2168                           	psect	config
+  2169                           
+  2170                           ;Config register CONFIG @ 0x2007
+  2171                           ;	Oscillator Selection bits
+  2172                           ;	FOSC = HS, HS oscillator
+  2173                           ;	Watchdog Timer Enable bit
+  2174                           ;	WDTE = ON, WDT enabled
+  2175                           ;	Power-up Timer Enable bit
+  2176                           ;	PWRTE = ON, PWRT enabled
+  2177                           ;	Brown-out Reset Enable bit
+  2178                           ;	BOREN = ON, BOR enabled
+  2179                           ;	Low-Voltage (Single-Supply) In-Circuit Serial Programming Enable bit
+  2180                           ;	LVP = OFF, RB3 is digital I/O, HV on MCLR must be used for programming
+  2181                           ;	Data EEPROM Memory Code Protection bit
+  2182                           ;	CPD = OFF, Data EEPROM code protection off
+  2183                           ;	Flash Program Memory Write Enable bits
+  2184                           ;	WRT = OFF, Write protection off; all program memory may be written to by EECON control
+  2185                           ;	In-Circuit Debugger Mode bit
+  2186                           ;	DEBUG = 0x1, unprogrammed default
+  2187                           ;	Flash Program Memory Code Protection bit
+  2188                           ;	CP = OFF, Code protection off
+  2189     2007                     	org	8199
+  2190     2007  3F76               	dw	16246
 
 Data Sizes:
     Strings     0
     Constant    0
-    Data        0
-    BSS         4
+    Data        1
+    BSS         5
     Persistent  4
     Stack       0
 
 Auto Spaces:
     Space          Size  Autos    Used
-    COMMON           14      2      10
-    BANK0            80      0       0
+    COMMON           14     11      14
+    BANK0            80     18      25
     BANK1            80      0       0
     BANK3            96      0       0
     BANK2            96      0       0
@@ -822,12 +2229,15 @@ Pointer List with Targets:
 
 Critical Paths under _main in COMMON
 
-    _main->_ControleCortinas
-    _main->_Leitura_AD
+    _DHT_Ler_Dados->___lwdiv
+    _Controle_Inteligente->_MotorDir_Abrir
+    _Controle_Inteligente->_MotorDir_Fechar
+    _Controle_Inteligente->_MotorEsq_Abrir
+    _Controle_Inteligente->_MotorEsq_Fechar
 
 Critical Paths under _main in BANK0
 
-    None.
+    _main->_DHT_Ler_Dados
 
 Critical Paths under _main in BANK1
 
@@ -846,88 +2256,222 @@ Call Graph Tables:
  ---------------------------------------------------------------------------------
  (Depth) Function   	        Calls       Base Space   Used Autos Params    Refs
  ---------------------------------------------------------------------------------
- (0) _main                                                 0     0      0      60
-                   _ControleCortinas
+ (0) _main                                                 4     4      0     670
+                                              7 COMMON     4     4      0
+               _Controle_Inteligente
+                      _Controle_Silo
+                      _DHT_Ler_Dados
                          _Leitura_AD
                               _Setup
  ---------------------------------------------------------------------------------
  (1) _Setup                                                0     0      0       0
  ---------------------------------------------------------------------------------
- (1) _Leitura_AD                                           2     2      0      60
+ (1) _Leitura_AD                                           2     2      0     116
                                               0 COMMON     2     2      0
  ---------------------------------------------------------------------------------
- (1) _ControleCortinas                                     2     2      0       0
+ (1) _DHT_Ler_Dados                                       18    18      0     529
+                                              0 BANK0     18    18      0
+                 _DHT_Check_Response
+                      _DHT_Read_Byte
+                   _DHT_Start_Signal
+                            ___lwdiv
+ ---------------------------------------------------------------------------------
+ (2) ___lwdiv                                              7     3      4     164
+                                              0 COMMON     7     3      4
+ ---------------------------------------------------------------------------------
+ (2) _DHT_Start_Signal                                     2     2      0       0
                                               0 COMMON     2     2      0
  ---------------------------------------------------------------------------------
- Estimated maximum stack depth 1
+ (2) _DHT_Read_Byte                                        3     3      0     115
+                                              0 COMMON     3     3      0
+ ---------------------------------------------------------------------------------
+ (2) _DHT_Check_Response                                   1     1      0       0
+                                              0 COMMON     1     1      0
+ ---------------------------------------------------------------------------------
+ (1) _Controle_Silo                                        0     0      0       0
+ ---------------------------------------------------------------------------------
+ (1) _Controle_Inteligente                                 3     3      0       0
+                                              2 COMMON     3     3      0
+                     _MotorDir_Abrir
+                    _MotorDir_Fechar
+                     _MotorDir_Parar
+                     _MotorEsq_Abrir
+                    _MotorEsq_Fechar
+                     _MotorEsq_Parar
+ ---------------------------------------------------------------------------------
+ (2) _MotorEsq_Parar                                       1     1      0       0
+                                              0 COMMON     1     1      0
+ ---------------------------------------------------------------------------------
+ (2) _MotorEsq_Fechar                                      2     2      0       0
+                                              0 COMMON     2     2      0
+ ---------------------------------------------------------------------------------
+ (2) _MotorEsq_Abrir                                       2     2      0       0
+                                              0 COMMON     2     2      0
+ ---------------------------------------------------------------------------------
+ (2) _MotorDir_Parar                                       1     1      0       0
+                                              0 COMMON     1     1      0
+ ---------------------------------------------------------------------------------
+ (2) _MotorDir_Fechar                                      2     2      0       0
+                                              0 COMMON     2     2      0
+ ---------------------------------------------------------------------------------
+ (2) _MotorDir_Abrir                                       2     2      0       0
+                                              0 COMMON     2     2      0
+ ---------------------------------------------------------------------------------
+ Estimated maximum stack depth 2
  ---------------------------------------------------------------------------------
 
  Call Graph Graphs:
 
  _main (ROOT)
-   _ControleCortinas
+   _Controle_Inteligente
+     _MotorDir_Abrir
+     _MotorDir_Fechar
+     _MotorDir_Parar
+     _MotorEsq_Abrir
+     _MotorEsq_Fechar
+     _MotorEsq_Parar
+   _Controle_Silo
+   _DHT_Ler_Dados
+     _DHT_Check_Response
+     _DHT_Read_Byte
+     _DHT_Start_Signal
+     ___lwdiv
    _Leitura_AD
    _Setup
 
 Address spaces:
 Name               Size   Autos  Total    Usage
-BITCOMMON           14      0       0      0.0%
-BITBANK0            80      0       0      0.0%
-BITBANK1            80      0       0      0.0%
-BITBANK3            96      0       0      0.0%
-BITBANK2            96      0       0      0.0%
-COMMON              14      2      10     71.4%
-BANK0               80      0       0      0.0%
-BANK1               80      0       0      0.0%
 BANK3               96      0       0      0.0%
+BITBANK3            96      0       0      0.0%
 BANK2               96      0       0      0.0%
+BITBANK2            96      0       0      0.0%
+BANK1               80      0       0      0.0%
+BITBANK1            80      0       0      0.0%
+BANK0               80     18      25     31.2%
+BITBANK0            80      0       0      0.0%
+COMMON              14     11      14    100.0%
+BITCOMMON           14      0       0      0.0%
+DATA                 0      0      39      0.0%
 STACK                0      0       0      0.0%
-DATA                 0      0      10      0.0%
 
 
 Microchip Technology PIC Macro Assembler V3.10 build 20250813170317 
-Symbol Table                                                                                   Sat Nov 29 11:14:04 2025
+Symbol Table                                                                                   Sun Nov 30 22:03:28 2025
 
-                      l70 07F7                        l57 075D                        l67 07F2  
-                      l76 07AD                        l78 07BE                        u10 07CA  
-                      u11 07C9                        u20 07D3                        u21 07D2  
-                      u30 07DD                        u31 07DC                        u40 07E7  
-                      u41 07E6                        u50 07F6                        u51 07F5  
-                      u60 078F                        u61 078E                        u70 0795  
-                      u71 0794                        u80 079B                        u81 079A  
-                      u97 07EC                       l700 07BA                       l702 07BD  
-                     l630 0747                       l622 073E                       l710 0771  
-                     l640 0752                       l632 074B                       l624 0742  
-                     l712 0778                       l704 075E                       l650 0757  
-                     l642 0753                       l634 074F                       l626 0743  
-                     l714 077F                       l706 0763                       l660 07C5  
-                     l652 0758                       l644 0754                       l636 0750  
-                     l628 0745                       l708 076A                       l670 07DD  
-                     l662 07CA                       l654 075B                       l646 0755  
-                     l638 0751                       l680 07F6                       l672 07E1  
-                     l664 07CE                       l656 075C                       l648 0756  
-                     l690 079B                       l674 07E7                       l666 07D3  
-                     l658 07C0                       l692 079F                       l684 0789  
-                     l668 07D7                       l676 07EA                       l694 07A8  
-                     l686 078F                       l678 07EF                       l696 07AB  
-                     l688 0795                       l698 07B1                       u107 07A3  
-                     u117 07B5            _contador_timer 0074                      _main 075E  
-                    btemp 007E                      start 0000                     ?_main 0078  
-                   _TRISA 0085                     _TRISB 0086                     _TRISD 0088  
-                   _Setup 073E                     _v_gas 0073                     btemp0 007E  
-                   btemp1 007F                     status 0003                     wtemp0 007E  
-         __initialization 07F8              __end_of_main 0789                _Leitura_AD 07BF  
-                  ??_main 007A                    ?_Setup 0078                    _ADCON0 001F  
-                  _ADCON1 009F                    _ADRESH 001E                    _v_peso 0072  
-                  ltemp0a 0080                    ttemp0a 007F                    wtemp0a 007F  
- __end_of__initialization 07FC            __pcstackCOMMON 0078             __end_of_Setup 075E  
-             ?_Leitura_AD 0078            _OPTION_REGbits 0081                   ??_Setup 0078  
-    Leitura_AD@entrada_Ra 0079                __pnvCOMMON 0070                __pmaintext 075E  
-                 __ptext1 073E                   __ptext2 07BF                   __ptext3 0789  
-    end_of_initialization 07FC                _v_ventoDir 0070                _v_ventoEsq 0071  
-        _ControleCortinas 0789                 _PORTDbits 0008              ??_Leitura_AD 0078  
-     start_initialization 07F8        __end_of_Leitura_AD 07F8               __pbssCOMMON 0074  
-               ___latbits 0002  __end_of_ControleCortinas 07BF                 _v_umidade 0076  
-              _ADCON0bits 001F                _ADCON1bits 009F             _v_temperatura 0077  
-              _INTCONbits 000B                _OPTION_REG 0081         ?_ControleCortinas 0078  
-      ??_ControleCortinas 0078  
+                          l50 05D6                            l45 05B9                            l62 05F6  
+                          l63 05FF                            l55 05D9                            l59 05ED  
+                          l69 07F0                            l95 059F                            l88 0682  
+        _Controle_Inteligente 06D8                           l111 0577                           l120 0557  
+                         l105 0633                           l114 0587                           l123 0567  
+                         l132 0763                           l108 0638                           l117 0539  
+                         l126 052D                           l143 0545                           l145 0547  
+                         l139 0758                           l511 067A                           l941 05BA  
+                         l933 05A0                           l943 05BE                           l935 05A6  
+                         l945 05C4                           l953 05D5                           l937 05AE  
+                         l947 05C9                           l971 05F8                           l963 05DF  
+                         l939 05B6                           l981 0574                           l949 05CF  
+                         l973 05FE                           l965 05E4                           l957 05D7  
+                         l983 0578                           l991 0531                           l967 05EA  
+                         l977 0568                           l985 057B                           l993 0536  
+                         l969 05F2                           l995 0548                           l979 056B  
+                         l987 0584                           l997 054B                           l989 052E  
+                         l999 0554                           u320 05C4                           u400 0651  
+                         u321 05C3                           u401 0650                           u330 05CF  
+                         u331 05CE                           u340 05DF                           u420 0662  
+                         u500 061E                           u341 05DE                           u421 0661  
+                         u501 061D                           u350 05EA                           u510 0628  
+                         u351 05E9                           u415 0652                           u511 0627  
+                         u600 0756                           u360 05F1                           u440 0676  
+                         u520 0637                           u601 0755                           u361 05F0  
+                         u441 0675                           u425 065E                           u521 0636  
+                         u530 06E0                           u610 0542                           u370 05FE  
+                         u450 0776                           u531 06DF                           u611 0541  
+                         u371 05FD                           u435 066A                           u451 0775  
+                         u540 06E7                           u380 0641                           u460 07C6  
+                         u620 06B4                           u541 06E6                           u381 0640  
+                         u461 07C5                           u621 06B3                           u550 0703  
+                         u470 07D9                           u551 0702                           u471 07D8  
+                         u560 070A                           u480 060B                           u561 0709  
+                         u465 07C2                           u481 060A                           u570 071E  
+                         u490 0614                           u571 071D                           u707 05D1  
+                         u395 0645                           u491 0613                           u580 0731  
+                         u717 0533                           u581 0730                           u637 06CF  
+                         u590 0745                           u727 057F                           u591 0744  
+                         u575 071A                           u647 062D                           u737 056F  
+                         u657 05AA                           u747 0527                           u595 0741  
+                         u667 05B3                           u757 055F                           u677 05E1  
+                         u767 054F                           u687 05BC                           u697 05C6  
+                        l1001 0558                          l1003 055B                          l1011 052A  
+                        l1005 0564                          l1021 064B                          l1013 0639  
+                        l1101 0637                          l1007 0522                          l1111 06E7  
+                        l1031 0669                          l1023 064D                          l1015 063B  
+                        l1009 0525                          l1121 0704                          l1113 06F2  
+                        l1105 06D8                          l1033 0670                          l1025 0651  
+                        l1017 0641                          l1041 0769                          l1131 0745  
+                        l1123 070A                          l1107 06E0                          l1027 0662  
+                        l1019 0644                          l1035 0676                          l1051 07D5  
+                        l1043 0771                          l1141 0759                          l1125 071E  
+                        l1109 06E1                          l1117 06FD                          l1029 0668  
+                        l1053 07D9                          l1045 0776                          l1061 058E  
+                        l1127 0729                          l1119 0703                          l1135 0750  
+                        l1143 053A                          l1055 07DD                          l1047 079E  
+                        l1039 0764                          l1071 059B                          l1063 058F  
+                        l1151 0683                          l1137 0756                          l1129 0731  
+                        l1145 0542                          l1057 07EE                          l1049 07C6  
+                        l1081 0606                          l1073 059C                          l1065 0590  
+                        l1161 06AB                          l1153 068C                          l1091 061E  
+                        l1083 060B                          l1075 059D                          l1067 0594  
+                        l1059 0588                          l1163 06B4                          l1171 06C1  
+                        l1155 0695                          l1147 067B                          l1093 0622  
+                        l1085 060F                          l1077 059E                          l1069 0599  
+                        l1173 06C6                          l1165 06B9                          l1157 069C  
+                        l1149 0680                          l1095 0628                          l1087 0614  
+                        l1079 0601                          l1175 06CB                          l1167 06BD  
+                        l1159 06A5                          l1089 0618                          l1097 062B  
+                        l1169 06BF                          l1099 0630                _contador_timer 0032  
+                        _main 067B                          btemp 007E                          start 0000  
+             ??_DHT_Ler_Dados 0020         ?_Controle_Inteligente 0070                         ?_main 0070  
+             ??_DHT_Read_Byte 0070                         _CMCON 009C             ?_DHT_Start_Signal 0070  
+             __end_of___lwdiv 067B                         _PORTD 0008                         _TRISA 0085  
+                       _TRISB 0086                         _TRISD 0088             ??_MotorDir_Fechar 0070  
+          ??_DHT_Start_Signal 0070                         _Setup 0588                         _v_gas 0038  
+                       btemp0 007E                         btemp1 007F                         status 0003  
+                       wtemp0 007E               ??_Controle_Silo 0070                DHT_Read_Byte@i 0071  
+             __initialization 07F1                  __end_of_main 06D8                    _Leitura_AD 0600  
+           ??_MotorEsq_Fechar 0070                        ??_main 0077                        ?_Setup 0070  
+          _DHT_Check_Response 05BA                _MotorDir_Abrir 0548                        _ADCON0 001F  
+                      _ADCON1 009F                _MotorDir_Parar 0522                        _ADRESH 001E  
+          DHT_Ler_Dados@check 002A           ?_DHT_Check_Response 0070                _MotorEsq_Abrir 0568  
+              _MotorEsq_Parar 052E        ??_Controle_Inteligente 0072                     ??___lwdiv 0074  
+        ??_DHT_Check_Response 0070                        _v_peso 0037                 main@timer_dht 0079  
+                __pdataCOMMON 007D        __end_of_MotorDir_Abrir 0558                        ltemp0a 0080  
+      __end_of_MotorDir_Parar 052E                        ttemp0a 007F                        wtemp0a 007F  
+     __end_of__initialization 07FC        __end_of_MotorEsq_Abrir 0578        __end_of_MotorEsq_Parar 053A  
+              __pcstackCOMMON 0070                 __end_of_Setup 05A0                   ?_Leitura_AD 0070  
+              _OPTION_REGbits 0081               ?_MotorDir_Abrir 0070               ?_MotorDir_Parar 0070  
+                     ??_Setup 0070          Leitura_AD@entrada_Ra 0071                    __pbssBANK0 0032  
+             ?_MotorEsq_Abrir 0070                    __pnvCOMMON 007B               ?_MotorEsq_Parar 0070  
+                  __pmaintext 067B               _MotorDir_Fechar 0558           DHT_Ler_Dados@rh_dec 002B  
+         DHT_Ler_Dados@rh_int 002F               _MotorEsq_Fechar 0578                       ___lwdiv 0639  
+       __end_of_DHT_Ler_Dados 07F1                       __ptext1 0588                       __ptext2 0600  
+                     __ptext3 0764                       __ptext4 0639                       __ptext5 05A0  
+                     __ptext6 05D7                       __ptext7 05BA                       __ptext8 053A  
+                     __ptext9 06D8         DHT_Ler_Dados@checksum 002C         __end_of_DHT_Read_Byte 0600  
+             _dht_temperatura 0035          end_of_initialization 07FC       __end_of_MotorDir_Fechar 0568  
+       DHT_Ler_Dados@temp_dec 0031         DHT_Ler_Dados@temp_int 0030         __end_of_Controle_Silo 0548  
+                  _v_ventoDir 0036                    _v_ventoEsq 007B                     _PORTBbits 0006  
+                   _PORTDbits 0008                     _TRISBbits 0086       __end_of_MotorEsq_Fechar 0588  
+                ??_Leitura_AD 0070              ??_MotorDir_Abrir 0070                 __pidataCOMMON 0521  
+            ??_MotorDir_Parar 0070           start_initialization 07F1              ??_MotorEsq_Abrir 0070  
+            ??_MotorEsq_Parar 0070            __end_of_Leitura_AD 0639              _DHT_Start_Signal 05A0  
+            ?_MotorDir_Fechar 0070                   __pbssCOMMON 007C                     ___latbits 0002  
+               __pcstackBANK0 0020              ?_MotorEsq_Fechar 0070                     __pnvBANK0 0036  
+            ___lwdiv@dividend 0072                      ?___lwdiv 0070        DHT_Read_Byte@resultado 0072  
+            ___lwdiv@quotient 0074                   _dht_umidade 0034                     _v_umidade 007C  
+                  _ADCON0bits 001F                 _v_temperatura 007D      __end_of_DHT_Start_Signal 05BA  
+             ___lwdiv@divisor 0070               ___lwdiv@counter 0076                      __ptext10 052E  
+                    __ptext11 0578                      __ptext12 0568                      __ptext13 0522  
+                    __ptext14 0558                      __ptext15 0548  __end_of_Controle_Inteligente 0764  
+  __end_of_DHT_Check_Response 05D7                 _DHT_Ler_Dados 0764                    _INTCONbits 000B  
+               _DHT_Read_Byte 05D7                 _Controle_Silo 053A                ?_DHT_Ler_Dados 0070  
+              ?_DHT_Read_Byte 0070    DHT_Ler_Dados@temp_completa 002D                ?_Controle_Silo 0070  
