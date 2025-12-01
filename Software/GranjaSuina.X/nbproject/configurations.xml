@@ -14,7 +14,6 @@
                    projectFiles="true">
       <itemPath>main.c</itemPath>
       <itemPath>dht_granja.h</itemPath>
-      <itemPath>lcd.h</itemPath>
     </logicalFolder>
     <logicalFolder name="ExternalFiles"
                    displayName="Important Files"

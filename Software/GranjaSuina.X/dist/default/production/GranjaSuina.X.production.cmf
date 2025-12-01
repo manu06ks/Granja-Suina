@@ -11,40 +11,35 @@
 # All addresses and the length are given in unqualified hexadecimal
 # in delta units.  Any other numeric values are decimal.
 %PSECTS
-$C:\Users\labte\AppData\Local\Temp\xcAsksk.0\driver_tmp_12.o
+$C:\Users\emanu\AppData\Local\Temp\xcAsfb0.0\driver_tmp_12.o
 end_init CODE 0 0 0 3 2 1
 config CONFIG 4 2007 2007 1 2 1
 $dist/default/production\GranjaSuina.X.production.o
-cinit CODE 0 7ED 7ED 13 2 1
-text1 CODE 0 3F5 3F5 19 2 1
-text2 CODE 0 503 503 39 2 1
-text3 CODE 0 5C6 5C6 5D 2 1
-text4 CODE 0 68A 68A 8D 2 1
-text5 CODE 0 53C 53C 42 2 1
-text6 CODE 0 428 428 1A 2 1
-text7 CODE 0 4A5 4A5 29 2 1
-text8 CODE 0 442 442 1D 2 1
-text9 CODE 0 3A7 3A7 E 2 1
-text10 CODE 0 717 717 D6 2 1
-text11 CODE 0 38E 38E C 2 1
-text12 CODE 0 3E5 3E5 10 2 1
-text13 CODE 0 3D5 3D5 10 2 1
-text14 CODE 0 382 382 C 2 1
-text15 CODE 0 3C5 3C5 10 2 1
-text16 CODE 0 3B5 3B5 10 2 1
-text17 CODE 0 481 481 24 2 1
-text18 CODE 0 4CE 4CE 35 2 1
-text19 CODE 0 57E 57E 48 2 1
-text20 CODE 0 39A 39A D 2 1
-text21 CODE 0 40E 40E 1A 2 1
-text22 CODE 0 45F 45F 22 2 1
-maintext CODE 0 623 623 67 2 1
-cstackCOMMON COMMON 1 70 70 D 1 1
-cstackBANK0 BANK0 1 20 20 16 1 1
-bssBANK0 BANK0 1 36 36 9 1 1
-idataBANK0 CODE 0 381 381 1 2 1
-strings STRING 0 3 3 29 2 1
-dataBANK0 BANK0 1 3F 3F 1 1 1
+cinit CODE 0 7F1 7F1 F 2 1
+text1 CODE 0 588 588 18 2 1
+text2 CODE 0 600 600 39 2 1
+text3 CODE 0 764 764 8D 2 1
+text4 CODE 0 639 639 42 2 1
+text5 CODE 0 5A0 5A0 1A 2 1
+text6 CODE 0 5D7 5D7 29 2 1
+text7 CODE 0 5BA 5BA 1D 2 1
+text8 CODE 0 53A 53A E 2 1
+text9 CODE 0 6D8 6D8 8C 2 1
+nvCOMMON COMMON 1 7B 7B 1 1 1
+text10 CODE 0 52E 52E C 2 1
+text11 CODE 0 578 578 10 2 1
+text12 CODE 0 568 568 10 2 1
+text13 CODE 0 522 522 C 2 1
+text14 CODE 0 558 558 10 2 1
+text15 CODE 0 548 548 10 2 1
+nvBANK0 BANK0 1 36 36 3 1 1
+idataCOMMON CODE 0 521 521 1 2 1
+maintext CODE 0 67B 67B 5D 2 1
+cstackCOMMON COMMON 1 70 70 B 1 1
+cstackBANK0 BANK0 1 20 20 12 1 1
+bssBANK0 BANK0 1 32 32 4 1 1
+dataCOMMON COMMON 1 7D 7D 1 1 1
+bssCOMMON COMMON 1 7C 7C 1 1 1
 config CONFIG 4 2007 2007 1 2 1
 # %UNUSED Section
 # This section enumerates the unused ranges of each CLASS. Each entry
@@ -52,30 +47,29 @@ config CONFIG 4 2007 2007 1 2 1
 #    <class name> <range> <delta>
 # Addresses given in the range are in hexadecimal and units of delta.
 %UNUSED
-RAM 40-6F 1
+RAM 39-6F 1
 RAM A0-EF 1
 RAM 110-16F 1
 RAM 190-1EF 1
-BANK0 40-6F 1
+BANK0 39-6F 1
 BANK1 A0-EF 1
 BANK2 110-16F 1
 BANK3 190-1EF 1
-CONST 2C-380 2
+CONST 3-520 2
 CONST 800-1FFF 2
-ENTRY 2C-380 2
+ENTRY 3-520 2
 ENTRY 800-1FFF 2
 IDLOC 2000-2003 2
-CODE 2C-380 2
+CODE 3-520 2
 CODE 800-1FFF 2
 SFR0 0-1F 1
 SFR1 80-9F 1
 SFR2 100-10F 1
 SFR3 180-18F 1
-COMMON 7D-7D 1
 EEDATA 2100-21FF 2
-STRCODE 2C-380 2
+STRCODE 3-520 2
 STRCODE 800-1FFF 2
-STRING 2C-380 2
+STRING 3-520 2
 STRING 800-1FFF 2
 # %LINETAB Section
 # This section enumerates the file/line to address mappings.
@@ -91,327 +85,225 @@ STRING 800-1FFF 2
 # All other numeric values are in decimal.
 %LINETAB
 $dist/default/production\GranjaSuina.X.production.o
-7ED cinit CODE >492:C:\Users\labte\AppData\Local\Temp\xcAsksk.0\driver_tmp_1.s
-7ED cinit CODE >495:C:\Users\labte\AppData\Local\Temp\xcAsksk.0\driver_tmp_1.s
-7ED cinit CODE >536:C:\Users\labte\AppData\Local\Temp\xcAsksk.0\driver_tmp_1.s
-7F2 cinit CODE >537:C:\Users\labte\AppData\Local\Temp\xcAsksk.0\driver_tmp_1.s
-7F3 cinit CODE >541:C:\Users\labte\AppData\Local\Temp\xcAsksk.0\driver_tmp_1.s
-7F4 cinit CODE >542:C:\Users\labte\AppData\Local\Temp\xcAsksk.0\driver_tmp_1.s
-7F5 cinit CODE >543:C:\Users\labte\AppData\Local\Temp\xcAsksk.0\driver_tmp_1.s
-7F6 cinit CODE >544:C:\Users\labte\AppData\Local\Temp\xcAsksk.0\driver_tmp_1.s
-7F7 cinit CODE >545:C:\Users\labte\AppData\Local\Temp\xcAsksk.0\driver_tmp_1.s
-7F8 cinit CODE >546:C:\Users\labte\AppData\Local\Temp\xcAsksk.0\driver_tmp_1.s
-7F9 cinit CODE >547:C:\Users\labte\AppData\Local\Temp\xcAsksk.0\driver_tmp_1.s
-7FA cinit CODE >548:C:\Users\labte\AppData\Local\Temp\xcAsksk.0\driver_tmp_1.s
-7FB cinit CODE >549:C:\Users\labte\AppData\Local\Temp\xcAsksk.0\driver_tmp_1.s
-7FC cinit CODE >555:C:\Users\labte\AppData\Local\Temp\xcAsksk.0\driver_tmp_1.s
-7FC cinit CODE >557:C:\Users\labte\AppData\Local\Temp\xcAsksk.0\driver_tmp_1.s
-7FD cinit CODE >558:C:\Users\labte\AppData\Local\Temp\xcAsksk.0\driver_tmp_1.s
-45F text22 CODE >11:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/lcd.h
-460 text22 CODE >13:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/lcd.h
-464 text22 CODE >14:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/lcd.h
-468 text22 CODE >15:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/lcd.h
-468 text22 CODE >16:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/lcd.h
-46B text22 CODE >18:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/lcd.h
-46F text22 CODE >19:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/lcd.h
-471 text22 CODE >20:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/lcd.h
-471 text22 CODE >21:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/lcd.h
-472 text22 CODE >23:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/lcd.h
-476 text22 CODE >24:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/lcd.h
-478 text22 CODE >25:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/lcd.h
-478 text22 CODE >26:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/lcd.h
-479 text22 CODE >28:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/lcd.h
-47D text22 CODE >29:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/lcd.h
-47F text22 CODE >30:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/lcd.h
-47F text22 CODE >31:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/lcd.h
-480 text22 CODE >32:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/lcd.h
-40E text21 CODE >33:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/lcd.h
-40F text21 CODE >35:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/lcd.h
-412 text21 CODE >36:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/lcd.h
-418 text21 CODE >37:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/lcd.h
-41B text21 CODE >38:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/lcd.h
-424 text21 CODE >39:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/lcd.h
-427 text21 CODE >40:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/lcd.h
-39A text20 CODE >42:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/lcd.h
-39A text20 CODE >44:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/lcd.h
-3A0 text20 CODE >45:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/lcd.h
-3A6 text20 CODE >46:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/lcd.h
-57E text19 CODE >48:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/lcd.h
-57F text19 CODE >51:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/lcd.h
-584 text19 CODE >53:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/lcd.h
-587 text19 CODE >54:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/lcd.h
-58A text19 CODE >54:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/lcd.h
-58D text19 CODE >54:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/lcd.h
-591 text19 CODE >55:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/lcd.h
-595 text19 CODE >56:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/lcd.h
-59B text19 CODE >57:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/lcd.h
-5A1 text19 CODE >58:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/lcd.h
-5A2 text19 CODE >59:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/lcd.h
-5A8 text19 CODE >61:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/lcd.h
-5AB text19 CODE >62:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/lcd.h
-5AE text19 CODE >62:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/lcd.h
-5B1 text19 CODE >62:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/lcd.h
-5B5 text19 CODE >63:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/lcd.h
-5B9 text19 CODE >64:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/lcd.h
-5BF text19 CODE >65:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/lcd.h
-5C5 text19 CODE >67:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/lcd.h
-4CE text18 CODE >88:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/lcd.h
-4CF text18 CODE >91:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/lcd.h
-4D3 text18 CODE >92:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/lcd.h
-4D7 text18 CODE >93:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/lcd.h
-4DA text18 CODE >94:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/lcd.h
-4DD text18 CODE >94:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/lcd.h
-4E0 text18 CODE >94:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/lcd.h
-4E8 text18 CODE >95:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/lcd.h
-4EB text18 CODE >96:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/lcd.h
-4EF text18 CODE >97:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/lcd.h
-4F2 text18 CODE >98:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/lcd.h
-4F8 text18 CODE >99:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/lcd.h
-4FB text18 CODE >100:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/lcd.h
-4FF text18 CODE >101:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/lcd.h
-502 text18 CODE >102:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/lcd.h
-481 text17 CODE >104:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/lcd.h
-481 text17 CODE >107:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/lcd.h
-484 text17 CODE >108:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/lcd.h
-493 text17 CODE >108:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/lcd.h
-4A0 text17 CODE >108:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/lcd.h
-4A4 text17 CODE >109:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/lcd.h
-3B5 text16 CODE >209:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-3B5 text16 CODE >211:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-3B8 text16 CODE >212:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-3C1 text16 CODE >213:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-3C4 text16 CODE >214:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-3C5 text15 CODE >216:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-3C5 text15 CODE >218:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-3C8 text15 CODE >219:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-3D1 text15 CODE >220:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-3D4 text15 CODE >221:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-382 text14 CODE >223:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-382 text14 CODE >225:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-385 text14 CODE >226:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-38A text14 CODE >227:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-38D text14 CODE >228:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-3D5 text13 CODE >188:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-3D5 text13 CODE >190:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-3D8 text13 CODE >191:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-3E1 text13 CODE >192:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-3E4 text13 CODE >193:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-3E5 text12 CODE >195:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-3E5 text12 CODE >197:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-3E8 text12 CODE >198:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-3F1 text12 CODE >199:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-3F4 text12 CODE >200:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-38E text11 CODE >202:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-38E text11 CODE >204:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-391 text11 CODE >205:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-396 text11 CODE >206:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-399 text11 CODE >207:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-717 text10 CODE >230:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-717 text10 CODE >233:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-71B text10 CODE >233:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-71F text10 CODE >235:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-720 text10 CODE >239:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-722 text10 CODE >239:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-726 text10 CODE >240:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-72B text10 CODE >241:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-730 text10 CODE >242:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-731 text10 CODE >245:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-736 text10 CODE >246:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-73C text10 CODE >255:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-73E text10 CODE >255:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-742 text10 CODE >256:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-743 text10 CODE >259:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-745 text10 CODE >259:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-74D text10 CODE >259:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-755 text10 CODE >259:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-759 text10 CODE >259:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-75D text10 CODE >261:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-762 text10 CODE >262:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-767 text10 CODE >263:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-768 text10 CODE >264:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-76C text10 CODE >264:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-774 text10 CODE >264:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-77C text10 CODE >264:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-780 text10 CODE >264:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-784 text10 CODE >266:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-789 text10 CODE >267:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-78E text10 CODE >268:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-78F text10 CODE >271:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-794 text10 CODE >272:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-799 text10 CODE >273:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-79E text10 CODE >274:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-7A6 text10 CODE >275:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-7AD text10 CODE >276:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-7BB text10 CODE >282:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-7BD text10 CODE >282:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-7C1 text10 CODE >283:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-7C2 text10 CODE >285:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-7C7 text10 CODE >286:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-7CC text10 CODE >287:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-7D1 text10 CODE >288:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-7D9 text10 CODE >289:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-7E1 text10 CODE >294:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-7E1 text10 CODE >295:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-7E2 text10 CODE >296:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-7E7 text10 CODE >297:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-7EC text10 CODE >299:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-3A7 text9 CODE >300:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-3A7 text9 CODE >305:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-3AB text9 CODE >305:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-3AF text9 CODE >306:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-3B0 text9 CODE >307:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-3B1 text9 CODE >308:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-3B2 text9 CODE >309:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-3B3 text9 CODE >310:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-3B4 text9 CODE >312:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-442 text8 CODE >36:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/dht_granja.h
-442 text8 CODE >37:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/dht_granja.h
-446 text8 CODE >38:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/dht_granja.h
-44C text8 CODE >39:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/dht_granja.h
-451 text8 CODE >40:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/dht_granja.h
-457 text8 CODE >41:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/dht_granja.h
-45B text8 CODE >42:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/dht_granja.h
-45D text8 CODE >45:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/dht_granja.h
-45E text8 CODE >46:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/dht_granja.h
-4A5 text7 CODE >48:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/dht_granja.h
-4A5 text7 CODE >49:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/dht_granja.h
-4A6 text7 CODE >50:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/dht_granja.h
-4A7 text7 CODE >51:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/dht_granja.h
-4AD text7 CODE >53:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/dht_granja.h
-4B2 text7 CODE >55:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/dht_granja.h
-4B8 text7 CODE >57:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/dht_granja.h
-4BB text7 CODE >58:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/dht_granja.h
-4C0 text7 CODE >61:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/dht_granja.h
-4C4 text7 CODE >62:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/dht_granja.h
-4C4 text7 CODE >63:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/dht_granja.h
-4C8 text7 CODE >63:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/dht_granja.h
-4CC text7 CODE >64:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/dht_granja.h
-4CD text7 CODE >65:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/dht_granja.h
-428 text6 CODE >27:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/dht_granja.h
-428 text6 CODE >28:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/dht_granja.h
-42B text6 CODE >29:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/dht_granja.h
-42E text6 CODE >30:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/dht_granja.h
-436 text6 CODE >31:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/dht_granja.h
-439 text6 CODE >32:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/dht_granja.h
-43E text6 CODE >33:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/dht_granja.h
-441 text6 CODE >34:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/dht_granja.h
-53C text5 CODE >5:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwdiv.c
-53C text5 CODE >13:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwdiv.c
-53E text5 CODE >14:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwdiv.c
-544 text5 CODE >15:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwdiv.c
-546 text5 CODE >16:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwdiv.c
-547 text5 CODE >17:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwdiv.c
-548 text5 CODE >17:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwdiv.c
-54C text5 CODE >17:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwdiv.c
-54E text5 CODE >18:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwdiv.c
-550 text5 CODE >16:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwdiv.c
-554 text5 CODE >21:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwdiv.c
-555 text5 CODE >21:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwdiv.c
-559 text5 CODE >21:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwdiv.c
-55B text5 CODE >22:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwdiv.c
-55D text5 CODE >22:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwdiv.c
-561 text5 CODE >22:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwdiv.c
-565 text5 CODE >23:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwdiv.c
-568 text5 CODE >23:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwdiv.c
-56B text5 CODE >24:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwdiv.c
-56C text5 CODE >26:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwdiv.c
-56D text5 CODE >26:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwdiv.c
-571 text5 CODE >26:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwdiv.c
-573 text5 CODE >27:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwdiv.c
-579 text5 CODE >29:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwdiv.c
-57D text5 CODE >30:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwdiv.c
-68A text4 CODE >68:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/dht_granja.h
-68A text4 CODE >73:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/dht_granja.h
-68F text4 CODE >74:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/dht_granja.h
-697 text4 CODE >76:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/dht_granja.h
-69C text4 CODE >77:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/dht_granja.h
-6A4 text4 CODE >78:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/dht_granja.h
-6AC text4 CODE >79:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/dht_granja.h
-6B4 text4 CODE >80:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/dht_granja.h
-6BC text4 CODE >81:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/dht_granja.h
-6C4 text4 CODE >83:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/dht_granja.h
-6CD text4 CODE >83:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/dht_granja.h
-6D5 text4 CODE >83:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/dht_granja.h
-6E4 text4 CODE >83:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/dht_granja.h
-6E8 text4 CODE >83:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/dht_granja.h
-6EC text4 CODE >86:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/dht_granja.h
-6FB text4 CODE >88:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/dht_granja.h
-703 text4 CODE >90:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/dht_granja.h
-714 text4 CODE >91:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/dht_granja.h
-716 text4 CODE >94:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/dht_granja.h
-5C6 text3 CODE >69:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/lcd.h
-5C6 text3 CODE >71:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/lcd.h
-5CC text3 CODE >72:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/lcd.h
-5D5 text3 CODE >73:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/lcd.h
-5DB text3 CODE >74:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/lcd.h
-5E3 text3 CODE >75:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/lcd.h
-5E9 text3 CODE >76:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/lcd.h
-5F2 text3 CODE >77:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/lcd.h
-5F8 text3 CODE >79:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/lcd.h
-5FE text3 CODE >80:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/lcd.h
-604 text3 CODE >81:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/lcd.h
-60A text3 CODE >82:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/lcd.h
-610 text3 CODE >83:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/lcd.h
-616 text3 CODE >84:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/lcd.h
-61C text3 CODE >85:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/lcd.h
-622 text3 CODE >86:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/lcd.h
-503 text2 CODE >151:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-504 text2 CODE >154:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-507 text2 CODE >155:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-508 text2 CODE >156:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-509 text2 CODE >159:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-50E text2 CODE >160:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-511 text2 CODE >161:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-512 text2 CODE >162:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-517 text2 CODE >163:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-51A text2 CODE >164:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-51B text2 CODE >165:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-521 text2 CODE >166:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-524 text2 CODE >167:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-525 text2 CODE >168:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-52B text2 CODE >169:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-52E text2 CODE >173:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-533 text2 CODE >176:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-536 text2 CODE >179:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-53A text2 CODE >182:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-53B text2 CODE >183:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-3F5 text1 CODE >104:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-3F5 text1 CODE >106:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-3F9 text1 CODE >107:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-3FA text1 CODE >108:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-3FC text1 CODE >109:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-3FD text1 CODE >111:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-3FE text1 CODE >115:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-402 text1 CODE >118:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-404 text1 CODE >124:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-407 text1 CODE >127:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-409 text1 CODE >131:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-40A text1 CODE >132:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-40B text1 CODE >133:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-40C text1 CODE >134:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-40D text1 CODE >148:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-623 maintext CODE >63:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-623 maintext CODE >64:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-628 maintext CODE >68:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-62C maintext CODE >69:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-631 maintext CODE >72:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-631 maintext CODE >73:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-632 maintext CODE >76:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-63B maintext CODE >77:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-644 maintext CODE >78:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-64D maintext CODE >79:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-656 maintext CODE >82:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-658 maintext CODE >82:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-65C maintext CODE >83:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-65F maintext CODE >83:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-661 maintext CODE >83:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-665 maintext CODE >84:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-66A maintext CODE >85:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-66E maintext CODE >86:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-670 maintext CODE >87:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-672 maintext CODE >94:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-677 maintext CODE >95:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
-67C maintext CODE >97:C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
+7F1 cinit CODE >425:C:\Users\emanu\AppData\Local\Temp\xcAsfb0.0\driver_tmp_1.s
+7F1 cinit CODE >428:C:\Users\emanu\AppData\Local\Temp\xcAsfb0.0\driver_tmp_1.s
+7F1 cinit CODE >460:C:\Users\emanu\AppData\Local\Temp\xcAsfb0.0\driver_tmp_1.s
+7F6 cinit CODE >461:C:\Users\emanu\AppData\Local\Temp\xcAsfb0.0\driver_tmp_1.s
+7F7 cinit CODE >465:C:\Users\emanu\AppData\Local\Temp\xcAsfb0.0\driver_tmp_1.s
+7F8 cinit CODE >466:C:\Users\emanu\AppData\Local\Temp\xcAsfb0.0\driver_tmp_1.s
+7F9 cinit CODE >467:C:\Users\emanu\AppData\Local\Temp\xcAsfb0.0\driver_tmp_1.s
+7FA cinit CODE >468:C:\Users\emanu\AppData\Local\Temp\xcAsfb0.0\driver_tmp_1.s
+7FB cinit CODE >471:C:\Users\emanu\AppData\Local\Temp\xcAsfb0.0\driver_tmp_1.s
+7FC cinit CODE >477:C:\Users\emanu\AppData\Local\Temp\xcAsfb0.0\driver_tmp_1.s
+7FC cinit CODE >479:C:\Users\emanu\AppData\Local\Temp\xcAsfb0.0\driver_tmp_1.s
+7FD cinit CODE >480:C:\Users\emanu\AppData\Local\Temp\xcAsfb0.0\driver_tmp_1.s
+548 text15 CODE >206:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+548 text15 CODE >208:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+54B text15 CODE >209:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+554 text15 CODE >210:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+557 text15 CODE >211:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+558 text14 CODE >213:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+558 text14 CODE >215:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+55B text14 CODE >216:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+564 text14 CODE >217:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+567 text14 CODE >218:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+522 text13 CODE >220:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+522 text13 CODE >222:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+525 text13 CODE >223:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+52A text13 CODE >224:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+52D text13 CODE >225:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+568 text12 CODE >185:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+568 text12 CODE >187:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+56B text12 CODE >188:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+574 text12 CODE >189:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+577 text12 CODE >190:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+578 text11 CODE >192:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+578 text11 CODE >194:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+57B text11 CODE >195:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+584 text11 CODE >196:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+587 text11 CODE >197:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+52E text10 CODE >199:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+52E text10 CODE >201:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+531 text10 CODE >202:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+536 text10 CODE >203:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+539 text10 CODE >204:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+6D8 text9 CODE >227:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+6D8 text9 CODE >230:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+6DC text9 CODE >230:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+6E0 text9 CODE >232:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+6E1 text9 CODE >236:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+6E3 text9 CODE >236:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+6E7 text9 CODE >237:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+6EC text9 CODE >238:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+6F1 text9 CODE >239:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+6F2 text9 CODE >242:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+6F7 text9 CODE >243:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+6FD text9 CODE >252:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+6FF text9 CODE >252:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+703 text9 CODE >253:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+704 text9 CODE >256:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+706 text9 CODE >256:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+70E text9 CODE >256:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+716 text9 CODE >256:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+71A text9 CODE >256:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+71E text9 CODE >258:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+723 text9 CODE >259:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+728 text9 CODE >260:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+729 text9 CODE >261:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+72D text9 CODE >261:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+735 text9 CODE >261:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+73D text9 CODE >261:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+741 text9 CODE >261:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+745 text9 CODE >263:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+74A text9 CODE >264:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+74F text9 CODE >265:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+750 text9 CODE >274:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+752 text9 CODE >274:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+756 text9 CODE >275:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+758 text9 CODE >282:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+758 text9 CODE >283:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+759 text9 CODE >284:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+75E text9 CODE >285:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+763 text9 CODE >287:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+53A text8 CODE >288:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+53A text8 CODE >293:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+53E text8 CODE >293:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+542 text8 CODE >294:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+543 text8 CODE >295:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+544 text8 CODE >296:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+545 text8 CODE >297:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+546 text8 CODE >298:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+547 text8 CODE >300:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+5BA text7 CODE >36:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X/dht_granja.h
+5BA text7 CODE >37:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X/dht_granja.h
+5BE text7 CODE >38:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X/dht_granja.h
+5C4 text7 CODE >39:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X/dht_granja.h
+5C9 text7 CODE >40:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X/dht_granja.h
+5CF text7 CODE >41:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X/dht_granja.h
+5D3 text7 CODE >42:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X/dht_granja.h
+5D5 text7 CODE >45:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X/dht_granja.h
+5D6 text7 CODE >46:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X/dht_granja.h
+5D7 text6 CODE >48:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X/dht_granja.h
+5D7 text6 CODE >49:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X/dht_granja.h
+5D8 text6 CODE >50:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X/dht_granja.h
+5D9 text6 CODE >51:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X/dht_granja.h
+5DF text6 CODE >53:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X/dht_granja.h
+5E4 text6 CODE >55:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X/dht_granja.h
+5EA text6 CODE >57:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X/dht_granja.h
+5ED text6 CODE >58:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X/dht_granja.h
+5F2 text6 CODE >61:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X/dht_granja.h
+5F6 text6 CODE >62:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X/dht_granja.h
+5F6 text6 CODE >63:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X/dht_granja.h
+5FA text6 CODE >63:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X/dht_granja.h
+5FE text6 CODE >64:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X/dht_granja.h
+5FF text6 CODE >65:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X/dht_granja.h
+5A0 text5 CODE >27:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X/dht_granja.h
+5A0 text5 CODE >28:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X/dht_granja.h
+5A3 text5 CODE >29:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X/dht_granja.h
+5A6 text5 CODE >30:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X/dht_granja.h
+5AE text5 CODE >31:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X/dht_granja.h
+5B1 text5 CODE >32:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X/dht_granja.h
+5B6 text5 CODE >33:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X/dht_granja.h
+5B9 text5 CODE >34:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X/dht_granja.h
+639 text4 CODE >5:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwdiv.c
+639 text4 CODE >13:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwdiv.c
+63B text4 CODE >14:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwdiv.c
+641 text4 CODE >15:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwdiv.c
+643 text4 CODE >16:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwdiv.c
+644 text4 CODE >17:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwdiv.c
+645 text4 CODE >17:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwdiv.c
+649 text4 CODE >17:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwdiv.c
+64B text4 CODE >18:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwdiv.c
+64D text4 CODE >16:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwdiv.c
+651 text4 CODE >21:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwdiv.c
+652 text4 CODE >21:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwdiv.c
+656 text4 CODE >21:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwdiv.c
+658 text4 CODE >22:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwdiv.c
+65A text4 CODE >22:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwdiv.c
+65E text4 CODE >22:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwdiv.c
+662 text4 CODE >23:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwdiv.c
+665 text4 CODE >23:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwdiv.c
+668 text4 CODE >24:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwdiv.c
+669 text4 CODE >26:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwdiv.c
+66A text4 CODE >26:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwdiv.c
+66E text4 CODE >26:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwdiv.c
+670 text4 CODE >27:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwdiv.c
+676 text4 CODE >29:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwdiv.c
+67A text4 CODE >30:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwdiv.c
+764 text3 CODE >68:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X/dht_granja.h
+764 text3 CODE >73:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X/dht_granja.h
+769 text3 CODE >74:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X/dht_granja.h
+771 text3 CODE >76:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X/dht_granja.h
+776 text3 CODE >77:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X/dht_granja.h
+77E text3 CODE >78:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X/dht_granja.h
+786 text3 CODE >79:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X/dht_granja.h
+78E text3 CODE >80:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X/dht_granja.h
+796 text3 CODE >81:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X/dht_granja.h
+79E text3 CODE >83:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X/dht_granja.h
+7A7 text3 CODE >83:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X/dht_granja.h
+7AF text3 CODE >83:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X/dht_granja.h
+7BE text3 CODE >83:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X/dht_granja.h
+7C2 text3 CODE >83:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X/dht_granja.h
+7C6 text3 CODE >86:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X/dht_granja.h
+7D5 text3 CODE >88:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X/dht_granja.h
+7DD text3 CODE >90:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X/dht_granja.h
+7EE text3 CODE >91:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X/dht_granja.h
+7F0 text3 CODE >94:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X/dht_granja.h
+600 text2 CODE >148:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+601 text2 CODE >151:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+604 text2 CODE >152:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+605 text2 CODE >153:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+606 text2 CODE >156:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+60B text2 CODE >157:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+60E text2 CODE >158:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+60F text2 CODE >159:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+614 text2 CODE >160:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+617 text2 CODE >161:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+618 text2 CODE >162:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+61E text2 CODE >163:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+621 text2 CODE >164:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+622 text2 CODE >165:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+628 text2 CODE >166:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+62B text2 CODE >170:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+630 text2 CODE >173:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+633 text2 CODE >176:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+637 text2 CODE >179:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+638 text2 CODE >180:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+588 text1 CODE >103:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+588 text1 CODE >105:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+58C text1 CODE >106:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+58E text1 CODE >107:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+58F text1 CODE >108:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+590 text1 CODE >112:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+594 text1 CODE >115:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+596 text1 CODE >121:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+599 text1 CODE >124:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+59B text1 CODE >128:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+59C text1 CODE >129:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+59D text1 CODE >130:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+59E text1 CODE >131:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+59F text1 CODE >145:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+67B maintext CODE >63:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+67B maintext CODE >64:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+680 maintext CODE >68:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+682 maintext CODE >71:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+682 maintext CODE >72:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+683 maintext CODE >75:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+68C maintext CODE >76:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+695 maintext CODE >77:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+69C maintext CODE >78:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+6A5 maintext CODE >81:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+6A7 maintext CODE >81:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+6AB maintext CODE >82:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+6AE maintext CODE >82:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+6B0 maintext CODE >82:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+6B4 maintext CODE >83:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+6B9 maintext CODE >84:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+6BD maintext CODE >85:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+6BF maintext CODE >86:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+6C1 maintext CODE >93:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+6C6 maintext CODE >94:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
+6CB maintext CODE >96:C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
 # %SYMTAB Section
 # An enumeration of all symbols in the program.
 # The beginning of the section is indicated by %SYMTAB.
@@ -425,83 +317,78 @@ $dist/default/production\GranjaSuina.X.production.o
 # is the name of the object file in which the symbol was defined.
 %SYMTAB
 ___latbits 2 0 ABS 0 - dist/default/production\GranjaSuina.X.production.o
-__LdataBANK0 0 0 ABS 0 dataBANK0 -
 __Hspace_0 800 0 ABS 0 - -
-__Hspace_1 7D 0 ABS 0 - -
+__Hspace_1 7E 0 ABS 0 - -
 __Hspace_2 0 0 ABS 0 - -
 __Hspace_3 0 0 ABS 0 - -
 __Hspace_4 400F 0 ABS 0 - -
-__HidataBANK0 0 0 ABS 0 idataBANK0 -
-_Lcd_Init B8C 0 CODE 0 text3 dist/default/production\GranjaSuina.X.production.o
-_Lcd_Port 8BE 0 CODE 0 text22 dist/default/production\GranjaSuina.X.production.o
 __Heeprom_data 0 0 EEDATA 3 eeprom_data -
 __L__absolute__ 0 0 ABS 0 __absolute__ -
-__end_of_Lcd_Init C46 0 CODE 0 text3 dist/default/production\GranjaSuina.X.production.o
-__end_of_Lcd_Port 902 0 CODE 0 text22 dist/default/production\GranjaSuina.X.production.o
-__end_of_DHT_Read_Byte 99C 0 CODE 0 text7 dist/default/production\GranjaSuina.X.production.o
+__end_of_DHT_Read_Byte C00 0 CODE 0 text6 dist/default/production\GranjaSuina.X.production.o
 __Hstrings 0 0 ABS 0 strings -
-___sp 0 0 STACK 2 stack C:\Users\labte\AppData\Local\Temp\xcAsksk.0\driver_tmp_12.o
-_main C46 0 CODE 0 maintext dist/default/production\GranjaSuina.X.production.o
+___sp 0 0 STACK 2 stack C:\Users\emanu\AppData\Local\Temp\xcAsfb0.0\driver_tmp_12.o
+_main CF6 0 CODE 0 maintext dist/default/production\GranjaSuina.X.production.o
 btemp 7E 0 ABS 0 - dist/default/production\GranjaSuina.X.production.o
-___stack_hi 0 0 STACK 2 stack C:\Users\labte\AppData\Local\Temp\xcAsksk.0\driver_tmp_12.o
-___stack_lo 0 0 STACK 2 stack C:\Users\labte\AppData\Local\Temp\xcAsksk.0\driver_tmp_12.o
-_Lcd_Write_Char 99C 0 CODE 0 text18 dist/default/production\GranjaSuina.X.production.o
-start 0 0 CODE 0 init C:\Users\labte\AppData\Local\Temp\xcAsksk.0\driver_tmp_12.o
-Lcd_Port@a 70 0 COMMON 1 cstackCOMMON dist/default/production\GranjaSuina.X.production.o
-Lcd_Write_Char@temp 72 0 COMMON 1 cstackCOMMON dist/default/production\GranjaSuina.X.production.o
+___stack_hi 0 0 STACK 2 stack C:\Users\emanu\AppData\Local\Temp\xcAsfb0.0\driver_tmp_12.o
+___stack_lo 0 0 STACK 2 stack C:\Users\emanu\AppData\Local\Temp\xcAsfb0.0\driver_tmp_12.o
+start 0 0 CODE 0 init C:\Users\emanu\AppData\Local\Temp\xcAsfb0.0\driver_tmp_12.o
+__HbssCOMMON 0 0 ABS 0 bssCOMMON -
 _OPTION_REGbits 81 0 ABS 0 - dist/default/production\GranjaSuina.X.production.o
-__LidataBANK0 0 0 ABS 0 idataBANK0 -
-_DHT_Ler_Dados D14 0 CODE 0 text4 dist/default/production\GranjaSuina.X.production.o
+_DHT_Ler_Dados EC8 0 CODE 0 text3 dist/default/production\GranjaSuina.X.production.o
 __Hpowerup 0 0 CODE 0 powerup -
 DHT_Ler_Dados@checksum 2C 0 BANK0 1 cstackBANK0 dist/default/production\GranjaSuina.X.production.o
-_DHT_Start_Signal 850 0 CODE 0 text6 dist/default/production\GranjaSuina.X.production.o
-intlevel0 0 0 ENTRY 0 functab C:\Users\labte\AppData\Local\Temp\xcAsksk.0\driver_tmp_12.o
-intlevel1 0 0 ENTRY 0 functab C:\Users\labte\AppData\Local\Temp\xcAsksk.0\driver_tmp_12.o
-intlevel2 0 0 ENTRY 0 functab C:\Users\labte\AppData\Local\Temp\xcAsksk.0\driver_tmp_12.o
-intlevel3 0 0 ENTRY 0 functab C:\Users\labte\AppData\Local\Temp\xcAsksk.0\driver_tmp_12.o
-intlevel4 0 0 ENTRY 0 functab C:\Users\labte\AppData\Local\Temp\xcAsksk.0\driver_tmp_12.o
-intlevel5 0 0 ENTRY 0 functab C:\Users\labte\AppData\Local\Temp\xcAsksk.0\driver_tmp_12.o
+__LnvCOMMON 0 0 ABS 0 nvCOMMON -
+__HdataCOMMON 0 0 ABS 0 dataCOMMON -
+_DHT_Start_Signal B40 0 CODE 0 text5 dist/default/production\GranjaSuina.X.production.o
+intlevel0 0 0 ENTRY 0 functab C:\Users\emanu\AppData\Local\Temp\xcAsfb0.0\driver_tmp_12.o
+intlevel1 0 0 ENTRY 0 functab C:\Users\emanu\AppData\Local\Temp\xcAsfb0.0\driver_tmp_12.o
+intlevel2 0 0 ENTRY 0 functab C:\Users\emanu\AppData\Local\Temp\xcAsfb0.0\driver_tmp_12.o
+intlevel3 0 0 ENTRY 0 functab C:\Users\emanu\AppData\Local\Temp\xcAsfb0.0\driver_tmp_12.o
+intlevel4 0 0 ENTRY 0 functab C:\Users\emanu\AppData\Local\Temp\xcAsfb0.0\driver_tmp_12.o
+intlevel5 0 0 ENTRY 0 functab C:\Users\emanu\AppData\Local\Temp\xcAsfb0.0\driver_tmp_12.o
+__LbssCOMMON 0 0 ABS 0 bssCOMMON -
 wtemp0 7E 0 ABS 0 - dist/default/production\GranjaSuina.X.production.o
 __Hfunctab 0 0 ENTRY 0 functab -
-main@timer_dht 34 0 BANK0 1 cstackBANK0 dist/default/production\GranjaSuina.X.production.o
+main@timer_dht 79 0 COMMON 1 cstackCOMMON dist/default/production\GranjaSuina.X.production.o
 __Hclrtext 0 0 ABS 0 clrtext -
-__end_of_Lcd_Write_Char A06 0 CODE 0 text18 dist/default/production\GranjaSuina.X.production.o
-__end_of_Controle_Silo 76A 0 CODE 0 text9 dist/default/production\GranjaSuina.X.production.o
+__pidataCOMMON A42 0 CODE 0 idataCOMMON dist/default/production\GranjaSuina.X.production.o
+__end_of_Controle_Silo A90 0 CODE 0 text8 dist/default/production\GranjaSuina.X.production.o
 DHT_Ler_Dados@rh_dec 2B 0 BANK0 1 cstackBANK0 dist/default/production\GranjaSuina.X.production.o
 DHT_Ler_Dados@rh_int 2F 0 BANK0 1 cstackBANK0 dist/default/production\GranjaSuina.X.production.o
 _ADCON0 1F 0 ABS 0 - dist/default/production\GranjaSuina.X.production.o
 _ADCON1 9F 0 ABS 0 - dist/default/production\GranjaSuina.X.production.o
 _ADRESH 1E 0 ABS 0 - dist/default/production\GranjaSuina.X.production.o
 Leitura_AD@entrada_Ra 71 0 COMMON 1 cstackCOMMON dist/default/production\GranjaSuina.X.production.o
-_v_temperatura 3F 0 BANK0 1 dataBANK0 dist/default/production\GranjaSuina.X.production.o
-_MotorDir_Abrir 76A 0 CODE 0 text16 dist/default/production\GranjaSuina.X.production.o
+__LdataCOMMON 0 0 ABS 0 dataCOMMON -
+_v_temperatura 7D 0 COMMON 1 dataCOMMON dist/default/production\GranjaSuina.X.production.o
+_MotorDir_Abrir A90 0 CODE 0 text15 dist/default/production\GranjaSuina.X.production.o
 __Lmaintext 0 0 ABS 0 maintext -
-_MotorDir_Parar 704 0 CODE 0 text14 dist/default/production\GranjaSuina.X.production.o
-__end_of___lwdiv AFC 0 CODE 0 text5 dist/default/production\GranjaSuina.X.production.o
-___stackhi 0 0 ABS 0 - C:\Users\labte\AppData\Local\Temp\xcAsksk.0\driver_tmp_12.o
-___stacklo 0 0 ABS 0 - C:\Users\labte\AppData\Local\Temp\xcAsksk.0\driver_tmp_12.o
-_v_umidade 38 0 BANK0 1 bssBANK0 dist/default/production\GranjaSuina.X.production.o
+_MotorDir_Parar A44 0 CODE 0 text13 dist/default/production\GranjaSuina.X.production.o
+__LnvBANK0 0 0 ABS 0 nvBANK0 -
+__end_of___lwdiv CF6 0 CODE 0 text4 dist/default/production\GranjaSuina.X.production.o
+___stackhi 0 0 ABS 0 - C:\Users\emanu\AppData\Local\Temp\xcAsfb0.0\driver_tmp_12.o
+___stacklo 0 0 ABS 0 - C:\Users\emanu\AppData\Local\Temp\xcAsfb0.0\driver_tmp_12.o
+_v_umidade 7C 0 COMMON 1 bssCOMMON dist/default/production\GranjaSuina.X.production.o
 ___lwdiv@quotient 74 0 COMMON 1 cstackCOMMON dist/default/production\GranjaSuina.X.production.o
+__LidataCOMMON 0 0 ABS 0 idataCOMMON -
+__HnvCOMMON 0 0 ABS 0 nvCOMMON -
 DHT_Ler_Dados@check 2A 0 BANK0 1 cstackBANK0 dist/default/production\GranjaSuina.X.production.o
-Lcd_Set_Cursor@temp 79 0 COMMON 1 cstackCOMMON dist/default/production\GranjaSuina.X.production.o
-__end_of_DHT_Start_Signal 884 0 CODE 0 text6 dist/default/production\GranjaSuina.X.production.o
-start_initialization FDA 0 CODE 0 cinit dist/default/production\GranjaSuina.X.production.o
+__end_of_DHT_Start_Signal B74 0 CODE 0 text5 dist/default/production\GranjaSuina.X.production.o
+start_initialization FE2 0 CODE 0 cinit dist/default/production\GranjaSuina.X.production.o
 _TRISBbits 86 0 ABS 0 - dist/default/production\GranjaSuina.X.production.o
-_Controle_Inteligente E2E 0 CODE 0 text10 dist/default/production\GranjaSuina.X.production.o
-__end_of_MotorDir_Abrir 78A 0 CODE 0 text16 dist/default/production\GranjaSuina.X.production.o
-_Lcd_Write_String 902 0 CODE 0 text17 dist/default/production\GranjaSuina.X.production.o
+_Controle_Inteligente DB0 0 CODE 0 text9 dist/default/production\GranjaSuina.X.production.o
+__end_of_MotorDir_Abrir AB0 0 CODE 0 text15 dist/default/production\GranjaSuina.X.production.o
 __pcstackBANK0 20 0 BANK0 1 cstackBANK0 dist/default/production\GranjaSuina.X.production.o
-__end_of_MotorDir_Parar 71C 0 CODE 0 text14 dist/default/production\GranjaSuina.X.production.o
-__end_of_DHT_Ler_Dados E2E 0 CODE 0 text4 dist/default/production\GranjaSuina.X.production.o
+__end_of_MotorDir_Parar A5C 0 CODE 0 text13 dist/default/production\GranjaSuina.X.production.o
+__end_of_DHT_Ler_Dados FE2 0 CODE 0 text3 dist/default/production\GranjaSuina.X.production.o
 DHT_Ler_Dados@temp_completa 2D 0 BANK0 1 cstackBANK0 dist/default/production\GranjaSuina.X.production.o
-___int_sp 0 0 STACK 2 stack C:\Users\labte\AppData\Local\Temp\xcAsksk.0\driver_tmp_12.o
+___int_sp 0 0 STACK 2 stack C:\Users\emanu\AppData\Local\Temp\xcAsfb0.0\driver_tmp_12.o
 __Hbank0 0 0 ABS 0 bank0 -
 __Hbank1 0 0 ABS 0 bank1 -
 __Hbank2 0 0 ABS 0 bank2 -
 __Hbank3 0 0 ABS 0 bank3 -
 __Hcinit 1000 0 CODE 0 cinit -
 __Hstack 0 0 STACK 2 stack -
-__stringbase 10 0 STRING 0 strings dist/default/production\GranjaSuina.X.production.o
 ___lwdiv@counter 76 0 COMMON 1 cstackCOMMON dist/default/production\GranjaSuina.X.production.o
 __Hmaintext 0 0 ABS 0 maintext -
 __Hcommon 0 0 ABS 0 common -
@@ -510,8 +397,8 @@ __Lbank0 0 0 ABS 0 bank0 -
 __Lbank1 0 0 ABS 0 bank1 -
 __Lbank2 0 0 ABS 0 bank2 -
 __Lbank3 0 0 ABS 0 bank3 -
-__Lcinit FDA 0 CODE 0 cinit -
-_Leitura_AD A06 0 CODE 0 text2 dist/default/production\GranjaSuina.X.production.o
+__Lcinit FE2 0 CODE 0 cinit -
+_Leitura_AD C00 0 CODE 0 text2 dist/default/production\GranjaSuina.X.production.o
 __Lstack 0 0 STACK 2 stack -
 _PORTBbits 6 0 ABS 0 - dist/default/production\GranjaSuina.X.production.o
 _PORTDbits 8 0 ABS 0 - dist/default/production\GranjaSuina.X.production.o
@@ -536,140 +423,110 @@ __Lsfr2 0 0 ABS 0 sfr2 -
 __Lsfr3 0 0 ABS 0 sfr3 -
 __Lsivt 0 0 CODE 0 sivt -
 __Ltext 0 0 ABS 0 text -
-__end_of_MotorEsq_Fechar 7EA 0 CODE 0 text12 dist/default/production\GranjaSuina.X.production.o
+__pnvBANK0 36 0 BANK0 1 nvBANK0 dist/default/production\GranjaSuina.X.production.o
+__end_of_MotorEsq_Fechar B10 0 CODE 0 text11 dist/default/production\GranjaSuina.X.production.o
 __LcstackBANK0 0 0 ABS 0 cstackBANK0 -
 __HcstackCOMMON 0 0 ABS 0 cstackCOMMON -
-_RC2 3A 0 ABS 0 - dist/default/production\GranjaSuina.X.production.o
-_RC3 3B 0 ABS 0 - dist/default/production\GranjaSuina.X.production.o
-_RC4 3C 0 ABS 0 - dist/default/production\GranjaSuina.X.production.o
-_RC5 3D 0 ABS 0 - dist/default/production\GranjaSuina.X.production.o
-_RC6 3E 0 ABS 0 - dist/default/production\GranjaSuina.X.production.o
-_RC7 3F 0 ABS 0 - dist/default/production\GranjaSuina.X.production.o
 __S0 800 0 ABS 0 - -
-__S1 7D 0 ABS 0 - -
+__S1 7E 0 ABS 0 - -
 __S3 0 0 ABS 0 - -
-__end_of_Lcd_Write_String 94A 0 CODE 0 text17 dist/default/production\GranjaSuina.X.production.o
-__end_of_Lcd_Clear 74E 0 CODE 0 text20 dist/default/production\GranjaSuina.X.production.o
+__pnvCOMMON 7B 0 COMMON 1 nvCOMMON dist/default/production\GranjaSuina.X.production.o
+__HidataCOMMON 0 0 ABS 0 idataCOMMON -
+__HnvBANK0 0 0 ABS 0 nvBANK0 -
 __Lintentry 0 0 CODE 0 intentry -
-__stringtab 6 0 STRING 0 strings dist/default/production\GranjaSuina.X.production.o
-Lcd_Write_String@a 75 0 COMMON 1 cstackCOMMON dist/default/production\GranjaSuina.X.production.o
-Lcd_Write_String@i 76 0 COMMON 1 cstackCOMMON dist/default/production\GranjaSuina.X.production.o
-reset_vec 0 0 CODE 0 reset_vec C:\Users\labte\AppData\Local\Temp\xcAsksk.0\driver_tmp_12.o
-__end_of_DHT_Check_Response 8BE 0 CODE 0 text8 dist/default/production\GranjaSuina.X.production.o
-__pdataBANK0 3F 0 BANK0 1 dataBANK0 dist/default/production\GranjaSuina.X.production.o
+reset_vec 0 0 CODE 0 reset_vec C:\Users\emanu\AppData\Local\Temp\xcAsfb0.0\driver_tmp_12.o
+__end_of_DHT_Check_Response BAE 0 CODE 0 text7 dist/default/production\GranjaSuina.X.production.o
 ltemp0a 80 0 ABS 0 - dist/default/production\GranjaSuina.X.production.o
-__end_of_Lcd_Cmd 850 0 CODE 0 text21 dist/default/production\GranjaSuina.X.production.o
 __LbssBANK0 0 0 ABS 0 bssBANK0 -
-__end_of_Leitura_AD A78 0 CODE 0 text2 dist/default/production\GranjaSuina.X.production.o
-_MotorEsq_Fechar 7CA 0 CODE 0 text12 dist/default/production\GranjaSuina.X.production.o
-__ptext10 E2E 0 CODE 0 text10 dist/default/production\GranjaSuina.X.production.o
-__ptext11 71C 0 CODE 0 text11 dist/default/production\GranjaSuina.X.production.o
-__ptext12 7CA 0 CODE 0 text12 dist/default/production\GranjaSuina.X.production.o
-__ptext13 7AA 0 CODE 0 text13 dist/default/production\GranjaSuina.X.production.o
-__ptext14 704 0 CODE 0 text14 dist/default/production\GranjaSuina.X.production.o
-__ptext15 78A 0 CODE 0 text15 dist/default/production\GranjaSuina.X.production.o
-__ptext16 76A 0 CODE 0 text16 dist/default/production\GranjaSuina.X.production.o
-__ptext17 902 0 CODE 0 text17 dist/default/production\GranjaSuina.X.production.o
-__ptext18 99C 0 CODE 0 text18 dist/default/production\GranjaSuina.X.production.o
-__ptext19 AFC 0 CODE 0 text19 dist/default/production\GranjaSuina.X.production.o
-__ptext20 734 0 CODE 0 text20 dist/default/production\GranjaSuina.X.production.o
-__ptext21 81C 0 CODE 0 text21 dist/default/production\GranjaSuina.X.production.o
-__ptext22 8BE 0 CODE 0 text22 dist/default/production\GranjaSuina.X.production.o
-_Lcd_Clear 734 0 CODE 0 text20 dist/default/production\GranjaSuina.X.production.o
-_Lcd_Set_Cursor AFC 0 CODE 0 text19 dist/default/production\GranjaSuina.X.production.o
-___lwdiv A78 0 CODE 0 text5 dist/default/production\GranjaSuina.X.production.o
-__pmaintext C46 0 CODE 0 maintext dist/default/production\GranjaSuina.X.production.o
-_MotorEsq_Abrir 7AA 0 CODE 0 text13 dist/default/production\GranjaSuina.X.production.o
-_MotorEsq_Parar 71C 0 CODE 0 text11 dist/default/production\GranjaSuina.X.production.o
+__end_of_Leitura_AD C72 0 CODE 0 text2 dist/default/production\GranjaSuina.X.production.o
+_MotorEsq_Fechar AF0 0 CODE 0 text11 dist/default/production\GranjaSuina.X.production.o
+__ptext10 A5C 0 CODE 0 text10 dist/default/production\GranjaSuina.X.production.o
+__ptext11 AF0 0 CODE 0 text11 dist/default/production\GranjaSuina.X.production.o
+__ptext12 AD0 0 CODE 0 text12 dist/default/production\GranjaSuina.X.production.o
+__ptext13 A44 0 CODE 0 text13 dist/default/production\GranjaSuina.X.production.o
+__ptext14 AB0 0 CODE 0 text14 dist/default/production\GranjaSuina.X.production.o
+__ptext15 A90 0 CODE 0 text15 dist/default/production\GranjaSuina.X.production.o
+___lwdiv C72 0 CODE 0 text4 dist/default/production\GranjaSuina.X.production.o
+__pmaintext CF6 0 CODE 0 maintext dist/default/production\GranjaSuina.X.production.o
+_MotorEsq_Abrir AD0 0 CODE 0 text12 dist/default/production\GranjaSuina.X.production.o
+_MotorEsq_Parar A5C 0 CODE 0 text10 dist/default/production\GranjaSuina.X.production.o
 __Lcommon 0 0 ABS 0 common -
 __Lconfig 0 0 CONFIG 4 config -
-_DHT_Check_Response 884 0 CODE 0 text8 dist/default/production\GranjaSuina.X.production.o
+_DHT_Check_Response B74 0 CODE 0 text7 dist/default/production\GranjaSuina.X.production.o
 ___lwdiv@divisor 70 0 COMMON 1 cstackCOMMON dist/default/production\GranjaSuina.X.production.o
-_dht_temperatura 3E 0 BANK0 1 bssBANK0 dist/default/production\GranjaSuina.X.production.o
-_v_peso 3B 0 BANK0 1 bssBANK0 dist/default/production\GranjaSuina.X.production.o
+_dht_temperatura 35 0 BANK0 1 bssBANK0 dist/default/production\GranjaSuina.X.production.o
+_v_peso 37 0 BANK0 1 nvBANK0 dist/default/production\GranjaSuina.X.production.o
 _ADCON0bits 1F 0 ABS 0 - dist/default/production\GranjaSuina.X.production.o
-__end_of__stringtab 12 0 STRING 0 strings dist/default/production\GranjaSuina.X.production.o
 __Lspace_0 0 0 ABS 0 - -
 __Lspace_1 0 0 ABS 0 - -
 __Lspace_2 0 0 ABS 0 - -
 __Lspace_3 0 0 ABS 0 - -
 __Lspace_4 0 0 ABS 0 - -
+__pbssCOMMON 7C 0 COMMON 1 bssCOMMON dist/default/production\GranjaSuina.X.production.o
 __HcstackBANK0 0 0 ABS 0 cstackBANK0 -
 __Lend_init 0 0 CODE 0 end_init -
 __LcstackCOMMON 0 0 ABS 0 cstackCOMMON -
 end_of_initialization FF8 0 CODE 0 cinit dist/default/production\GranjaSuina.X.production.o
-__end_of_Lcd_Set_Cursor B8C 0 CODE 0 text19 dist/default/production\GranjaSuina.X.production.o
 __Hintentry 0 0 CODE 0 intentry -
-Lcd_Set_Cursor@a 76 0 COMMON 1 cstackCOMMON dist/default/production\GranjaSuina.X.production.o
-Lcd_Set_Cursor@b 74 0 COMMON 1 cstackCOMMON dist/default/production\GranjaSuina.X.production.o
-Lcd_Set_Cursor@y 78 0 COMMON 1 cstackCOMMON dist/default/production\GranjaSuina.X.production.o
-Lcd_Set_Cursor@z 77 0 COMMON 1 cstackCOMMON dist/default/production\GranjaSuina.X.production.o
-__end_of_MotorEsq_Abrir 7CA 0 CODE 0 text13 dist/default/production\GranjaSuina.X.production.o
-__end_of_MotorEsq_Parar 734 0 CODE 0 text11 dist/default/production\GranjaSuina.X.production.o
+__end_of_MotorEsq_Abrir AF0 0 CODE 0 text12 dist/default/production\GranjaSuina.X.production.o
+__end_of_MotorEsq_Parar A74 0 CODE 0 text10 dist/default/production\GranjaSuina.X.production.o
 __Lstrings 0 0 ABS 0 strings -
 ___lwdiv@dividend 72 0 COMMON 1 cstackCOMMON dist/default/production\GranjaSuina.X.production.o
 ?___lwdiv 70 0 COMMON 1 cstackCOMMON dist/default/production\GranjaSuina.X.production.o
 __Hreset_vec 0 0 CODE 0 reset_vec -
 __HbssBANK0 0 0 ABS 0 bssBANK0 -
-_DHT_Read_Byte 94A 0 CODE 0 text7 dist/default/production\GranjaSuina.X.production.o
-__ptext1 7EA 0 CODE 0 text1 dist/default/production\GranjaSuina.X.production.o
-__ptext2 A06 0 CODE 0 text2 dist/default/production\GranjaSuina.X.production.o
-__ptext3 B8C 0 CODE 0 text3 dist/default/production\GranjaSuina.X.production.o
-__ptext4 D14 0 CODE 0 text4 dist/default/production\GranjaSuina.X.production.o
-__ptext5 A78 0 CODE 0 text5 dist/default/production\GranjaSuina.X.production.o
-__ptext6 850 0 CODE 0 text6 dist/default/production\GranjaSuina.X.production.o
-__ptext7 94A 0 CODE 0 text7 dist/default/production\GranjaSuina.X.production.o
-__ptext8 884 0 CODE 0 text8 dist/default/production\GranjaSuina.X.production.o
-__ptext9 74E 0 CODE 0 text9 dist/default/production\GranjaSuina.X.production.o
+_DHT_Read_Byte BAE 0 CODE 0 text6 dist/default/production\GranjaSuina.X.production.o
+__ptext1 B10 0 CODE 0 text1 dist/default/production\GranjaSuina.X.production.o
+__ptext2 C00 0 CODE 0 text2 dist/default/production\GranjaSuina.X.production.o
+__ptext3 EC8 0 CODE 0 text3 dist/default/production\GranjaSuina.X.production.o
+__ptext4 C72 0 CODE 0 text4 dist/default/production\GranjaSuina.X.production.o
+__ptext5 B40 0 CODE 0 text5 dist/default/production\GranjaSuina.X.production.o
+__ptext6 BAE 0 CODE 0 text6 dist/default/production\GranjaSuina.X.production.o
+__ptext7 B74 0 CODE 0 text7 dist/default/production\GranjaSuina.X.production.o
+__ptext8 A74 0 CODE 0 text8 dist/default/production\GranjaSuina.X.production.o
+__ptext9 DB0 0 CODE 0 text9 dist/default/production\GranjaSuina.X.production.o
 DHT_Read_Byte@i 71 0 COMMON 1 cstackCOMMON dist/default/production\GranjaSuina.X.production.o
 __Lpowerup 0 0 CODE 0 powerup -
 __Leeprom_data 0 0 EEDATA 3 eeprom_data -
-_v_ventoDir 39 0 BANK0 1 bssBANK0 dist/default/production\GranjaSuina.X.production.o
-_v_ventoEsq 3A 0 BANK0 1 bssBANK0 dist/default/production\GranjaSuina.X.production.o
+_v_ventoDir 36 0 BANK0 1 nvBANK0 dist/default/production\GranjaSuina.X.production.o
+_v_ventoEsq 7B 0 COMMON 1 nvCOMMON dist/default/production\GranjaSuina.X.production.o
 __H__absolute__ 0 0 ABS 0 __absolute__ -
 __Lreset_vec 0 0 CODE 0 reset_vec -
-__end_of_MotorDir_Fechar 7AA 0 CODE 0 text15 dist/default/production\GranjaSuina.X.production.o
-___heap_hi 0 0 ABS 0 - C:\Users\labte\AppData\Local\Temp\xcAsksk.0\driver_tmp_12.o
-___heap_lo 0 0 ABS 0 - C:\Users\labte\AppData\Local\Temp\xcAsksk.0\driver_tmp_12.o
+__end_of_MotorDir_Fechar AD0 0 CODE 0 text14 dist/default/production\GranjaSuina.X.production.o
+___heap_hi 0 0 ABS 0 - C:\Users\emanu\AppData\Local\Temp\xcAsfb0.0\driver_tmp_12.o
+___heap_lo 0 0 ABS 0 - C:\Users\emanu\AppData\Local\Temp\xcAsfb0.0\driver_tmp_12.o
 __end_of__initialization FF8 0 CODE 0 cinit dist/default/production\GranjaSuina.X.production.o
 __Lfunctab 0 0 ENTRY 0 functab -
-Lcd_Cmd@a 73 0 COMMON 1 cstackCOMMON dist/default/production\GranjaSuina.X.production.o
-__pidataBANK0 702 0 CODE 0 idataBANK0 dist/default/production\GranjaSuina.X.production.o
 __Lclrtext 0 0 ABS 0 clrtext -
 __pcstackCOMMON 70 0 COMMON 1 cstackCOMMON dist/default/production\GranjaSuina.X.production.o
 wtemp0a 7F 0 ABS 0 - dist/default/production\GranjaSuina.X.production.o
 __Hend_init 6 0 CODE 0 end_init -
-_Controle_Silo 74E 0 CODE 0 text9 dist/default/production\GranjaSuina.X.production.o
-__end_of_main D14 0 CODE 0 maintext dist/default/production\GranjaSuina.X.production.o
-_dht_umidade 3D 0 BANK0 1 bssBANK0 dist/default/production\GranjaSuina.X.production.o
-__end_of_Controle_Inteligente FDA 0 CODE 0 text10 dist/default/production\GranjaSuina.X.production.o
-__end_of_Setup 81C 0 CODE 0 text1 dist/default/production\GranjaSuina.X.production.o
+_Controle_Silo A74 0 CODE 0 text8 dist/default/production\GranjaSuina.X.production.o
+__end_of_main DB0 0 CODE 0 maintext dist/default/production\GranjaSuina.X.production.o
+_dht_umidade 34 0 BANK0 1 bssBANK0 dist/default/production\GranjaSuina.X.production.o
+__end_of_Controle_Inteligente EC8 0 CODE 0 text9 dist/default/production\GranjaSuina.X.production.o
+__end_of_Setup B40 0 CODE 0 text1 dist/default/production\GranjaSuina.X.production.o
 _CMCON 9C 0 ABS 0 - dist/default/production\GranjaSuina.X.production.o
 _PORTD 8 0 ABS 0 - dist/default/production\GranjaSuina.X.production.o
-_Setup 7EA 0 CODE 0 text1 dist/default/production\GranjaSuina.X.production.o
+_Setup B10 0 CODE 0 text1 dist/default/production\GranjaSuina.X.production.o
 _TRISA 85 0 ABS 0 - dist/default/production\GranjaSuina.X.production.o
 _TRISB 86 0 ABS 0 - dist/default/production\GranjaSuina.X.production.o
-_TRISC 87 0 ABS 0 - dist/default/production\GranjaSuina.X.production.o
 _TRISD 88 0 ABS 0 - dist/default/production\GranjaSuina.X.production.o
 DHT_Read_Byte@resultado 72 0 COMMON 1 cstackCOMMON dist/default/production\GranjaSuina.X.production.o
 __Hram 0 0 ABS 0 ram -
 __Lram 0 0 ABS 0 ram -
-_v_gas 3C 0 BANK0 1 bssBANK0 dist/default/production\GranjaSuina.X.production.o
-_Lcd_Cmd 81C 0 CODE 0 text21 dist/default/production\GranjaSuina.X.production.o
-__HdataBANK0 0 0 ABS 0 dataBANK0 -
-_MotorDir_Fechar 78A 0 CODE 0 text15 dist/default/production\GranjaSuina.X.production.o
-__initialization FDA 0 CODE 0 cinit dist/default/production\GranjaSuina.X.production.o
+_v_gas 38 0 BANK0 1 nvBANK0 dist/default/production\GranjaSuina.X.production.o
+_MotorDir_Fechar AB0 0 CODE 0 text14 dist/default/production\GranjaSuina.X.production.o
+__initialization FE2 0 CODE 0 cinit dist/default/production\GranjaSuina.X.production.o
 btemp0 7E 0 ABS 0 - dist/default/production\GranjaSuina.X.production.o
 btemp1 7F 0 ABS 0 - dist/default/production\GranjaSuina.X.production.o
-__pbssBANK0 36 0 BANK0 1 bssBANK0 dist/default/production\GranjaSuina.X.production.o
-__pstrings 6 0 STRING 0 strings dist/default/production\GranjaSuina.X.production.o
+__pbssBANK0 32 0 BANK0 1 bssBANK0 dist/default/production\GranjaSuina.X.production.o
+__pdataCOMMON 7D 0 COMMON 1 dataCOMMON dist/default/production\GranjaSuina.X.production.o
 DHT_Ler_Dados@temp_dec 31 0 BANK0 1 cstackBANK0 dist/default/production\GranjaSuina.X.production.o
 DHT_Ler_Dados@temp_int 30 0 BANK0 1 cstackBANK0 dist/default/production\GranjaSuina.X.production.o
 ttemp0a 7F 0 ABS 0 - dist/default/production\GranjaSuina.X.production.o
-Lcd_Write_Char@a 74 0 COMMON 1 cstackCOMMON dist/default/production\GranjaSuina.X.production.o
-Lcd_Write_Char@y 73 0 COMMON 1 cstackCOMMON dist/default/production\GranjaSuina.X.production.o
-___int_stack_hi 0 0 STACK 2 stack C:\Users\labte\AppData\Local\Temp\xcAsksk.0\driver_tmp_12.o
-___int_stack_lo 0 0 STACK 2 stack C:\Users\labte\AppData\Local\Temp\xcAsksk.0\driver_tmp_12.o
+___int_stack_hi 0 0 STACK 2 stack C:\Users\emanu\AppData\Local\Temp\xcAsfb0.0\driver_tmp_12.o
+___int_stack_lo 0 0 STACK 2 stack C:\Users\emanu\AppData\Local\Temp\xcAsfb0.0\driver_tmp_12.o
 # %SPLITSTAB Section
 # This section enumerates all the psect splits performed by the assembler.
 # The beginning of the section is indicated by %SPLITSTAB.
@@ -695,35 +552,27 @@ ___int_stack_lo 0 0 STACK 2 stack C:\Users\labte\AppData\Local\Temp\xcAsksk.0\dr
 # and size are in units of delta. The file address is in units of bytes.
 # All other numeric quantities are in decimal.
 %SEGMENTS
-cinit 0 7ED FDA 13 2
-text1 0 3F5 7EA 19 2
-text2 0 503 A06 39 2
-text3 0 5C6 B8C 5D 2
-text4 0 68A D14 8D 2
-text5 0 53C A78 42 2
-text6 0 428 850 1A 2
-text7 0 4A5 94A 29 2
-text8 0 442 884 1D 2
-text9 0 3A7 74E E 2
-text10 0 717 E2E D6 2
-text11 0 38E 71C C 2
-text12 0 3E5 7CA 10 2
-text13 0 3D5 7AA 10 2
-text14 0 382 704 C 2
-text15 0 3C5 78A 10 2
-text16 0 3B5 76A 10 2
-text17 0 481 902 24 2
-text18 0 4CE 99C 35 2
-text19 0 57E AFC 48 2
-text20 0 39A 734 D 2
-text21 0 40E 81C 1A 2
-text22 0 45F 8BE 22 2
-maintext 0 623 C46 67 2
-cstackCOMMON 1 70 70 D 1
-cstackBANK0 1 20 20 20 1
+cinit 0 7F1 FE2 F 2
+text1 0 588 B10 18 2
+text2 0 600 C00 39 2
+text3 0 764 EC8 8D 2
+text4 0 639 C72 42 2
+text5 0 5A0 B40 1A 2
+text6 0 5D7 BAE 29 2
+text7 0 5BA B74 1D 2
+text8 0 53A A74 E 2
+text9 0 6D8 DB0 8C 2
+text10 0 52E A5C C 2
+text11 0 578 AF0 10 2
+text12 0 568 AD0 10 2
+text13 0 522 A44 C 2
+text14 0 558 AB0 10 2
+text15 0 548 A90 10 2
+idataCOMMON 0 521 A42 1 2
+maintext 0 67B CF6 5D 2
+cstackCOMMON 1 70 70 E 1
+cstackBANK0 1 20 20 19 1
 reset_vec 0 0 0 3 2
-idataBANK0 0 381 702 1 2
-strings 0 3 6 29 2
 # %NOTES Section
 # This section contains data of all the note-psects.  The beginning of the section
 # is indicated by %NOTES. The first line indicates the name and decimal

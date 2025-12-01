@@ -3,7 +3,7 @@
 [d edition pro ]
 [d chip 16F877A ]
 [d frameptr 0 ]
-"27 C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/dht_granja.h
+"27 C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X/dht_granja.h
 [v _DHT_Start_Signal DHT_Start_Signal `(v  1 e 1 0 ]
 "36
 [v _DHT_Check_Response DHT_Check_Response `(uc  1 e 1 0 ]
@@ -11,20 +11,6 @@
 [v _DHT_Read_Byte DHT_Read_Byte `(uc  1 e 1 0 ]
 "68
 [v _DHT_Ler_Dados DHT_Ler_Dados `(v  1 e 1 0 ]
-"11 C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/lcd.h
-[v _Lcd_Port Lcd_Port `(v  1 e 1 0 ]
-"33
-[v _Lcd_Cmd Lcd_Cmd `(v  1 e 1 0 ]
-"42
-[v _Lcd_Clear Lcd_Clear `(v  1 e 1 0 ]
-"48
-[v _Lcd_Set_Cursor Lcd_Set_Cursor `(v  1 e 1 0 ]
-"69
-[v _Lcd_Init Lcd_Init `(v  1 e 1 0 ]
-"88
-[v _Lcd_Write_Char Lcd_Write_Char `(v  1 e 1 0 ]
-"104
-[v _Lcd_Write_String Lcd_Write_String `(v  1 e 1 0 ]
 "5 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwdiv.c
 [v ___lwdiv __lwdiv `(ui  1 e 2 0 ]
 "10 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\sprcadd.c
@@ -35,29 +21,29 @@
 [v ___eecpymem __eecpymem `(v  1 e 1 0 ]
 "39
 [v ___memcpyee __memcpyee `(v  1 e 1 0 ]
-"63 C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
+"63 C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
 [v _main main `(v  1 e 1 0 ]
-"104
+"103
 [v _Setup Setup `(v  1 e 1 0 ]
-"151
+"148
 [v _Leitura_AD Leitura_AD `(uc  1 e 1 0 ]
-"188
+"185
 [v _MotorEsq_Abrir MotorEsq_Abrir `(v  1 e 1 0 ]
-"195
+"192
 [v _MotorEsq_Fechar MotorEsq_Fechar `(v  1 e 1 0 ]
-"202
+"199
 [v _MotorEsq_Parar MotorEsq_Parar `(v  1 e 1 0 ]
-"209
+"206
 [v _MotorDir_Abrir MotorDir_Abrir `(v  1 e 1 0 ]
-"216
+"213
 [v _MotorDir_Fechar MotorDir_Fechar `(v  1 e 1 0 ]
-"223
+"220
 [v _MotorDir_Parar MotorDir_Parar `(v  1 e 1 0 ]
-"230
+"227
 [v _Controle_Inteligente Controle_Inteligente `(v  1 e 1 0 ]
-"300
+"288
 [v _Controle_Silo Controle_Silo `(v  1 e 1 0 ]
-"22 C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/dht_granja.h
+"22 C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X/dht_granja.h
 [v _dht_temperatura dht_temperatura `uc  1 e 1 0 ]
 "23
 [v _dht_umidade dht_umidade `uc  1 e 1 0 ]
@@ -75,7 +61,7 @@
 [v _PORTBbits PORTBbits `VES52  1 e 1 @6 ]
 "340
 [v _PORTD PORTD `VEuc  1 e 1 @8 ]
-[s S206 . 1 `uc 1 RD0 1 0 :1:0 
+[s S199 . 1 `uc 1 RD0 1 0 :1:0 
 `uc 1 RD1 1 0 :1:1 
 `uc 1 RD2 1 0 :1:2 
 `uc 1 RD3 1 0 :1:3 
@@ -85,9 +71,9 @@
 `uc 1 RD7 1 0 :1:7 
 ]
 "357
-[u S215 . 1 `S206 1 . 1 0 ]
-[v _PORTDbits PORTDbits `VES215  1 e 1 @8 ]
-[s S127 . 1 `uc 1 RBIF 1 0 :1:0 
+[u S208 . 1 `S199 1 . 1 0 ]
+[v _PORTDbits PORTDbits `VES208  1 e 1 @8 ]
+[s S120 . 1 `uc 1 RBIF 1 0 :1:0 
 `uc 1 INTF 1 0 :1:1 
 `uc 1 TMR0IF 1 0 :1:2 
 `uc 1 RBIE 1 0 :1:3 
@@ -97,25 +83,25 @@
 `uc 1 GIE 1 0 :1:7 
 ]
 "477
-[s S136 . 1 `uc 1 . 1 0 :2:0 
+[s S129 . 1 `uc 1 . 1 0 :2:0 
 `uc 1 T0IF 1 0 :1:2 
 `uc 1 . 1 0 :2:3 
 `uc 1 T0IE 1 0 :1:5 
 ]
-[u S141 . 1 `S127 1 . 1 0 `S136 1 . 1 0 ]
-[v _INTCONbits INTCONbits `VES141  1 e 1 @11 ]
+[u S134 . 1 `S120 1 . 1 0 `S129 1 . 1 0 ]
+[v _INTCONbits INTCONbits `VES134  1 e 1 @11 ]
 "1152
 [v _ADRESH ADRESH `VEuc  1 e 1 @30 ]
 "1159
 [v _ADCON0 ADCON0 `VEuc  1 e 1 @31 ]
-[s S159 . 1 `uc 1 ADON 1 0 :1:0 
+[s S152 . 1 `uc 1 ADON 1 0 :1:0 
 `uc 1 . 1 0 :1:1 
 `uc 1 GO_nDONE 1 0 :1:2 
 `uc 1 CHS 1 0 :3:3 
 `uc 1 ADCS 1 0 :2:6 
 ]
 "1190
-[s S165 . 1 `uc 1 . 1 0 :2:0 
+[s S158 . 1 `uc 1 . 1 0 :2:0 
 `uc 1 GO 1 0 :1:2 
 `uc 1 CHS0 1 0 :1:3 
 `uc 1 CHS1 1 0 :1:4 
@@ -123,15 +109,15 @@
 `uc 1 ADCS0 1 0 :1:6 
 `uc 1 ADCS1 1 0 :1:7 
 ]
-[s S173 . 1 `uc 1 . 1 0 :2:0 
+[s S166 . 1 `uc 1 . 1 0 :2:0 
 `uc 1 nDONE 1 0 :1:2 
 ]
-[s S176 . 1 `uc 1 . 1 0 :2:0 
+[s S169 . 1 `uc 1 . 1 0 :2:0 
 `uc 1 GO_DONE 1 0 :1:2 
 ]
-[u S179 . 1 `S159 1 . 1 0 `S165 1 . 1 0 `S173 1 . 1 0 `S176 1 . 1 0 ]
-[v _ADCON0bits ADCON0bits `VES179  1 e 1 @31 ]
-[s S97 . 1 `uc 1 PS 1 0 :3:0 
+[u S172 . 1 `S152 1 . 1 0 `S158 1 . 1 0 `S166 1 . 1 0 `S169 1 . 1 0 ]
+[v _ADCON0bits ADCON0bits `VES172  1 e 1 @31 ]
+[s S90 . 1 `uc 1 PS 1 0 :3:0 
 `uc 1 PSA 1 0 :1:3 
 `uc 1 T0SE 1 0 :1:4 
 `uc 1 T0CS 1 0 :1:5 
@@ -139,12 +125,12 @@
 `uc 1 nRBPU 1 0 :1:7 
 ]
 "1275
-[s S104 . 1 `uc 1 PS0 1 0 :1:0 
+[s S97 . 1 `uc 1 PS0 1 0 :1:0 
 `uc 1 PS1 1 0 :1:1 
 `uc 1 PS2 1 0 :1:2 
 ]
-[u S108 . 1 `S97 1 . 1 0 `S104 1 . 1 0 ]
-[v _OPTION_REGbits OPTION_REGbits `VES108  1 e 1 @129 ]
+[u S101 . 1 `S90 1 . 1 0 `S97 1 . 1 0 ]
+[v _OPTION_REGbits OPTION_REGbits `VES101  1 e 1 @129 ]
 "1325
 [v _TRISA TRISA `VEuc  1 e 1 @133 ]
 "1375
@@ -161,27 +147,13 @@
 "1392
 [u S31 . 1 `S22 1 . 1 0 ]
 [v _TRISBbits TRISBbits `VES31  1 e 1 @134 ]
-"1437
-[v _TRISC TRISC `VEuc  1 e 1 @135 ]
 "1499
 [v _TRISD TRISD `VEuc  1 e 1 @136 ]
 "2087
 [v _CMCON CMCON `VEuc  1 e 1 @156 ]
 "2229
 [v _ADCON1 ADCON1 `VEuc  1 e 1 @159 ]
-"2710
-[v _RC2 RC2 `VEb  1 e 0 @58 ]
-"2713
-[v _RC3 RC3 `VEb  1 e 0 @59 ]
-"2716
-[v _RC4 RC4 `VEb  1 e 0 @60 ]
-"2719
-[v _RC5 RC5 `VEb  1 e 0 @61 ]
-"2722
-[v _RC6 RC6 `VEb  1 e 0 @62 ]
-"2725
-[v _RC7 RC7 `VEb  1 e 0 @63 ]
-"44 C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
+"44 C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
 [v _v_gas v_gas `uc  1 e 1 0 ]
 [v _v_peso v_peso `uc  1 e 1 0 ]
 [v _v_ventoEsq v_ventoEsq `uc  1 e 1 0 ]
@@ -193,29 +165,24 @@
 [v _main main `(v  1 e 1 0 ]
 {
 "68
-[v main@timer_dht timer_dht `ui  1 a 2 20 ]
-"102
+[v main@timer_dht timer_dht `ui  1 a 2 9 ]
+"101
 } 0
-"104
+"103
 [v _Setup Setup `(v  1 e 1 0 ]
 {
-"148
+"145
 } 0
-"151
+"148
 [v _Leitura_AD Leitura_AD `(uc  1 e 1 0 ]
 {
 [v Leitura_AD@entrada_Ra entrada_Ra `uc  1 p 1 wreg ]
 [v Leitura_AD@entrada_Ra entrada_Ra `uc  1 p 1 wreg ]
-"154
+"151
 [v Leitura_AD@entrada_Ra entrada_Ra `uc  1 p 1 1 ]
-"183
+"180
 } 1
-"69 C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/lcd.h
-[v _Lcd_Init Lcd_Init `(v  1 e 1 0 ]
-{
-"86
-} 0
-"68 C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/dht_granja.h
+"68 C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X/dht_granja.h
 [v _DHT_Ler_Dados DHT_Ler_Dados `(v  1 e 1 0 ]
 {
 "71
@@ -242,7 +209,7 @@
 [v ___lwdiv@dividend dividend `ui  1 p 2 2 ]
 "30
 } 0
-"27 C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/dht_granja.h
+"27 C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X/dht_granja.h
 [v _DHT_Start_Signal DHT_Start_Signal `(v  1 e 1 0 ]
 {
 "34
@@ -260,103 +227,43 @@
 {
 "46
 } 0
-"300 C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X\main.c
+"288 C:\Users\emanu\OneDrive\햞ea de Trabalho\UFSC\Terceiro Semestre\Microprocessadores e Microcontroladores\Granja Suina\Software\GranjaSuina.X\main.c
 [v _Controle_Silo Controle_Silo `(v  1 e 1 0 ]
 {
-"312
+"300
 } 0
-"230
+"227
 [v _Controle_Inteligente Controle_Inteligente `(v  1 e 1 0 ]
 {
-"299
+"287
 } 0
-"202
+"199
 [v _MotorEsq_Parar MotorEsq_Parar `(v  1 e 1 0 ]
 {
-"207
+"204
 } 0
-"195
+"192
 [v _MotorEsq_Fechar MotorEsq_Fechar `(v  1 e 1 0 ]
 {
-"200
+"197
 } 0
-"188
+"185
 [v _MotorEsq_Abrir MotorEsq_Abrir `(v  1 e 1 0 ]
 {
-"193
+"190
 } 0
-"223
+"220
 [v _MotorDir_Parar MotorDir_Parar `(v  1 e 1 0 ]
 {
-"228
+"225
 } 0
-"216
+"213
 [v _MotorDir_Fechar MotorDir_Fechar `(v  1 e 1 0 ]
 {
-"221
+"218
 } 0
-"209
+"206
 [v _MotorDir_Abrir MotorDir_Abrir `(v  1 e 1 0 ]
 {
-"214
+"211
 } 0
-"104 C:\Users\labte\Desktop\Repositorios\granjaSuina\Granja-Suina\Software\GranjaSuina.X/lcd.h
-[v _Lcd_Write_String Lcd_Write_String `(v  1 e 1 0 ]
-{
-"106
-[v Lcd_Write_String@i i `i  1 a 2 6 ]
-"104
-[v Lcd_Write_String@a a `*.24uc  1 p 1 5 ]
-"109
-} 0
-"88
-[v _Lcd_Write_Char Lcd_Write_Char `(v  1 e 1 0 ]
-{
-[v Lcd_Write_Char@a a `uc  1 p 1 wreg ]
-"90
-[v Lcd_Write_Char@y y `uc  1 a 1 3 ]
-[v Lcd_Write_Char@temp temp `uc  1 a 1 2 ]
-"88
-[v Lcd_Write_Char@a a `uc  1 p 1 wreg ]
-"91
-[v Lcd_Write_Char@a a `uc  1 p 1 4 ]
-"102
-} 1
-"48
-[v _Lcd_Set_Cursor Lcd_Set_Cursor `(v  1 e 1 0 ]
-{
-[v Lcd_Set_Cursor@a a `uc  1 p 1 wreg ]
-"50
-[v Lcd_Set_Cursor@temp temp `uc  1 a 1 9 ]
-[v Lcd_Set_Cursor@y y `uc  1 a 1 8 ]
-[v Lcd_Set_Cursor@z z `uc  1 a 1 7 ]
-"48
-[v Lcd_Set_Cursor@a a `uc  1 p 1 wreg ]
-[v Lcd_Set_Cursor@b b `uc  1 p 1 4 ]
-"51
-[v Lcd_Set_Cursor@a a `uc  1 p 1 6 ]
-"67
-} 1
-"42
-[v _Lcd_Clear Lcd_Clear `(v  1 e 1 0 ]
-{
-"46
-} 0
-"33
-[v _Lcd_Cmd Lcd_Cmd `(v  1 e 1 0 ]
-{
-[v Lcd_Cmd@a a `uc  1 p 1 wreg ]
-[v Lcd_Cmd@a a `uc  1 p 1 wreg ]
-"35
-[v Lcd_Cmd@a a `uc  1 p 1 3 ]
-"40
-} 1
-"11
-[v _Lcd_Port Lcd_Port `(v  1 e 1 0 ]
-{
-[v Lcd_Port@a a `uc  1 p 1 wreg ]
-[v Lcd_Port@a a `uc  1 p 1 wreg ]
-"13
-[v Lcd_Port@a a `uc  1 p 1 0 ]
-"32
-} 1
