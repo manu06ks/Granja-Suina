@@ -9,6 +9,7 @@
 #include <pic16f877a.h>  //***inclus?o da biblioteca do chip espec?fico
 #include <stdio.h>       //***inclus?o da biblioteca standard padr?o "C"
 #include "dht_granja.h"
+#include "lcd.h"
 
 #pragma config FOSC = HS        // Oscillator Selection bits (HS oscillator)
 #pragma config WDTE = ON       // Watchdog Timer Enable bit (WDT disabled)
@@ -40,7 +41,6 @@
 #define motorExaust PORTDbits.RD5
 #define alertaComida PORTDbits.RD6
 
-
 unsigned char v_gas = 0, v_peso = 0, v_ventoEsq = 0, v_ventoDir = 0;
 unsigned char v_temperatura = 24, v_umidade =0; //char guarda um numero de 0 a 255
 unsigned int contador_timer = 0;
@@ -66,6 +66,7 @@ void main(void) {
     //leitura dos sensores
     //transforma voltagem (0V a 5V) em um n�mero inteiro (0 a 1023).
     unsigned int timer_dht = 0;
+    Lcd_Init();
     
     //loop principal
     while(1) {
@@ -103,8 +104,10 @@ void main(void) {
 void Setup(void)
 {  
     TRISA = 0b11111111;
+    TRISC = 0b00000000;
     TRISB = 0b00000011; // RB0 e RB1 Entrada (DHT/Int), Resto Sa�da (LCD)
     TRISD = 0b00000000; // Tudo Sa�da (Motores)
+    
     OPTION_REGbits.nRBPU = 0; // Pull-ups ativos (bom para bot�es)
     
     
@@ -267,6 +270,11 @@ void Controle_Inteligente(void) {
             // Sem vento forte ou vento igual: Abre tudo para ventilar
             MotorEsq_Abrir();
             MotorDir_Abrir();
+                Lcd_Clear();                    //limpa LCD
+                Lcd_Set_Cursor(1,1);
+                Lcd_Write_String("ABRINDO CORTINAS");  //escreve string
+                __delay_ms(1000);
+    
         }
     }
     
@@ -276,6 +284,10 @@ void Controle_Inteligente(void) {
         // Fecha tudo para manter calor
         MotorEsq_Fechar();
         MotorDir_Fechar();
+            Lcd_Clear();                    //limpa LCD
+            Lcd_Set_Cursor(1,1);
+            Lcd_Write_String("FECHANDO CORTINAS");  //escreve string
+            __delay_ms(1000);
     }
     
     // CEN�RIO: TEMPERATURA IDEAL (Nem frio, nem calor)

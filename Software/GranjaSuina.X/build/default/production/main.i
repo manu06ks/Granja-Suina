@@ -2055,6 +2055,120 @@ void DHT_Ler_Dados(void) {
     }
 }
 # 12 "main.c" 2
+# 1 "./lcd.h" 1
+# 11 "./lcd.h"
+void Lcd_Port(char a)
+{
+ if(a & 1)
+  RC4 = 1;
+ else
+  RC4 = 0;
+
+ if(a & 2)
+  RC5 = 1;
+ else
+  RC5 = 0;
+
+ if(a & 4)
+  RC6 = 1;
+ else
+  RC6 = 0;
+
+ if(a & 8)
+  RC7 = 1;
+ else
+  RC7 = 0;
+}
+void Lcd_Cmd(char a)
+{
+ RC2 = 0;
+ Lcd_Port(a);
+ RC3 = 1;
+        _delay((unsigned long)((4)*(4000000/4000.0)));
+        RC3 = 0;
+}
+
+void Lcd_Clear()
+{
+ Lcd_Cmd(0);
+ Lcd_Cmd(1);
+}
+
+void Lcd_Set_Cursor(char a, char b)
+{
+ char temp,z,y;
+ if(a == 1)
+ {
+   temp = 0x80 + b - 1;
+  z = temp>>4;
+  y = temp & 0x0F;
+  Lcd_Cmd(z);
+  Lcd_Cmd(y);
+ }
+ else if(a == 2)
+ {
+  temp = 0xC0 + b - 1;
+  z = temp>>4;
+  y = temp & 0x0F;
+  Lcd_Cmd(z);
+  Lcd_Cmd(y);
+ }
+}
+
+void Lcd_Init()
+{
+  Lcd_Port(0x00);
+   _delay((unsigned long)((20)*(4000000/4000.0)));
+  Lcd_Cmd(0x03);
+ _delay((unsigned long)((5)*(4000000/4000.0)));
+  Lcd_Cmd(0x03);
+ _delay((unsigned long)((11)*(4000000/4000.0)));
+  Lcd_Cmd(0x03);
+
+  Lcd_Cmd(0x02);
+  Lcd_Cmd(0x02);
+  Lcd_Cmd(0x08);
+  Lcd_Cmd(0x00);
+  Lcd_Cmd(0x0C);
+  Lcd_Cmd(0x00);
+  Lcd_Cmd(0x06);
+}
+
+void Lcd_Write_Char(char a)
+{
+   char temp,y;
+   temp = a&0x0F;
+   y = a&0xF0;
+   RC2 = 1;
+   Lcd_Port(y>>4);
+   RC3 = 1;
+   _delay((unsigned long)((40)*(4000000/4000000.0)));
+   RC3 = 0;
+   Lcd_Port(temp);
+   RC3 = 1;
+   _delay((unsigned long)((40)*(4000000/4000000.0)));
+   RC3 = 0;
+}
+
+void Lcd_Write_String(char *a)
+{
+ int i;
+ for(i=0;a[i]!='\0';i++)
+    Lcd_Write_Char(a[i]);
+}
+
+void Lcd_Shift_Right()
+{
+ Lcd_Cmd(0x01);
+ Lcd_Cmd(0x0C);
+}
+
+void Lcd_Shift_Left()
+{
+ Lcd_Cmd(0x01);
+ Lcd_Cmd(0x08);
+}
+# 13 "main.c" 2
 
 #pragma config FOSC = HS
 #pragma config WDTE = ON
@@ -2080,6 +2194,7 @@ void main(void) {
 
 
     unsigned int timer_dht = 0;
+    Lcd_Init();
 
 
     while(1) {
@@ -2117,8 +2232,10 @@ void main(void) {
 void Setup(void)
 {
     TRISA = 0b11111111;
+    TRISC = 0b00000000;
     TRISB = 0b00000011;
     TRISD = 0b00000000;
+
     OPTION_REGbits.nRBPU = 0;
 
 
@@ -2143,7 +2260,7 @@ void Setup(void)
     INTCONbits.INTE = 1;
     INTCONbits.T0IE = 1;
     OPTION_REGbits.INTEDG = 0;
-# 145 "main.c"
+# 148 "main.c"
 }
 
 
@@ -2269,6 +2386,11 @@ void Controle_Inteligente(void) {
 
             MotorEsq_Abrir();
             MotorDir_Abrir();
+                Lcd_Clear();
+                Lcd_Set_Cursor(1,1);
+                Lcd_Write_String("ABRINDO CORTINAS");
+                _delay((unsigned long)((1000)*(4000000/4000.0)));
+
         }
     }
 
@@ -2278,6 +2400,10 @@ void Controle_Inteligente(void) {
 
         MotorEsq_Fechar();
         MotorDir_Fechar();
+            Lcd_Clear();
+            Lcd_Set_Cursor(1,1);
+            Lcd_Write_String("FECHANDO CORTINAS");
+            _delay((unsigned long)((1000)*(4000000/4000.0)));
     }
 
 
