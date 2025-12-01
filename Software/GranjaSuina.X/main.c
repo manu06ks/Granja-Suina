@@ -31,7 +31,7 @@
 #define umid_temp PORTAbits.RB1
 
 
-//atribuicoes de saída
+//atribuicoes de saï¿½da
 #define abreCortinaEsq PORTDbits.RD0
 #define fechaCortinaEsq PORTDbits.RD1
 #define abreCortinaDir PORTDbits.RD2
@@ -45,9 +45,9 @@ unsigned char v_gas = 0, v_peso = 0, v_ventoEsq = 0, v_ventoDir = 0;
 unsigned char v_temperatura = 24, v_umidade =0; //char guarda um numero de 0 a 255
 unsigned int contador_timer = 0;
 
-// 153 = 60% (Gás perigoso)
-// 100 = Aprox 20°C (Frio)
-// 150 = Aprox 30°C (Quente)
+// 153 = 60% (Gï¿½s perigoso)
+// 100 = Aprox 20ï¿½C (Frio)
+// 150 = Aprox 30ï¿½C (Quente)
 #define LIMITE_GAS 153      
 #define TEMP_FRIO  20
 #define TEMP_QUENTE 28
@@ -64,14 +64,14 @@ void main(void) {
     Setup();  
             
     //leitura dos sensores
-    //transforma voltagem (0V a 5V) em um número inteiro (0 a 1023).
+    //transforma voltagem (0V a 5V) em um nï¿½mero inteiro (0 a 1023).
     unsigned int timer_dht = 0;
     
     //loop principal
     while(1) {
         CLRWDT();
 
-        // 1. Leitura Analógica
+        // 1. Leitura Analï¿½gica
         v_gas = Leitura_AD(0);
         v_peso = Leitura_AD(1);
         v_ventoEsq = Leitura_AD(2);
@@ -103,9 +103,9 @@ void main(void) {
 void Setup(void)
 {  
     TRISA = 0b11111111;
-    TRISB = 0b00000011; // RB0 e RB1 Entrada (DHT/Int), Resto Saída (LCD)
-    TRISD = 0b00000000; // Tudo Saída (Motores)
-    OPTION_REGbits.nRBPU = 0; // Pull-ups ativos (bom para botões)
+    TRISB = 0b00000011; // RB0 e RB1 Entrada (DHT/Int), Resto Saï¿½da (LCD)
+    TRISD = 0b00000000; // Tudo Saï¿½da (Motores)
+    OPTION_REGbits.nRBPU = 0; // Pull-ups ativos (bom para botï¿½es)
     
     
     // ------------USAR PARA TESTE-------------
@@ -116,15 +116,15 @@ void Setup(void)
 
     // ADCON1: 
     // Bit 7 (ADFM) = 0 -> Justificativa ESQUERDA (Para ler 0-255 no ADRESH)
-    // Bits 3-0 (PCFG) = 0000 -> Configura TODOS (AN0 a AN7) como ANALÓGICOS
-    // Isso garante que RA0, RA1, RA2 e RA3 sejam analógicos.
+    // Bits 3-0 (PCFG) = 0000 -> Configura TODOS (AN0 a AN7) como ANALï¿½GICOS
+    // Isso garante que RA0, RA1, RA2 e RA3 sejam analï¿½gicos.
     ADCON1 = 0b00000000; 
     
     // Desliga comparadores (importante no 877A)
     CMCON = 0x07;
     
     
-    //Interrupções
+    //Interrupï¿½ï¿½es
     INTCONbits.GIE = 1;  
     INTCONbits.INTE = 1; 
     INTCONbits.T0IE = 1; 
@@ -169,7 +169,7 @@ unsigned char Leitura_AD(unsigned char entrada_Ra) {
     // Tempo para carregar o capacitor
     __delay_us(20); 
 
-    // conversão
+    // conversï¿½o
     ADCON0bits.GO = 1;
     
     // O bit GO fica '1' enquanto converte e vai para '0' quando termina.
@@ -181,19 +181,19 @@ unsigned char Leitura_AD(unsigned char entrada_Ra) {
 
 //abre pra direita
 //fecha ora esquerda
-//lógica invertida-->1 desliga, 0 liga
+//lï¿½gica invertida-->1 desliga, 0 liga
 void MotorEsq_Abrir()
 { 
-    fechaCortinaEsq = 1; // Garante que FECHAR está DESLIGADO
+    fechaCortinaEsq = 1; // Garante que FECHAR estï¿½ DESLIGADO
     __delay_ms(20);      // Tempo morto para evitar curto
-    abreCortinaEsq = 0;  // LIGA o ABRIR (Nível Baixo)
+    abreCortinaEsq = 0;  // LIGA o ABRIR (Nï¿½vel Baixo)
 }
 
 void MotorEsq_Fechar()
 {
-    abreCortinaEsq = 1;  // Garante que ABRIR está DESLIGADO
+    abreCortinaEsq = 1;  // Garante que ABRIR estï¿½ DESLIGADO
     __delay_ms(20);      
-    fechaCortinaEsq = 0; // LIGA o FECHAR (Nível Baixo)
+    fechaCortinaEsq = 0; // LIGA o FECHAR (Nï¿½vel Baixo)
 }
 
 void MotorEsq_Parar()
@@ -223,43 +223,43 @@ void MotorDir_Parar()
     __delay_us(50);
     fechaCortinaDir = 1; // Desliga
 }
-// --- LÓGICA PRINCIPAL ---
+// --- Lï¿½GICA PRINCIPAL ---
 void Controle_Inteligente(void) {
     
-    // 1. PRIORIDADE MÁXIMA: GÁS TÓXICO
+    // 1. PRIORIDADE Mï¿½XIMA: Gï¿½S Tï¿½XICO
     if (v_gas > LIMITE_GAS) {
-        // PERIGO! Liga exaustor no máximo independente da temperatura
+        // PERIGO! Liga exaustor no mï¿½ximo independente da temperatura
         motorExaust = 1; 
         
-        // Se estiver FRIO, mantém cortinas fechadas para não congelar os animais
-        // O exaustor fará a troca de ar forçada.
+        // Se estiver FRIO, mantï¿½m cortinas fechadas para nï¿½o congelar os animais
+        // O exaustor farï¿½ a troca de ar forï¿½ada.
         if (v_temperatura < TEMP_FRIO) {
             MotorEsq_Fechar();
             MotorDir_Fechar();
         } 
-        // Se NÃO estiver frio, abre tudo para ajudar a limpar o gás rápido
+        // Se Nï¿½O estiver frio, abre tudo para ajudar a limpar o gï¿½s rï¿½pido
         else {
             MotorEsq_Abrir();
             MotorDir_Abrir();
         }
-        return; // SAI DA FUNÇÃO AQUI. Não executa o resto (Gás é prioridade).
+        return; // SAI DA FUNï¿½ï¿½O AQUI. Nï¿½o executa o resto (Gï¿½s ï¿½ prioridade).
     }
 
-    // 2. PRIORIDADE MÉDIA: TEMPERATURA
-    // Se não tem gás, verificamos o conforto térmico
+    // 2. PRIORIDADE Mï¿½DIA: TEMPERATURA
+    // Se nï¿½o tem gï¿½s, verificamos o conforto tï¿½rmico
     
-    // CENÁRIO: CALOR
+    // CENï¿½RIO: CALOR
     if (v_temperatura > TEMP_QUENTE) {
         motorExaust = 1; // Ajuda a tirar calor
         
-        // AQUI ENTRA O VENTO (Túnel de Vento para resfriar)
+        // AQUI ENTRA O VENTO (Tï¿½nel de Vento para resfriar)
         if (v_ventoEsq > VENTO_FORTE && v_ventoEsq > (v_ventoDir + 20)) {
-            // Vento vem da Esquerda: Fecha Esq (Proteção), Abre Dir (Sucção)
+            // Vento vem da Esquerda: Fecha Esq (Proteï¿½ï¿½o), Abre Dir (Sucï¿½ï¿½o)
             MotorEsq_Fechar();
             MotorDir_Abrir();
         }
         else if (v_ventoDir > VENTO_FORTE && v_ventoDir > (v_ventoEsq + 20)) {
-            // Vento vem da Direita: Fecha Dir (Proteção), Abre Esq (Sucção)
+            // Vento vem da Direita: Fecha Dir (Proteï¿½ï¿½o), Abre Esq (Sucï¿½ï¿½o)
             MotorDir_Fechar();
             MotorEsq_Abrir();
         }
@@ -270,7 +270,7 @@ void Controle_Inteligente(void) {
         }
     }
     
-    // CENÁRIO: FRIO
+    // CENï¿½RIO: FRIO
     else if (v_temperatura < TEMP_FRIO) {
         motorExaust = 0; // Desliga ventilador
         // Fecha tudo para manter calor
@@ -278,17 +278,17 @@ void Controle_Inteligente(void) {
         MotorDir_Fechar();
     }
     
-    // CENÁRIO: TEMPERATURA IDEAL (Nem frio, nem calor)
+    // CENï¿½RIO: TEMPERATURA IDEAL (Nem frio, nem calor)
     else {
         motorExaust = 0;
-        MotorEsq_Parar(); // Para motores onde estão
+        MotorEsq_Parar(); // Para motores onde estï¿½o
         MotorDir_Parar();
     }
 }
 void Controle_Silo(void)
 {
-    // MotorAlim: Lógica Normal (1=Liga)
-    //  Lógica Invertida (0=Liga)
+    // MotorAlim: Lï¿½gica Normal (1=Liga)
+    //  Lï¿½gica Invertida (0=Liga)
     
     if (v_peso < LIMITE_PESO_BAIXO) {
         motorAlim = 1;    // Liga Motor
