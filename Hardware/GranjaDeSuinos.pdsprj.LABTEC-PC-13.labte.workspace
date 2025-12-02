@@ -3,9 +3,9 @@
  <FRAME activewindow="0">
   <PLACEMENT>2c0000000200000003000000ffffffffffffffffffffffffffffffffb00000000c000000d0060000fc030000</PLACEMENT>
   <WINDOW type="default" module="ISIS">
-   <editor metric="0" gridmajor="25400000" mode="00000001" zoom="-1" scale="32" flipped="0" gridminor="1016000" gridmode="16" snapidx="2" snap="254000" xcursor="0" orgmode="0" snaprange="396875">
+   <editor metric="0" gridmajor="25400000" mode="00000000" zoom="-1" scale="27" flipped="0" gridminor="1016000" gridmode="16" snapidx="2" snap="254000" xcursor="0" orgmode="0" snaprange="470370">
     <world y1="-40640000" x1="-55880000" y2="40640000" x2="55880000"/>
-    <centre x="-2014193" y="-660711"/>
+    <centre x="0" y="43793"/>
     <origin x="0" y="0"/>
    </editor>
   </WINDOW>
@@ -25,9 +25,9 @@
   </editor>
  </MODULE>
  <MODULE name="ISIS">
-  <editor metric="0" gridmajor="25400000" mode="00000001" zoom="-1" scale="32" flipped="0" gridminor="1016000" gridmode="16" snapidx="2" snap="254000" xcursor="0" orgmode="0" snaprange="396875">
+  <editor metric="0" gridmajor="25400000" mode="00000000" zoom="-1" scale="27" flipped="0" gridminor="1016000" gridmode="16" snapidx="2" snap="254000" xcursor="0" orgmode="0" snaprange="470370">
    <world y1="-40640000" x1="-55880000" y2="40640000" x2="55880000"/>
-   <centre x="-2014193" y="-660711"/>
+   <centre x="0" y="43793"/>
    <origin x="0" y="0"/>
   </editor>
  </MODULE>
