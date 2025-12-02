@@ -1,0 +1,2027 @@
+(PCB GranjaDeSuinos
+ (parser
+  (host_cad ARES)
+  (host_version 8.15 SP0)
+ )
+ (resolution mm 100000)
+ (unit mm)
+ (structure
+  (boundary (rect pcb -151.17000 35.74920 -78.34920 124.85080))
+  (boundary (path signal 0.10160 -149.90000 35.80000 -78.40000 35.80000 -78.40000 124.80000
+   -149.90000 124.80000 -149.90000 35.80000))
+  (flip_style mirror_first)
+  (layer TOP (type signal) (direction horizontal))
+  (layer I1 (type signal) (direction off))
+  (layer I2 (type signal) (direction off))
+  (layer I3 (type signal) (direction off))
+  (layer I4 (type signal) (direction off))
+  (layer I5 (type signal) (direction off))
+  (layer I6 (type signal) (direction off))
+  (layer I7 (type signal) (direction off))
+  (layer I8 (type signal) (direction off))
+  (layer I9 (type signal) (direction off))
+  (layer I10 (type signal) (direction off))
+  (layer I11 (type signal) (direction off))
+  (layer I12 (type signal) (direction off))
+  (layer I13 (type signal) (direction off))
+  (layer I14 (type signal) (direction off))
+  (layer BOT (type signal) (direction vertical))
+  (grid via  0.63500)
+  (grid wire 0.63500)
+  (control
+   (via_at_smd off)
+   (off_grid on)
+  )
+  (via
+   $VIA#0_SIGNAL
+   (spare
+    $VIA#0_POWER
+    PS8
+   )
+  )
+  (rule
+   (width 0.25400)
+   (clearance 0.38100)
+   (clearance 0.25400 (type wire_via))
+   (clearance 0.25400 (type wire_smd))
+   (clearance 0.25400 (type wire_pin))
+   (clearance 0.25400 (type wire_wire))
+   (clearance 0.25400 (type via_pin))
+   (clearance 0.25400 (type via_via))
+   (clearance 0.25400 (type via_smd))
+  )
+ )
+ (placement
+  (component DIL40_U1 (place U1 -122.49000 122.12000 front 270))
+  (component "CONN-DIL14_LCD1" (place LCD1 -132.52000 52.44000 front 180))
+  (component XTAL18_X1 (place X1 -144.78000 57.15000 front 90))
+  (component "CONN-SIL4_U2" (place U2 -89.83000 54.12200 front 180))
+  (component DIL06_U3 (place U3 -88.31000 92.99000 front -90))
+  (component RES40_R2 (place R2 -91.18000 90.59000 front 270))
+  (component RES40_R3 (place R3 -96.24000 115.36000 front 270))
+  (component DIL06_U4 (place U4 -88.28000 111.67000 front 270))
+  (component RES40_R7 (place R7 -94.07000 78.29000 front -90))
+  (component RES40_R10 (place R10 -98.55000 115.36000 front 270))
+  (component DIL06_U5 (place U5 -80.76000 80.03000 front 90))
+  (component RES40_R8 (place R8 -93.72000 90.64000 front 270))
+  (component RES40_R9 (place R9 -93.77000 115.36000 front -90))
+  (component DIL06_U6 (place U6 -80.73000 116.96000 front 90))
+  (component RES40_R11 (place R11 -96.20000 90.59000 front 270))
+  (component RES40_R12 (place R12 -91.26000 102.91000 front 270))
+  (component DIL06_U7 (place U7 -98.55000 63.63000 front 270))
+  (component RES40_R13 (place R13 -96.00000 102.86000 front 270))
+  (component RES40_R14 (place R14 -93.54000 102.91000 front 270))
+  (component DIL06_U8 (place U8 -80.69000 98.57000 front 90))
+  (component RES40_R15 (place R15 -98.64000 90.55000 front 270))
+  (component RES40_R16 (place R16 -98.65000 102.81000 front 270))
+  (component DIL06_U9 (place U9 -80.58000 61.28000 front 90))
+  (component RES40_R17 (place R17 -96.37000 78.25000 front 270))
+  (component RES40_R18 (place R18 -91.31000 115.31000 front 270))
+  (component DIL06_U10 (place U10 -88.17000 74.55000 front -90))
+  (component RES40_R19 (place R19 -91.62000 78.19000 front 270))
+  (component RES40_R20 (place R20 -98.77000 78.29000 front -90))
+  (component CAP10_C1 (place C1 -137.08000 65.19000 front 180))
+  (component CAP10_C2 (place C2 -137.10000 69.50000 front 180))
+  (component "CONN-SIL2_J1" (place J1 -81.84000 54.42200 front 180))
+  (component TO92_Q1 (place Q1 -104.02000 99.78000 front 270))
+  (component TO92_Q2 (place Q2 -104.05000 92.66000 front 270))
+  (component TO92_Q7 (place Q7 -94.79000 120.16000 front 90))
+  (component DO41_D9 (place D9 -146.83650 90.63850 front 0))
+  (component DO41_D10 (place D10 -146.76650 86.76850 front 0))
+  (component TO92_Q3 (place Q3 -104.11000 78.76000 front 270))
+  (component TO92_Q4 (place Q4 -104.00000 120.37000 front 270))
+  (component TO92_Q8 (place Q8 -104.09000 85.70000 front 270))
+  (component DO41_D4 (place D4 -146.99650 102.25850 front 0))
+  (component DO41_D5 (place D5 -147.13650 114.00850 front 0))
+  (component TO92_Q5 (place Q5 -104.13000 71.90000 front 270))
+  (component TO92_Q6 (place Q6 -104.08000 64.84000 front 270))
+  (component DO41_D6 (place D6 -147.13650 121.79850 front 0))
+  (component DO41_D7 (place D7 -147.17650 117.89850 front 0))
+  (component TO92_Q9 (place Q9 -104.07000 57.78000 front 270))
+  (component TO92_Q10 (place Q10 -104.00000 113.50200 front 270))
+  (component DO41_D2 (place D2 -147.03650 106.20850 front 0))
+  (component DO41_D8 (place D8 -147.07650 110.12850 front 0))
+  (component TO92_Q11 (place Q11 -127.75650 78.36850 front 90))
+  (component TO92_Q12 (place Q12 -127.75650 85.18850 front 90))
+  (component TO92_Q13 (place Q13 -127.74650 71.34850 front 90))
+  (component TO92_Q19 (place Q19 -127.73650 119.62850 front 90))
+  (component TO92_Q20 (place Q20 -104.09000 106.65000 front -90))
+  (component DO41_D21 (place D21 -146.91650 98.37850 front 0))
+  (component DO41_D22 (place D22 -146.86650 70.36850 front 0))
+  (component TO92_Q21 (place Q21 -127.74650 105.84850 front -270))
+  (component TO92_Q22 (place Q22 -127.75650 92.10850 front 90))
+  (component DO41_D19 (place D19 -146.74650 78.29850 front 0))
+  (component DO41_D20 (place D20 -146.75650 74.35850 front 0))
+  (component TO92_Q23 (place Q23 -127.75650 112.73850 front -270))
+  (component TO92_Q24 (place Q24 -127.83650 98.89850 front 90))
+  (component DO41_D25 (place D25 -146.85650 94.48850 front 0))
+  (component DO41_D26 (place D26 -146.81650 66.39850 front 0))
+  (component TO92_Q25 (place Q25 -127.74650 64.34850 front 90))
+  (component TO92_Q26 (place Q26 -127.74650 57.24850 front 90))
+  (component DO41_D23 (place D23 -146.81650 54.70850 front 0))
+  (component DO41_D24 (place D24 -146.81650 58.58850 front 0))
+  (component DO41_D1 (place D1 -146.74650 82.66850 front 0))
+  (component DO41_D3 (place D3 -146.79650 62.52850 front 0))
+  (component CAPMP3528X210_C3 (place C3 -142.89000 69.07000 front 180))
+ )
+ (library
+  (image DIL40_U1 (side front)
+   (outline (rect TOP -1.32080 -0.63500 49.58080 15.87500))
+   (pin PS0 (rotate 0) 0 0.00000 0.00000)
+   (pin PS1 (rotate 0) 1 2.54000 0.00000)
+   (pin PS1 (rotate 0) 2 5.08000 0.00000)
+   (pin PS1 (rotate 0) 3 7.62000 0.00000)
+   (pin PS1 (rotate 0) 4 10.16000 0.00000)
+   (pin PS1 (rotate 0) 5 12.70000 0.00000)
+   (pin PS1 (rotate 0) 6 15.24000 0.00000)
+   (pin PS1 (rotate 0) 7 17.78000 0.00000)
+   (pin PS1 (rotate 0) 8 20.32000 0.00000)
+   (pin PS1 (rotate 0) 9 22.86000 0.00000)
+   (pin PS1 (rotate 0) 10 25.40000 0.00000)
+   (pin PS1 (rotate 0) 11 27.94000 0.00000)
+   (pin PS1 (rotate 0) 12 30.48000 0.00000)
+   (pin PS1 (rotate 0) 13 33.02000 0.00000)
+   (pin PS1 (rotate 0) 14 35.56000 0.00000)
+   (pin PS1 (rotate 0) 15 38.10000 0.00000)
+   (pin PS1 (rotate 0) 16 40.64000 0.00000)
+   (pin PS1 (rotate 0) 17 43.18000 0.00000)
+   (pin PS1 (rotate 0) 18 45.72000 0.00000)
+   (pin PS1 (rotate 0) 19 48.26000 0.00000)
+   (pin PS1 (rotate -180) 20 48.26000 15.24000)
+   (pin PS1 (rotate -180) 21 45.72000 15.24000)
+   (pin PS1 (rotate -180) 22 43.18000 15.24000)
+   (pin PS1 (rotate -180) 23 40.64000 15.24000)
+   (pin PS1 (rotate -180) 24 38.10000 15.24000)
+   (pin PS1 (rotate -180) 25 35.56000 15.24000)
+   (pin PS1 (rotate -180) 26 33.02000 15.24000)
+   (pin PS1 (rotate -180) 27 30.48000 15.24000)
+   (pin PS1 (rotate -180) 28 27.94000 15.24000)
+   (pin PS1 (rotate -180) 29 25.40000 15.24000)
+   (pin PS1 (rotate -180) 30 22.86000 15.24000)
+   (pin PS1 (rotate -180) 31 20.32000 15.24000)
+   (pin PS1 (rotate -180) 32 17.78000 15.24000)
+   (pin PS1 (rotate -180) 33 15.24000 15.24000)
+   (pin PS1 (rotate -180) 34 12.70000 15.24000)
+   (pin PS1 (rotate -180) 35 10.16000 15.24000)
+   (pin PS1 (rotate -180) 36 7.62000 15.24000)
+   (pin PS1 (rotate -180) 37 5.08000 15.24000)
+   (pin PS1 (rotate -180) 38 2.54000 15.24000)
+   (pin PS1 (rotate -180) 39 0.00000 15.24000)
+  )
+  (image "CONN-DIL14_LCD1" (side front)
+   (outline (rect TOP -1.32080 -1.32080 16.56080 3.86080))
+   (pin PS2 (rotate 0) 0 0.00000 0.00000)
+   (pin PS2 (rotate 0) 1 2.54000 0.00000)
+   (pin PS2 (rotate 0) 2 5.08000 0.00000)
+   (pin PS2 (rotate 0) 3 7.62000 0.00000)
+   (pin PS2 (rotate 0) 4 10.16000 0.00000)
+   (pin PS2 (rotate 0) 5 12.70000 0.00000)
+   (pin PS2 (rotate 0) 6 15.24000 0.00000)
+   (pin PS2 (rotate 0) 7 15.24000 2.54000)
+   (pin PS2 (rotate 0) 8 12.70000 2.54000)
+   (pin PS2 (rotate 0) 9 10.16000 2.54000)
+   (pin PS2 (rotate 0) 10 7.62000 2.54000)
+   (pin PS2 (rotate 0) 11 5.08000 2.54000)
+   (pin PS2 (rotate 0) 12 2.54000 2.54000)
+   (pin PS2 (rotate 0) 13 0.00000 2.54000)
+  )
+  (image XTAL18_X1 (side front)
+   (outline (rect TOP -2.59080 -2.59080 7.67080 2.59080))
+   (pin PS3 (rotate 0) 0 0.00000 0.00000)
+   (pin PS3 (rotate 0) 1 5.08000 0.00000)
+  )
+  (image "CONN-SIL4_U2" (side front)
+   (outline (rect TOP -1.32080 -1.32080 8.94080 1.32080))
+   (pin PS2 (rotate 0) 0 0.00000 0.00000)
+   (pin PS2 (rotate 0) 1 2.54000 0.00000)
+   (pin PS2 (rotate 0) 2 5.08000 0.00000)
+   (pin PS2 (rotate 0) 3 7.62000 0.00000)
+  )
+  (image DIL06_U3 (side front)
+   (outline (rect TOP -1.32080 -0.63500 6.40080 8.25500))
+   (pin PS0 (rotate 0) 0 0.00000 0.00000)
+   (pin PS1 (rotate 0) 1 2.54000 0.00000)
+   (pin PS1 (rotate 0) 2 5.08000 0.00000)
+   (pin PS1 (rotate 0) 3 5.08000 7.62000)
+   (pin PS1 (rotate 0) 4 2.54000 7.62000)
+   (pin PS1 (rotate 0) 5 0.00000 7.62000)
+  )
+  (image RES40_R2 (side front)
+   (outline (rect TOP -0.88900 -0.88900 11.04900 0.88900))
+   (pin PS4 (rotate 0) 0 0.00000 0.00000)
+   (pin PS4 (rotate 0) 1 10.16000 0.00000)
+  )
+  (image RES40_R3 (side front)
+   (outline (rect TOP -0.88900 -0.88900 11.04900 0.88900))
+   (pin PS4 (rotate 0) 0 0.00000 0.00000)
+   (pin PS4 (rotate 0) 1 10.16000 0.00000)
+  )
+  (image DIL06_U4 (side front)
+   (outline (rect TOP -1.32080 -0.63500 6.40080 8.25500))
+   (pin PS0 (rotate 0) 0 0.00000 0.00000)
+   (pin PS1 (rotate 0) 1 2.54000 0.00000)
+   (pin PS1 (rotate 0) 2 5.08000 0.00000)
+   (pin PS1 (rotate 0) 3 5.08000 7.62000)
+   (pin PS1 (rotate 0) 4 2.54000 7.62000)
+   (pin PS1 (rotate 0) 5 0.00000 7.62000)
+  )
+  (image RES40_R7 (side front)
+   (outline (rect TOP -0.88900 -0.88900 11.04900 0.88900))
+   (pin PS4 (rotate 0) 0 0.00000 0.00000)
+   (pin PS4 (rotate 0) 1 10.16000 0.00000)
+  )
+  (image RES40_R10 (side front)
+   (outline (rect TOP -0.88900 -0.88900 11.04900 0.88900))
+   (pin PS4 (rotate 0) 0 0.00000 0.00000)
+   (pin PS4 (rotate 0) 1 10.16000 0.00000)
+  )
+  (image DIL06_U5 (side front)
+   (outline (rect TOP -1.32080 -0.63500 6.40080 8.25500))
+   (pin PS0 (rotate 0) 0 0.00000 0.00000)
+   (pin PS1 (rotate 0) 1 2.54000 0.00000)
+   (pin PS1 (rotate 0) 2 5.08000 0.00000)
+   (pin PS1 (rotate 0) 3 5.08000 7.62000)
+   (pin PS1 (rotate 0) 4 2.54000 7.62000)
+   (pin PS1 (rotate 0) 5 0.00000 7.62000)
+  )
+  (image RES40_R8 (side front)
+   (outline (rect TOP -0.88900 -0.88900 11.04900 0.88900))
+   (pin PS4 (rotate 0) 0 0.00000 0.00000)
+   (pin PS4 (rotate 0) 1 10.16000 0.00000)
+  )
+  (image RES40_R9 (side front)
+   (outline (rect TOP -0.88900 -0.88900 11.04900 0.88900))
+   (pin PS4 (rotate 0) 0 0.00000 0.00000)
+   (pin PS4 (rotate 0) 1 10.16000 0.00000)
+  )
+  (image DIL06_U6 (side front)
+   (outline (rect TOP -1.32080 -0.63500 6.40080 8.25500))
+   (pin PS0 (rotate 0) 0 0.00000 0.00000)
+   (pin PS1 (rotate 0) 1 2.54000 0.00000)
+   (pin PS1 (rotate 0) 2 5.08000 0.00000)
+   (pin PS1 (rotate 0) 3 5.08000 7.62000)
+   (pin PS1 (rotate 0) 4 2.54000 7.62000)
+   (pin PS1 (rotate 0) 5 0.00000 7.62000)
+  )
+  (image RES40_R11 (side front)
+   (outline (rect TOP -0.88900 -0.88900 11.04900 0.88900))
+   (pin PS4 (rotate 0) 0 0.00000 0.00000)
+   (pin PS4 (rotate 0) 1 10.16000 0.00000)
+  )
+  (image RES40_R12 (side front)
+   (outline (rect TOP -0.88900 -0.88900 11.04900 0.88900))
+   (pin PS4 (rotate 0) 0 0.00000 0.00000)
+   (pin PS4 (rotate 0) 1 10.16000 0.00000)
+  )
+  (image DIL06_U7 (side front)
+   (outline (rect TOP -1.32080 -0.63500 6.40080 8.25500))
+   (pin PS0 (rotate 0) 0 0.00000 0.00000)
+   (pin PS1 (rotate 0) 1 2.54000 0.00000)
+   (pin PS1 (rotate 0) 2 5.08000 0.00000)
+   (pin PS1 (rotate 0) 3 5.08000 7.62000)
+   (pin PS1 (rotate 0) 4 2.54000 7.62000)
+   (pin PS1 (rotate 0) 5 0.00000 7.62000)
+  )
+  (image RES40_R13 (side front)
+   (outline (rect TOP -0.88900 -0.88900 11.04900 0.88900))
+   (pin PS4 (rotate 0) 0 0.00000 0.00000)
+   (pin PS4 (rotate 0) 1 10.16000 0.00000)
+  )
+  (image RES40_R14 (side front)
+   (outline (rect TOP -0.88900 -0.88900 11.04900 0.88900))
+   (pin PS4 (rotate 0) 0 0.00000 0.00000)
+   (pin PS4 (rotate 0) 1 10.16000 0.00000)
+  )
+  (image DIL06_U8 (side front)
+   (outline (rect TOP -1.32080 -0.63500 6.40080 8.25500))
+   (pin PS0 (rotate 0) 0 0.00000 0.00000)
+   (pin PS1 (rotate 0) 1 2.54000 0.00000)
+   (pin PS1 (rotate 0) 2 5.08000 0.00000)
+   (pin PS1 (rotate 0) 3 5.08000 7.62000)
+   (pin PS1 (rotate 0) 4 2.54000 7.62000)
+   (pin PS1 (rotate 0) 5 0.00000 7.62000)
+  )
+  (image RES40_R15 (side front)
+   (outline (rect TOP -0.88900 -0.88900 11.04900 0.88900))
+   (pin PS4 (rotate 0) 0 0.00000 0.00000)
+   (pin PS4 (rotate 0) 1 10.16000 0.00000)
+  )
+  (image RES40_R16 (side front)
+   (outline (rect TOP -0.88900 -0.88900 11.04900 0.88900))
+   (pin PS4 (rotate 0) 0 0.00000 0.00000)
+   (pin PS4 (rotate 0) 1 10.16000 0.00000)
+  )
+  (image DIL06_U9 (side front)
+   (outline (rect TOP -1.32080 -0.63500 6.40080 8.25500))
+   (pin PS0 (rotate 0) 0 0.00000 0.00000)
+   (pin PS1 (rotate 0) 1 2.54000 0.00000)
+   (pin PS1 (rotate 0) 2 5.08000 0.00000)
+   (pin PS1 (rotate 0) 3 5.08000 7.62000)
+   (pin PS1 (rotate 0) 4 2.54000 7.62000)
+   (pin PS1 (rotate 0) 5 0.00000 7.62000)
+  )
+  (image RES40_R17 (side front)
+   (outline (rect TOP -0.88900 -0.88900 11.04900 0.88900))
+   (pin PS4 (rotate 0) 0 0.00000 0.00000)
+   (pin PS4 (rotate 0) 1 10.16000 0.00000)
+  )
+  (image RES40_R18 (side front)
+   (outline (rect TOP -0.88900 -0.88900 11.04900 0.88900))
+   (pin PS4 (rotate 0) 0 0.00000 0.00000)
+   (pin PS4 (rotate 0) 1 10.16000 0.00000)
+  )
+  (image DIL06_U10 (side front)
+   (outline (rect TOP -1.32080 -0.63500 6.40080 8.25500))
+   (pin PS0 (rotate 0) 0 0.00000 0.00000)
+   (pin PS1 (rotate 0) 1 2.54000 0.00000)
+   (pin PS1 (rotate 0) 2 5.08000 0.00000)
+   (pin PS1 (rotate 0) 3 5.08000 7.62000)
+   (pin PS1 (rotate 0) 4 2.54000 7.62000)
+   (pin PS1 (rotate 0) 5 0.00000 7.62000)
+  )
+  (image RES40_R19 (side front)
+   (outline (rect TOP -0.88900 -0.88900 11.04900 0.88900))
+   (pin PS4 (rotate 0) 0 0.00000 0.00000)
+   (pin PS4 (rotate 0) 1 10.16000 0.00000)
+  )
+  (image RES40_R20 (side front)
+   (outline (rect TOP -0.88900 -0.88900 11.04900 0.88900))
+   (pin PS4 (rotate 0) 0 0.00000 0.00000)
+   (pin PS4 (rotate 0) 1 10.16000 0.00000)
+  )
+  (image CAP10_C1 (side front)
+   (outline (rect TOP -1.32080 -1.32080 3.86080 1.32080))
+   (pin PS4 (rotate 0) 0 0.00000 0.00000)
+   (pin PS4 (rotate 0) 1 2.54000 0.00000)
+  )
+  (image CAP10_C2 (side front)
+   (outline (rect TOP -1.32080 -1.32080 3.86080 1.32080))
+   (pin PS4 (rotate 0) 0 0.00000 0.00000)
+   (pin PS4 (rotate 0) 1 2.54000 0.00000)
+  )
+  (image "CONN-SIL2_J1" (side front)
+   (outline (rect TOP -1.32080 -1.32080 3.86080 1.32080))
+   (pin PS2 (rotate 0) 0 0.00000 0.00000)
+   (pin PS2 (rotate 0) 1 2.54000 0.00000)
+  )
+  (image TO92_Q1 (side front)
+   (outline (rect TOP -3.47980 -1.70180 3.47980 3.22580))
+   (pin PS5 (rotate 0) 0 -2.03200 0.00000)
+   (pin PS5 (rotate 0) 1 0.00000 0.00000)
+   (pin PS5 (rotate 0) 2 2.03200 0.00000)
+  )
+  (image TO92_Q2 (side front)
+   (outline (rect TOP -3.47980 -1.70180 3.47980 3.22580))
+   (pin PS5 (rotate 0) 0 -2.03200 0.00000)
+   (pin PS5 (rotate 0) 1 0.00000 0.00000)
+   (pin PS5 (rotate 0) 2 2.03200 0.00000)
+  )
+  (image TO92_Q7 (side front)
+   (outline (rect TOP -3.47980 -1.70180 3.47980 3.22580))
+   (pin PS5 (rotate 0) 0 -2.03200 0.00000)
+   (pin PS5 (rotate 0) 1 0.00000 0.00000)
+   (pin PS5 (rotate 0) 2 2.03200 0.00000)
+  )
+  (image DO41_D9 (side front)
+   (outline (rect TOP -1.14300 -1.37160 11.30300 1.39700))
+   (pin PS6 (rotate 0) 0 10.16000 0.00000)
+   (pin PS6 (rotate 0) 1 0.00000 0.00000)
+  )
+  (image DO41_D10 (side front)
+   (outline (rect TOP -1.14300 -1.37160 11.30300 1.39700))
+   (pin PS6 (rotate 0) 0 10.16000 0.00000)
+   (pin PS6 (rotate 0) 1 0.00000 0.00000)
+  )
+  (image TO92_Q3 (side front)
+   (outline (rect TOP -3.47980 -1.70180 3.47980 3.22580))
+   (pin PS5 (rotate 0) 0 -2.03200 0.00000)
+   (pin PS5 (rotate 0) 1 0.00000 0.00000)
+   (pin PS5 (rotate 0) 2 2.03200 0.00000)
+  )
+  (image TO92_Q4 (side front)
+   (outline (rect TOP -3.47980 -1.70180 3.47980 3.22580))
+   (pin PS5 (rotate 0) 0 -2.03200 0.00000)
+   (pin PS5 (rotate 0) 1 0.00000 0.00000)
+   (pin PS5 (rotate 0) 2 2.03200 0.00000)
+  )
+  (image TO92_Q8 (side front)
+   (outline (rect TOP -3.47980 -1.70180 3.47980 3.22580))
+   (pin PS5 (rotate 0) 0 -2.03200 0.00000)
+   (pin PS5 (rotate 0) 1 0.00000 0.00000)
+   (pin PS5 (rotate 0) 2 2.03200 0.00000)
+  )
+  (image DO41_D4 (side front)
+   (outline (rect TOP -1.14300 -1.37160 11.30300 1.39700))
+   (pin PS6 (rotate 0) 0 10.16000 0.00000)
+   (pin PS6 (rotate 0) 1 0.00000 0.00000)
+  )
+  (image DO41_D5 (side front)
+   (outline (rect TOP -1.14300 -1.37160 11.30300 1.39700))
+   (pin PS6 (rotate 0) 0 10.16000 0.00000)
+   (pin PS6 (rotate 0) 1 0.00000 0.00000)
+  )
+  (image TO92_Q5 (side front)
+   (outline (rect TOP -3.47980 -1.70180 3.47980 3.22580))
+   (pin PS5 (rotate 0) 0 -2.03200 0.00000)
+   (pin PS5 (rotate 0) 1 0.00000 0.00000)
+   (pin PS5 (rotate 0) 2 2.03200 0.00000)
+  )
+  (image TO92_Q6 (side front)
+   (outline (rect TOP -3.47980 -1.70180 3.47980 3.22580))
+   (pin PS5 (rotate 0) 0 -2.03200 0.00000)
+   (pin PS5 (rotate 0) 1 0.00000 0.00000)
+   (pin PS5 (rotate 0) 2 2.03200 0.00000)
+  )
+  (image DO41_D6 (side front)
+   (outline (rect TOP -1.14300 -1.37160 11.30300 1.39700))
+   (pin PS6 (rotate 0) 0 10.16000 0.00000)
+   (pin PS6 (rotate 0) 1 0.00000 0.00000)
+  )
+  (image DO41_D7 (side front)
+   (outline (rect TOP -1.14300 -1.37160 11.30300 1.39700))
+   (pin PS6 (rotate 0) 0 10.16000 0.00000)
+   (pin PS6 (rotate 0) 1 0.00000 0.00000)
+  )
+  (image TO92_Q9 (side front)
+   (outline (rect TOP -3.47980 -1.70180 3.47980 3.22580))
+   (pin PS5 (rotate 0) 0 -2.03200 0.00000)
+   (pin PS5 (rotate 0) 1 0.00000 0.00000)
+   (pin PS5 (rotate 0) 2 2.03200 0.00000)
+  )
+  (image TO92_Q10 (side front)
+   (outline (rect TOP -3.47980 -1.70180 3.47980 3.22580))
+   (pin PS5 (rotate 0) 0 -2.03200 0.00000)
+   (pin PS5 (rotate 0) 1 0.00000 0.00000)
+   (pin PS5 (rotate 0) 2 2.03200 0.00000)
+  )
+  (image DO41_D2 (side front)
+   (outline (rect TOP -1.14300 -1.37160 11.30300 1.39700))
+   (pin PS6 (rotate 0) 0 10.16000 0.00000)
+   (pin PS6 (rotate 0) 1 0.00000 0.00000)
+  )
+  (image DO41_D8 (side front)
+   (outline (rect TOP -1.14300 -1.37160 11.30300 1.39700))
+   (pin PS6 (rotate 0) 0 10.16000 0.00000)
+   (pin PS6 (rotate 0) 1 0.00000 0.00000)
+  )
+  (image TO92_Q11 (side front)
+   (outline (rect TOP -3.47980 -1.70180 3.47980 3.22580))
+   (pin PS5 (rotate 0) 0 -2.03200 0.00000)
+   (pin PS5 (rotate 0) 1 0.00000 0.00000)
+   (pin PS5 (rotate 0) 2 2.03200 0.00000)
+  )
+  (image TO92_Q12 (side front)
+   (outline (rect TOP -3.47980 -1.70180 3.47980 3.22580))
+   (pin PS5 (rotate 0) 0 -2.03200 0.00000)
+   (pin PS5 (rotate 0) 1 0.00000 0.00000)
+   (pin PS5 (rotate 0) 2 2.03200 0.00000)
+  )
+  (image TO92_Q13 (side front)
+   (outline (rect TOP -3.47980 -1.70180 3.47980 3.22580))
+   (pin PS5 (rotate 0) 0 -2.03200 0.00000)
+   (pin PS5 (rotate 0) 1 0.00000 0.00000)
+   (pin PS5 (rotate 0) 2 2.03200 0.00000)
+  )
+  (image TO92_Q19 (side front)
+   (outline (rect TOP -3.47980 -1.70180 3.47980 3.22580))
+   (pin PS5 (rotate 0) 0 -2.03200 0.00000)
+   (pin PS5 (rotate 0) 1 0.00000 0.00000)
+   (pin PS5 (rotate 0) 2 2.03200 0.00000)
+  )
+  (image TO92_Q20 (side front)
+   (outline (rect TOP -3.47980 -1.70180 3.47980 3.22580))
+   (pin PS5 (rotate 0) 0 -2.03200 0.00000)
+   (pin PS5 (rotate 0) 1 0.00000 0.00000)
+   (pin PS5 (rotate 0) 2 2.03200 0.00000)
+  )
+  (image DO41_D21 (side front)
+   (outline (rect TOP -1.14300 -1.37160 11.30300 1.39700))
+   (pin PS6 (rotate 0) 0 10.16000 0.00000)
+   (pin PS6 (rotate 0) 1 0.00000 0.00000)
+  )
+  (image DO41_D22 (side front)
+   (outline (rect TOP -1.14300 -1.37160 11.30300 1.39700))
+   (pin PS6 (rotate 0) 0 10.16000 0.00000)
+   (pin PS6 (rotate 0) 1 0.00000 0.00000)
+  )
+  (image TO92_Q21 (side front)
+   (outline (rect TOP -3.47980 -1.70180 3.47980 3.22580))
+   (pin PS5 (rotate 0) 0 -2.03200 0.00000)
+   (pin PS5 (rotate 0) 1 0.00000 0.00000)
+   (pin PS5 (rotate 0) 2 2.03200 0.00000)
+  )
+  (image TO92_Q22 (side front)
+   (outline (rect TOP -3.47980 -1.70180 3.47980 3.22580))
+   (pin PS5 (rotate 0) 0 -2.03200 0.00000)
+   (pin PS5 (rotate 0) 1 0.00000 0.00000)
+   (pin PS5 (rotate 0) 2 2.03200 0.00000)
+  )
+  (image DO41_D19 (side front)
+   (outline (rect TOP -1.14300 -1.37160 11.30300 1.39700))
+   (pin PS6 (rotate 0) 0 10.16000 0.00000)
+   (pin PS6 (rotate 0) 1 0.00000 0.00000)
+  )
+  (image DO41_D20 (side front)
+   (outline (rect TOP -1.14300 -1.37160 11.30300 1.39700))
+   (pin PS6 (rotate 0) 0 10.16000 0.00000)
+   (pin PS6 (rotate 0) 1 0.00000 0.00000)
+  )
+  (image TO92_Q23 (side front)
+   (outline (rect TOP -3.47980 -1.70180 3.47980 3.22580))
+   (pin PS5 (rotate 0) 0 -2.03200 0.00000)
+   (pin PS5 (rotate 0) 1 0.00000 0.00000)
+   (pin PS5 (rotate 0) 2 2.03200 0.00000)
+  )
+  (image TO92_Q24 (side front)
+   (outline (rect TOP -3.47980 -1.70180 3.47980 3.22580))
+   (pin PS5 (rotate 0) 0 -2.03200 0.00000)
+   (pin PS5 (rotate 0) 1 0.00000 0.00000)
+   (pin PS5 (rotate 0) 2 2.03200 0.00000)
+  )
+  (image DO41_D25 (side front)
+   (outline (rect TOP -1.14300 -1.37160 11.30300 1.39700))
+   (pin PS6 (rotate 0) 0 10.16000 0.00000)
+   (pin PS6 (rotate 0) 1 0.00000 0.00000)
+  )
+  (image DO41_D26 (side front)
+   (outline (rect TOP -1.14300 -1.37160 11.30300 1.39700))
+   (pin PS6 (rotate 0) 0 10.16000 0.00000)
+   (pin PS6 (rotate 0) 1 0.00000 0.00000)
+  )
+  (image TO92_Q25 (side front)
+   (outline (rect TOP -3.47980 -1.70180 3.47980 3.22580))
+   (pin PS5 (rotate 0) 0 -2.03200 0.00000)
+   (pin PS5 (rotate 0) 1 0.00000 0.00000)
+   (pin PS5 (rotate 0) 2 2.03200 0.00000)
+  )
+  (image TO92_Q26 (side front)
+   (outline (rect TOP -3.47980 -1.70180 3.47980 3.22580))
+   (pin PS5 (rotate 0) 0 -2.03200 0.00000)
+   (pin PS5 (rotate 0) 1 0.00000 0.00000)
+   (pin PS5 (rotate 0) 2 2.03200 0.00000)
+  )
+  (image DO41_D23 (side front)
+   (outline (rect TOP -1.14300 -1.37160 11.30300 1.39700))
+   (pin PS6 (rotate 0) 0 10.16000 0.00000)
+   (pin PS6 (rotate 0) 1 0.00000 0.00000)
+  )
+  (image DO41_D24 (side front)
+   (outline (rect TOP -1.14300 -1.37160 11.30300 1.39700))
+   (pin PS6 (rotate 0) 0 10.16000 0.00000)
+   (pin PS6 (rotate 0) 1 0.00000 0.00000)
+  )
+  (image DO41_D1 (side front)
+   (outline (rect TOP -1.14300 -1.37160 11.30300 1.39700))
+   (pin PS6 (rotate 0) 0 10.16000 0.00000)
+   (pin PS6 (rotate 0) 1 0.00000 0.00000)
+  )
+  (image DO41_D3 (side front)
+   (outline (rect TOP -1.14300 -1.37160 11.30300 1.39700))
+   (pin PS6 (rotate 0) 0 10.16000 0.00000)
+   (pin PS6 (rotate 0) 1 0.00000 0.00000)
+  )
+  (image CAPMP3528X210_C3 (side front)
+   (outline (rect TOP -1.30000 -1.77500 4.07500 1.95000))
+   (pin PS7 (rotate 0) 0 0.00000 0.00000)
+   (pin PS7 (rotate 0) 1 2.90000 0.00000)
+  )
+  (padstack PS0 (absolute on)
+   (shape (rect TOP -0.63500 -0.63500 0.63500 0.63500))
+   (shape (rect I1 -0.63500 -0.63500 0.63500 0.63500))
+   (shape (rect I2 -0.63500 -0.63500 0.63500 0.63500))
+   (shape (rect I3 -0.63500 -0.63500 0.63500 0.63500))
+   (shape (rect I4 -0.63500 -0.63500 0.63500 0.63500))
+   (shape (rect I5 -0.63500 -0.63500 0.63500 0.63500))
+   (shape (rect I6 -0.63500 -0.63500 0.63500 0.63500))
+   (shape (rect I7 -0.63500 -0.63500 0.63500 0.63500))
+   (shape (rect I8 -0.63500 -0.63500 0.63500 0.63500))
+   (shape (rect I9 -0.63500 -0.63500 0.63500 0.63500))
+   (shape (rect I10 -0.63500 -0.63500 0.63500 0.63500))
+   (shape (rect I11 -0.63500 -0.63500 0.63500 0.63500))
+   (shape (rect I12 -0.63500 -0.63500 0.63500 0.63500))
+   (shape (rect I13 -0.63500 -0.63500 0.63500 0.63500))
+   (shape (rect I14 -0.63500 -0.63500 0.63500 0.63500))
+   (shape (rect BOT -0.63500 -0.63500 0.63500 0.63500))
+  )
+  (padstack PS1 (absolute on)
+   (shape (circle TOP 1.27000 0 0))
+   (shape (circle I1 1.27000 0 0))
+   (shape (circle I2 1.27000 0 0))
+   (shape (circle I3 1.27000 0 0))
+   (shape (circle I4 1.27000 0 0))
+   (shape (circle I5 1.27000 0 0))
+   (shape (circle I6 1.27000 0 0))
+   (shape (circle I7 1.27000 0 0))
+   (shape (circle I8 1.27000 0 0))
+   (shape (circle I9 1.27000 0 0))
+   (shape (circle I10 1.27000 0 0))
+   (shape (circle I11 1.27000 0 0))
+   (shape (circle I12 1.27000 0 0))
+   (shape (circle I13 1.27000 0 0))
+   (shape (circle I14 1.27000 0 0))
+   (shape (circle BOT 1.27000 0 0))
+  )
+  (padstack PS2 (absolute on)
+   (shape (rect TOP -1.01600 -1.01600 1.01600 1.01600))
+   (shape (rect I1 -1.01600 -1.01600 1.01600 1.01600))
+   (shape (rect I2 -1.01600 -1.01600 1.01600 1.01600))
+   (shape (rect I3 -1.01600 -1.01600 1.01600 1.01600))
+   (shape (rect I4 -1.01600 -1.01600 1.01600 1.01600))
+   (shape (rect I5 -1.01600 -1.01600 1.01600 1.01600))
+   (shape (rect I6 -1.01600 -1.01600 1.01600 1.01600))
+   (shape (rect I7 -1.01600 -1.01600 1.01600 1.01600))
+   (shape (rect I8 -1.01600 -1.01600 1.01600 1.01600))
+   (shape (rect I9 -1.01600 -1.01600 1.01600 1.01600))
+   (shape (rect I10 -1.01600 -1.01600 1.01600 1.01600))
+   (shape (rect I11 -1.01600 -1.01600 1.01600 1.01600))
+   (shape (rect I12 -1.01600 -1.01600 1.01600 1.01600))
+   (shape (rect I13 -1.01600 -1.01600 1.01600 1.01600))
+   (shape (rect I14 -1.01600 -1.01600 1.01600 1.01600))
+   (shape (rect BOT -1.01600 -1.01600 1.01600 1.01600))
+  )
+  (padstack PS3 (absolute on)
+   (shape (circle TOP 2.03200 0 0))
+   (shape (circle I1 2.03200 0 0))
+   (shape (circle I2 2.03200 0 0))
+   (shape (circle I3 2.03200 0 0))
+   (shape (circle I4 2.03200 0 0))
+   (shape (circle I5 2.03200 0 0))
+   (shape (circle I6 2.03200 0 0))
+   (shape (circle I7 2.03200 0 0))
+   (shape (circle I8 2.03200 0 0))
+   (shape (circle I9 2.03200 0 0))
+   (shape (circle I10 2.03200 0 0))
+   (shape (circle I11 2.03200 0 0))
+   (shape (circle I12 2.03200 0 0))
+   (shape (circle I13 2.03200 0 0))
+   (shape (circle I14 2.03200 0 0))
+   (shape (circle BOT 2.03200 0 0))
+  )
+  (padstack PS4 (absolute on)
+   (shape (circle TOP 1.77800 0 0))
+   (shape (circle I1 1.77800 0 0))
+   (shape (circle I2 1.77800 0 0))
+   (shape (circle I3 1.77800 0 0))
+   (shape (circle I4 1.77800 0 0))
+   (shape (circle I5 1.77800 0 0))
+   (shape (circle I6 1.77800 0 0))
+   (shape (circle I7 1.77800 0 0))
+   (shape (circle I8 1.77800 0 0))
+   (shape (circle I9 1.77800 0 0))
+   (shape (circle I10 1.77800 0 0))
+   (shape (circle I11 1.77800 0 0))
+   (shape (circle I12 1.77800 0 0))
+   (shape (circle I13 1.77800 0 0))
+   (shape (circle I14 1.77800 0 0))
+   (shape (circle BOT 1.77800 0 0))
+  )
+  (padstack PS5 (absolute on)
+   (shape (circle TOP 1.52400 0 0))
+   (shape (circle I1 1.52400 0 0))
+   (shape (circle I2 1.52400 0 0))
+   (shape (circle I3 1.52400 0 0))
+   (shape (circle I4 1.52400 0 0))
+   (shape (circle I5 1.52400 0 0))
+   (shape (circle I6 1.52400 0 0))
+   (shape (circle I7 1.52400 0 0))
+   (shape (circle I8 1.52400 0 0))
+   (shape (circle I9 1.52400 0 0))
+   (shape (circle I10 1.52400 0 0))
+   (shape (circle I11 1.52400 0 0))
+   (shape (circle I12 1.52400 0 0))
+   (shape (circle I13 1.52400 0 0))
+   (shape (circle I14 1.52400 0 0))
+   (shape (circle BOT 1.52400 0 0))
+  )
+  (padstack PS6 (absolute on)
+   (shape (circle TOP 2.28600 0 0))
+   (shape (circle I1 2.28600 0 0))
+   (shape (circle I2 2.28600 0 0))
+   (shape (circle I3 2.28600 0 0))
+   (shape (circle I4 2.28600 0 0))
+   (shape (circle I5 2.28600 0 0))
+   (shape (circle I6 2.28600 0 0))
+   (shape (circle I7 2.28600 0 0))
+   (shape (circle I8 2.28600 0 0))
+   (shape (circle I9 2.28600 0 0))
+   (shape (circle I10 2.28600 0 0))
+   (shape (circle I11 2.28600 0 0))
+   (shape (circle I12 2.28600 0 0))
+   (shape (circle I13 2.28600 0 0))
+   (shape (circle I14 2.28600 0 0))
+   (shape (circle BOT 2.28600 0 0))
+  )
+  (padstack PS7 (absolute on) (shape (rect TOP -0.90170 -1.13030 0.90170 1.13030)))
+  (padstack PS8 (absolute on)
+   (shape (circle TOP 0.76200 0 0))
+   (shape (circle I1 0.76200 0 0))
+   (shape (circle I2 0.76200 0 0))
+   (shape (circle I3 0.76200 0 0))
+   (shape (circle I4 0.76200 0 0))
+   (shape (circle I5 0.76200 0 0))
+   (shape (circle I6 0.76200 0 0))
+   (shape (circle I7 0.76200 0 0))
+   (shape (circle I8 0.76200 0 0))
+   (shape (circle I9 0.76200 0 0))
+   (shape (circle I10 0.76200 0 0))
+   (shape (circle I11 0.76200 0 0))
+   (shape (circle I12 0.76200 0 0))
+   (shape (circle I13 0.76200 0 0))
+   (shape (circle I14 0.76200 0 0))
+   (shape (circle BOT 0.76200 0 0))
+  )
+  (padstack $VIA#0_SIGNAL (absolute on)
+   (shape (circle TOP 0.76200 0 0))
+   (shape (circle I1 0.76200 0 0))
+   (shape (circle I2 0.76200 0 0))
+   (shape (circle I3 0.76200 0 0))
+   (shape (circle I4 0.76200 0 0))
+   (shape (circle I5 0.76200 0 0))
+   (shape (circle I6 0.76200 0 0))
+   (shape (circle I7 0.76200 0 0))
+   (shape (circle I8 0.76200 0 0))
+   (shape (circle I9 0.76200 0 0))
+   (shape (circle I10 0.76200 0 0))
+   (shape (circle I11 0.76200 0 0))
+   (shape (circle I12 0.76200 0 0))
+   (shape (circle I13 0.76200 0 0))
+   (shape (circle I14 0.76200 0 0))
+   (shape (circle BOT 0.76200 0 0))
+  )
+  (padstack $VIA#0_POWER (absolute on)
+   (shape (circle TOP 0.76200 0 0))
+   (shape (circle I1 0.76200 0 0))
+   (shape (circle I2 0.76200 0 0))
+   (shape (circle I3 0.76200 0 0))
+   (shape (circle I4 0.76200 0 0))
+   (shape (circle I5 0.76200 0 0))
+   (shape (circle I6 0.76200 0 0))
+   (shape (circle I7 0.76200 0 0))
+   (shape (circle I8 0.76200 0 0))
+   (shape (circle I9 0.76200 0 0))
+   (shape (circle I10 0.76200 0 0))
+   (shape (circle I11 0.76200 0 0))
+   (shape (circle I12 0.76200 0 0))
+   (shape (circle I13 0.76200 0 0))
+   (shape (circle I14 0.76200 0 0))
+   (shape (circle BOT 0.76200 0 0))
+  )
+ )
+ (network
+  (net "#00000"
+   (circuit
+    (use_layer TOP BOT)
+    (use_via
+     $VIA#0_SIGNAL
+    )
+   )
+   (pins U1-12 X1-0 C1-1)
+  )
+  (net "#00002"
+   (circuit
+    (use_layer TOP BOT)
+    (use_via
+     $VIA#0_SIGNAL
+    )
+   )
+   (pins U1-13 X1-1 C2-1)
+  )
+  (net "#00004"
+   (circuit
+    (use_layer TOP BOT)
+    (use_via
+     $VIA#0_SIGNAL
+    )
+   )
+   (pins U1-0 C3-1)
+  )
+  (net "#00008"
+   (circuit
+    (use_layer TOP BOT)
+    (use_via
+     $VIA#0_SIGNAL
+    )
+   )
+   (pins Q4-0 Q8-2 D4-0 D5-1)
+  )
+  (net "#00009"
+   (circuit
+    (use_layer TOP BOT)
+    (use_via
+     $VIA#0_SIGNAL
+    )
+   )
+   (pins Q5-2 Q6-0 D6-1 D7-0)
+  )
+  (net "#00024"
+   (circuit
+    (use_layer TOP BOT)
+    (use_via
+     $VIA#0_SIGNAL
+    )
+   )
+   (pins)
+  )
+  (net "#00027"
+   (circuit
+    (use_layer TOP BOT)
+    (use_via
+     $VIA#0_SIGNAL
+    )
+   )
+   (pins D1-1)
+  )
+  (net "#00028"
+   (circuit
+    (use_layer TOP BOT)
+    (use_via
+     $VIA#0_SIGNAL
+    )
+   )
+   (pins Q1-2 D1-0)
+  )
+  (net "#00032"
+   (circuit
+    (use_layer TOP BOT)
+    (use_via
+     $VIA#0_SIGNAL
+    )
+   )
+   (pins U5-0 R8-1)
+  )
+  (net "#00038"
+   (circuit
+    (use_layer TOP BOT)
+    (use_via
+     $VIA#0_SIGNAL
+    )
+   )
+   (pins)
+  )
+  (net "#00040"
+   (circuit
+    (use_layer TOP BOT)
+    (use_via
+     $VIA#0_SIGNAL
+    )
+   )
+   (pins D3-1)
+  )
+  (net "#00041"
+   (circuit
+    (use_layer TOP BOT)
+    (use_via
+     $VIA#0_SIGNAL
+    )
+   )
+   (pins Q3-2 D3-0)
+  )
+  (net "#00046"
+   (circuit
+    (use_layer TOP BOT)
+    (use_via
+     $VIA#0_SIGNAL
+    )
+   )
+   (pins U3-0 R2-1)
+  )
+  (net "#00052"
+   (circuit
+    (use_layer TOP BOT)
+    (use_via
+     $VIA#0_SIGNAL
+    )
+   )
+   (pins Q9-0 Q10-2 D2-1 D8-0)
+  )
+  (net "#00053"
+   (circuit
+    (use_layer TOP BOT)
+    (use_via
+     $VIA#0_SIGNAL
+    )
+   )
+   (pins Q2-2 Q7-0 D9-1 D10-0)
+  )
+  (net "#00060"
+   (circuit
+    (use_layer TOP BOT)
+    (use_via
+     $VIA#0_SIGNAL
+    )
+   )
+   (pins Q21-0 Q22-2 D19-1 D20-0)
+  )
+  (net "#00061"
+   (circuit
+    (use_layer TOP BOT)
+    (use_via
+     $VIA#0_SIGNAL
+    )
+   )
+   (pins Q19-2 Q20-0 D21-1 D22-0)
+  )
+  (net "#00068"
+   (circuit
+    (use_layer TOP BOT)
+    (use_via
+     $VIA#0_SIGNAL
+    )
+   )
+   (pins Q25-0 Q26-2 D23-1 D24-0)
+  )
+  (net "#00069"
+   (circuit
+    (use_layer TOP BOT)
+    (use_via
+     $VIA#0_SIGNAL
+    )
+   )
+   (pins Q23-2 Q24-0 D25-1 D26-0)
+  )
+  (net "#00078"
+   (circuit
+    (use_layer TOP BOT)
+    (use_via
+     $VIA#0_SIGNAL
+    )
+   )
+   (pins Q11-2)
+  )
+  (net "#00083"
+   (circuit
+    (use_layer TOP BOT)
+    (use_via
+     $VIA#0_SIGNAL
+    )
+   )
+   (pins Q12-2)
+  )
+  (net "#00088"
+   (circuit
+    (use_layer TOP BOT)
+    (use_via
+     $VIA#0_SIGNAL
+    )
+   )
+   (pins Q13-2)
+  )
+  (net "#00093"
+   (circuit
+    (use_layer TOP BOT)
+    (use_via
+     $VIA#0_SIGNAL
+    )
+   )
+   (pins U4-0 R7-1)
+  )
+  (net "#00101"
+   (circuit
+    (use_layer TOP BOT)
+    (use_via
+     $VIA#0_SIGNAL
+    )
+   )
+   (pins U6-0 R11-1)
+  )
+  (net "#00109"
+   (circuit
+    (use_layer TOP BOT)
+    (use_via
+     $VIA#0_SIGNAL
+    )
+   )
+   (pins U7-0 R13-1)
+  )
+  (net "#00117"
+   (circuit
+    (use_layer TOP BOT)
+    (use_via
+     $VIA#0_SIGNAL
+    )
+   )
+   (pins U8-0 R15-1)
+  )
+  (net "#00125"
+   (circuit
+    (use_layer TOP BOT)
+    (use_via
+     $VIA#0_SIGNAL
+    )
+   )
+   (pins U9-0 R17-1)
+  )
+  (net "#00133"
+   (circuit
+    (use_layer TOP BOT)
+    (use_via
+     $VIA#0_SIGNAL
+    )
+   )
+   (pins U10-0 R19-1)
+  )
+  (net "ABRE CORINA DIREITA"
+   (circuit
+    (use_layer TOP BOT)
+    (use_via
+     $VIA#0_SIGNAL
+    )
+   )
+   (pins U4-4 R10-0 Q20-1 Q21-1 Q24-1 Q25-1)
+  )
+  (net "ABRE CORTINA DIREITA OPT"
+   (circuit
+    (use_layer TOP BOT)
+    (use_via
+     $VIA#0_SIGNAL
+    )
+   )
+   (pins U1-20 R7-0)
+  )
+  (net "ABRE CORTINA ESQUERDA"
+   (circuit
+    (use_layer TOP BOT)
+    (use_via
+     $VIA#0_SIGNAL
+    )
+   )
+   (pins U5-4 R9-0 Q7-1 Q4-1 Q6-1 Q9-1)
+  )
+  (net "ABRE CORTINA ESQUERDA OPT"
+   (circuit
+    (use_layer TOP BOT)
+    (use_via
+     $VIA#0_SIGNAL
+    )
+   )
+   (pins U1-18 R8-0)
+  )
+  (net "ALERTA COMIDA SILO OPT"
+   (circuit
+    (use_layer TOP BOT)
+    (use_via
+     $VIA#0_SIGNAL
+    )
+   )
+   (pins U1-28 R17-0)
+  )
+  (net "BOTAO ALIMENTACAO"
+   (circuit
+    (use_layer TOP BOT)
+    (use_via
+     $VIA#0_SIGNAL
+    )
+   )
+   (pins U1-32)
+  )
+  (net "BUZZER ALERTA SILO"
+   (circuit
+    (use_layer TOP BOT)
+    (use_via
+     $VIA#0_SIGNAL
+    )
+   )
+   (pins Q3-1)
+  )
+  (net "D4"
+   (circuit
+    (use_layer TOP BOT)
+    (use_via
+     $VIA#0_SIGNAL
+    )
+   )
+   (pins U1-22 LCD1-10)
+  )
+  (net "D5"
+   (circuit
+    (use_layer TOP BOT)
+    (use_via
+     $VIA#0_SIGNAL
+    )
+   )
+   (pins U1-23 LCD1-11)
+  )
+  (net "D6"
+   (circuit
+    (use_layer TOP BOT)
+    (use_via
+     $VIA#0_SIGNAL
+    )
+   )
+   (pins U1-24 LCD1-12)
+  )
+  (net "D7"
+   (circuit
+    (use_layer TOP BOT)
+    (use_via
+     $VIA#0_SIGNAL
+    )
+   )
+   (pins U1-25 LCD1-13)
+  )
+  (net "E"
+   (circuit
+    (use_layer TOP BOT)
+    (use_via
+     $VIA#0_SIGNAL
+    )
+   )
+   (pins U1-17 LCD1-5)
+  )
+  (net "FECHA CORTINA DIREITA"
+   (circuit
+    (use_layer TOP BOT)
+    (use_via
+     $VIA#0_SIGNAL
+    )
+   )
+   (pins U6-4 R12-0 Q19-1 Q22-1 Q23-1 Q26-1)
+  )
+  (net "FECHA CORTINA DIREITA OPT"
+   (circuit
+    (use_layer TOP BOT)
+    (use_via
+     $VIA#0_SIGNAL
+    )
+   )
+   (pins U1-21 R11-0)
+  )
+  (net "FECHA CORTINA ESQUERDA"
+   (circuit
+    (use_layer TOP BOT)
+    (use_via
+     $VIA#0_SIGNAL
+    )
+   )
+   (pins U3-4 R3-0 Q2-1 Q8-1 Q5-1 Q10-1)
+  )
+  (net "FECHA CORTINA ESQUERDA OPT"
+   (circuit
+    (use_layer TOP BOT)
+    (use_via
+     $VIA#0_SIGNAL
+    )
+   )
+   (pins U1-19 R2-0)
+  )
+  (net "GND"
+   (circuit
+    (use_layer TOP BOT)
+    (use_via
+     $VIA#0_POWER
+    )
+   )
+    (pins U1-11 U1-30 LCD1-4 LCD1-6 LCD1-7 LCD1-8 LCD1-9 U2-3 U3-1 U3-3 U4-1 U4-3 U5-1
+     U5-3 U6-1 U6-3 U7-1 U7-3 U8-1 U8-3 U9-1 U9-3 U10-1 U10-3 C1-0 C2-0 J1-1 Q1-0 Q7-2
+     D9-0 Q3-0 Q8-0 D5-0 Q6-2 D6-0 Q10-0 D2-0 Q11-0 Q12-0 Q13-0 Q20-2 D21-0 Q22-0 D19-0
+    Q24-2 D25-0 Q26-0 D23-0 C3-0)
+  )
+  (net "LAMPADA ALERTA SILO"
+   (circuit
+    (use_layer TOP BOT)
+    (use_via
+     $VIA#0_SIGNAL
+    )
+   )
+   (pins U9-4 R18-0 Q1-1)
+  )
+  (net "MOTOR ALIMENTACAO"
+   (circuit
+    (use_layer TOP BOT)
+    (use_via
+     $VIA#0_SIGNAL
+    )
+   )
+   (pins U7-4 R14-0 Q11-1)
+  )
+  (net "MOTOR ALIMENTACAO OPT"
+   (circuit
+    (use_layer TOP BOT)
+    (use_via
+     $VIA#0_SIGNAL
+    )
+   )
+   (pins U1-26 R13-0)
+  )
+  (net "MOTOR EXAUSTOR FIM"
+   (circuit
+    (use_layer TOP BOT)
+    (use_via
+     $VIA#0_SIGNAL
+    )
+   )
+   (pins U10-4 R20-0 Q13-1)
+  )
+  (net "MOTOR EXAUSTOR INICIO"
+   (circuit
+    (use_layer TOP BOT)
+    (use_via
+     $VIA#0_SIGNAL
+    )
+   )
+   (pins U8-4 R16-0 Q12-1)
+  )
+  (net "MOTORES EXAUSTORES OPT"
+   (circuit
+    (use_layer TOP BOT)
+    (use_via
+     $VIA#0_SIGNAL
+    )
+   )
+   (pins U1-27 R15-0 R19-0)
+  )
+  (net "RS"
+   (circuit
+    (use_layer TOP BOT)
+    (use_via
+     $VIA#0_SIGNAL
+    )
+   )
+   (pins U1-16 LCD1-3)
+  )
+  (net "SENSOR DE GASES"
+   (circuit
+    (use_layer TOP BOT)
+    (use_via
+     $VIA#0_SIGNAL
+    )
+   )
+   (pins U1-1)
+  )
+  (net "SENSOR DE PESO SILO"
+   (circuit
+    (use_layer TOP BOT)
+    (use_via
+     $VIA#0_SIGNAL
+    )
+   )
+   (pins U1-2)
+  )
+  (net "SENSOR VENTO DIREITO"
+   (circuit
+    (use_layer TOP BOT)
+    (use_via
+     $VIA#0_SIGNAL
+    )
+   )
+   (pins U1-4)
+  )
+  (net "SENSOR VENTO ESQUERDO"
+   (circuit
+    (use_layer TOP BOT)
+    (use_via
+     $VIA#0_SIGNAL
+    )
+   )
+   (pins U1-3)
+  )
+  (net "UMIDADE E TEMPERATURA"
+   (circuit
+    (use_layer TOP BOT)
+    (use_via
+     $VIA#0_SIGNAL
+    )
+   )
+   (pins U1-33 U2-1)
+  )
+  (net "VCC/VDD"
+   (circuit
+    (use_layer TOP BOT)
+    (use_via
+     $VIA#0_POWER
+    )
+   )
+    (pins U1-10 U1-31 U2-0 R3-1 R10-1 R9-1 R12-1 R14-1 R16-1 R18-1 R20-1 J1-0 Q2-0 D10-1
+    Q4-2 D4-1 Q5-0 D7-1 Q9-2 D8-1 Q19-0 D22-1 Q21-2 D20-1 Q23-0 D26-1 Q25-2 D24-1)
+  )
+  (class POWER
+   "GND"
+   "VCC/VDD"
+   (rule
+    (width 0.25400)
+    (clearance 0.38100)
+    (clearance 0.25400 (type wire_via))
+    (clearance 0.25400 (type wire_smd))
+    (clearance 0.25400 (type wire_pin))
+    (clearance 0.25400 (type wire_wire))
+    (clearance 0.25400 (type via_pin))
+    (clearance 0.25400 (type via_via))
+    (clearance 0.25400 (type via_smd))
+   )
+  )
+  (class SIGNAL
+   "#00000"
+   "#00002"
+   "#00004"
+   "#00008"
+   "#00009"
+   "#00024"
+   "#00027"
+   "#00028"
+   "#00032"
+   "#00038"
+   "#00040"
+   "#00041"
+   "#00046"
+   "#00052"
+   "#00053"
+   "#00060"
+   "#00061"
+   "#00068"
+   "#00069"
+   "#00078"
+   "#00083"
+   "#00088"
+   "#00093"
+   "#00101"
+   "#00109"
+   "#00117"
+   "#00125"
+   "#00133"
+   "ABRE CORINA DIREITA"
+   "ABRE CORTINA DIREITA OPT"
+   "ABRE CORTINA ESQUERDA"
+   "ABRE CORTINA ESQUERDA OPT"
+   "ALERTA COMIDA SILO OPT"
+   "BOTAO ALIMENTACAO"
+   "BUZZER ALERTA SILO"
+   "D4"
+   "D5"
+   "D6"
+   "D7"
+   "E"
+   "FECHA CORTINA DIREITA"
+   "FECHA CORTINA DIREITA OPT"
+   "FECHA CORTINA ESQUERDA"
+   "FECHA CORTINA ESQUERDA OPT"
+   "LAMPADA ALERTA SILO"
+   "MOTOR ALIMENTACAO"
+   "MOTOR ALIMENTACAO OPT"
+   "MOTOR EXAUSTOR FIM"
+   "MOTOR EXAUSTOR INICIO"
+   "MOTORES EXAUSTORES OPT"
+   "RS"
+   "SENSOR DE GASES"
+   "SENSOR DE PESO SILO"
+   "SENSOR VENTO DIREITO"
+   "SENSOR VENTO ESQUERDO"
+   "UMIDADE E TEMPERATURA"
+   "{NC}"
+   "{VOID}"
+   (rule
+    (width 0.25400)
+    (clearance 0.38100)
+    (clearance 0.25400 (type wire_via))
+    (clearance 0.25400 (type wire_smd))
+    (clearance 0.25400 (type wire_pin))
+    (clearance 0.25400 (type wire_wire))
+    (clearance 0.25400 (type via_pin))
+    (clearance 0.25400 (type via_via))
+    (clearance 0.25400 (type via_smd))
+   )
+  )
+ )
+ (wiring
+   (wire (path TOP 0.25400 -146.05000 71.12000 -145.79000 70.86000 -145.79000 69.07000
+  ) (net "#00004"))
+   (wire (path TOP 0.25400 -137.01650 117.89850 -143.23650 117.89850 -147.13650 121.79850
+  ) (net "#00009"))
+   (wire (path TOP 0.25400 -125.83150 59.70350 -125.83150 52.71850 -126.46650 52.08350
+    -137.89650 52.08350 -138.53150 52.71850 -138.53150 55.89350 -137.89650 56.52850 -131.54650 56.52850
+  ) (net "#00009"))
+   (wire (path TOP 0.25400 -80.76000 80.03000 -86.36000 80.03000 -87.61000 81.28000 -88.90000 81.28000
+   -89.53500 81.91500 -92.28500 81.91500 -93.72000 80.48000) (net "#00032"))
+   (wire (path TOP 0.25400 -147.03650 106.20850 -140.83650 106.20850 -136.91650 110.12850
+  ) (net "#00052"))
+   (wire (path TOP 0.25400 -138.53150 91.45350 -139.34650 90.63850 -146.83650 90.63850
+  ) (net "#00053"))
+   (wire (path TOP 0.25400 -136.59650 74.35850 -139.80150 74.35850 -143.74150 78.29850
+   -146.74650 78.29850) (net "#00060"))
+   (wire (path TOP 0.25400 -127.74650 103.81650 -131.24850 103.81650 -131.54650 103.51850
+  ) (net "#00060"))
+  (wire (path TOP 0.25400 -131.54650 93.99350 -134.08650 93.99350) (net "#00060"))
+   (wire (path TOP 0.25400 -146.81650 54.70850 -142.41150 54.70850 -138.53150 58.58850
+   -136.65650 58.58850) (net "#00068"))
+   (wire (path TOP 0.25400 -136.65650 58.58850 -132.23850 58.58850 -131.54650 59.28050
+   -127.74650 59.28050) (net "#00068"))
+   (wire (path TOP 0.25400 -146.85650 94.48850 -140.43650 94.48850 -138.39150 96.53350
+   -132.18150 96.53350 -131.54650 97.16850 -130.27650 97.16850) (net "#00069"))
+   (wire (path TOP 0.25400 -130.27650 97.16850 -129.30850 97.16850 -129.00650 96.86650
+   -127.83650 96.86650) (net "#00069"))
+  (wire (path TOP 0.25400 -82.55000 86.36000 -92.71000 86.36000) (net "#00101"))
+   (wire (path TOP 0.25400 -80.69000 98.57000 -79.37500 97.25500 -79.37500 84.45500 -80.01000 83.82000
+   -95.21000 83.82000 -98.64000 80.39000) (net "#00117"))
+   (wire (path TOP 0.25400 -80.58000 61.28000 -82.17000 59.69000 -95.73500 59.69000 -96.37000 60.32500
+   -96.37000 68.09000) (net "#00125"))
+   (wire (path TOP 0.25400 -104.09000 106.65000 -99.72500 106.65000 -97.15500 109.22000
+  ) (net "ABRE CORINA DIREITA"))
+   (wire (path TOP 0.25400 -97.15500 109.22000 -95.88500 110.49000 -82.02000 110.49000
+   -80.66000 109.13000) (net "ABRE CORINA DIREITA"))
+   (wire (path TOP 0.25400 -88.38000 82.57000 -86.38000 82.57000 -85.09000 81.28000)
+   (net "ABRE CORTINA ESQUERDA"))
+   (wire (path TOP 0.25400 -85.09000 81.28000 -80.01000 81.28000 -79.37500 80.64500 -79.37500 68.58000
+    -80.01000 67.94500 -80.64500 67.94500 -85.98000 73.28000 -95.88500 73.28000 -96.77500 72.39000
+    -101.60000 72.39000 -102.23500 71.75500 -102.23500 69.85000) (net "ABRE CORTINA ESQUERDA")
+  )
+   (wire (path TOP 0.25400 -94.79000 120.16000 -99.06000 120.16000 -99.27000 120.37000
+   -104.00000 120.37000) (net "ABRE CORTINA ESQUERDA"))
+   (wire (path TOP 0.25400 -102.23500 80.01000 -93.72000 88.52500 -93.72000 90.64000
+  ) (net "ABRE CORTINA ESQUERDA OPT"))
+   (wire (path TOP 0.25400 -100.33000 62.86500 -100.33000 69.21500 -99.69500 69.85000
+   -96.52000 69.85000) (net "ALERTA COMIDA SILO OPT"))
+   (wire (path TOP 0.25400 -90.17000 116.84000 -88.26500 114.93500 -80.01000 114.93500
+    -79.37500 114.30000 -79.37500 108.58500 -80.01000 107.95000 -88.90000 107.95000 -89.53500 107.31500
+   -89.53500 104.63500 -91.26000 102.91000) (net "FECHA CORTINA DIREITA"))
+   (wire (path TOP 0.25400 -90.17000 116.84000 -90.17000 117.68000 -88.35000 119.50000
+  ) (net "FECHA CORTINA DIREITA"))
+   (wire (path TOP 0.25400 -107.31500 116.84000 -90.17000 116.84000) (net "FECHA CORTINA DIREITA")
+  )
+   (wire (path TOP 0.25400 -80.69000 90.45000 -82.83001 90.45001 -88.26500 95.88500)
+   (net "FECHA CORTINA ESQUERDA"))
+   (wire (path TOP 0.25400 -80.69000 90.45000 -80.69000 90.45001) (net "FECHA CORTINA ESQUERDA")
+  )
+   (wire (path TOP 0.25400 -89.53500 95.88500 -104.77500 95.88500 -105.41000 95.25000
+   -105.41000 94.02000 -104.05000 92.66000) (net "FECHA CORTINA ESQUERDA"))
+   (wire (path TOP 0.25400 -96.24000 115.36000 -98.09800 113.50200 -104.00000 113.50200
+  ) (net "FECHA CORTINA ESQUERDA"))
+   (wire (path TOP 0.25400 -88.26500 95.88500 -89.53500 95.88500) (net "FECHA CORTINA ESQUERDA")
+  )
+   (wire (path TOP 0.25400 -82.55000 85.09000 -81.78200 85.85800 -81.78200 87.26200 -85.09000 87.26200
+    -85.47100 86.88100 -90.43100 86.88100 -91.18000 87.63000 -91.18000 90.59000) (net "FECHA CORTINA ESQUERDA OPT")
+  )
+   (wire (path TOP 0.25400 -127.74650 69.31650 -130.27650 69.31650 -135.31750 64.27550
+   -138.53150 64.27550) (net "GND"))
+   (wire (path TOP 0.25400 -127.83650 100.93050 -130.89950 100.93050 -133.45150 98.37850
+   -136.75650 98.37850) (net "GND"))
+   (wire (path TOP 0.25400 -80.69000 101.11000 -83.23000 103.65000 -88.31000 103.65000
+  ) (net "GND"))
+   (wire (path TOP 0.25400 -80.73000 119.50000 -83.27000 122.04000 -88.35000 122.04000
+  ) (net "GND"))
+   (wire (path TOP 0.25400 -88.20000 66.36000 -85.09000 66.36000 -82.55000 63.82000 -80.58000 63.82000
+  ) (net "GND"))
+   (wire (path TOP 0.25400 -80.69000 87.91000 -85.77001 87.91001 -88.31000 90.45000)
+   (net "GND"))
+  (wire (path TOP 0.25400 -80.69000 87.91000 -80.69000 87.91001) (net "GND"))
+   (wire (path TOP 0.25400 -136.58650 78.29850 -134.62450 76.33650 -127.75650 76.33650
+  ) (net "GND"))
+   (wire (path TOP 0.25400 -104.08000 62.80800 -102.36200 61.09000 -98.55000 61.09000
+  ) (net "GND"))
+   (wire (path TOP 0.25400 -136.65650 54.70850 -129.51450 54.70850 -129.00650 55.21650
+   -127.74650 55.21650) (net "GND"))
+   (wire (path TOP 0.25400 -137.10000 69.50000 -139.29000 67.31000 -142.89000 67.31000
+   -142.89000 69.07000) (net "GND"))
+   (wire (path TOP 0.25400 -83.82000 100.96500 -85.09000 102.23500 -89.53500 102.23500
+   -91.99000 99.78000 -104.02000 99.78000) (net "LAMPADA ALERTA SILO"))
+   (wire (path TOP 0.25400 -93.98000 71.75500 -92.71000 71.75500) (net "MOTOR ALIMENTACAO")
+  )
+   (wire (path TOP 0.25400 -106.68000 71.12000 -106.68000 69.21500 -106.04500 68.58000
+    -101.60000 68.58000 -100.96500 69.21500 -100.96500 71.12000 -100.33000 71.75500 -93.98000 71.75500
+  ) (net "MOTOR ALIMENTACAO"))
+   (wire (path TOP 0.25400 -92.71000 71.75500 -89.53500 68.58000 -89.53500 62.48500 -90.93000 61.09000
+  ) (net "MOTOR ALIMENTACAO"))
+   (wire (path TOP 0.25400 -107.95000 107.31500 -107.95000 104.14000 -107.02500 103.21500
+    -101.94500 103.21500 -99.69500 100.96500 -95.88500 100.96500) (net "MOTOR ALIMENTACAO OPT")
+  )
+   (wire (path TOP 0.25400 -80.55000 72.01000 -80.55000 72.01001) (net "MOTOR EXAUSTOR FIM")
+  )
+   (wire (path TOP 0.25400 -80.55000 72.01000 -85.37499 76.83500 -97.31500 76.83500 -98.77000 78.29000
+  ) (net "MOTOR EXAUSTOR FIM"))
+   (wire (path TOP 0.25400 -144.24650 69.22850 -143.61150 68.59350 -135.35650 68.59350
+   -132.60150 71.34850 -127.74650 71.34850) (net "MOTOR EXAUSTOR FIM"))
+   (wire (path TOP 0.25400 -98.42500 97.15500 -87.63000 97.15500 -86.99500 97.79000 -86.99500 99.79500
+   -88.31000 101.11000) (net "MOTOR EXAUSTOR INICIO"))
+   (wire (path TOP 0.25400 -147.32000 55.24500 -140.77500 55.24500 -140.14000 54.61000
+   -140.14000 52.44000) (net "RS"))
+   (wire (path TOP 0.25400 -146.81650 58.58850 -145.06650 60.33850 -129.14150 60.33850
+   -128.37150 61.10850) (net "VCC/VDD"))
+   (wire (path TOP 0.25400 -104.07000 55.74800 -89.83000 55.74800 -89.83000 54.12200
+  ) (net "VCC/VDD"))
+   (wire (path TOP 0.25400 -127.75650 110.70650 -132.38450 110.70650 -133.45150 111.77350
+   -145.43150 111.77350 -147.07650 110.12850) (net "VCC/VDD"))
+   (wire (path TOP 0.25400 -128.37150 61.10850 -129.00650 61.74350 -129.00650 65.12050
+   -127.74650 66.38050) (net "VCC/VDD"))
+   (wire (path TOP 0.25400 -94.61500 94.61500 -93.54000 94.61500 -93.54000 92.75000)
+   (net "VCC/VDD"))
+   (wire (path TOP 0.25400 -98.64999 93.98000 -98.64999 92.65001 -98.65000 92.65000)
+   (net "VCC/VDD"))
+   (wire (path TOP 0.25400 -104.05000 94.69200 -99.36199 94.69200 -98.64999 93.98000
+  ) (net "VCC/VDD"))
+   (wire (path TOP 0.25400 -98.64999 93.98000 -98.01499 94.61500 -94.61500 94.61500)
+   (net "VCC/VDD"))
+   (wire (path TOP 0.25400 -99.06000 73.66000 -99.33200 73.93200 -104.13000 73.93200
+  ) (net "VCC/VDD"))
+  (wire (path TOP 0.25400 -93.54000 92.75000 -91.26000 92.75000) (net "VCC/VDD"))
+   (wire (path TOP 0.25400 -90.93000 58.55000 -90.93000 56.25000 -86.20800 56.25000 -84.38000 54.42200
+  ) (net "GND") (type protect))
+   (wire (path TOP 0.25400 -89.83000 54.12200 -82.96300 54.12200 -81.84000 55.24500 -81.84000 54.42200
+  ) (net "VCC/VDD") (type protect))
+   (wire (path TOP 0.25400 -146.83650 90.63850 -148.69150 90.63850 -149.50650 91.45350
+    -151.23150 91.45350 -151.23150 87.00850 -150.59650 86.37350 -149.32650 86.37350 -148.05650 85.10350
+   -138.27150 85.10350 -136.60650 86.76850) (net "#00053") (type protect))
+   (wire (path TOP 0.25400 -131.44500 74.29500 -131.44500 74.89500 -120.98500 74.89500
+    -121.65500 75.56500 -122.01800 75.92800 -122.49000 76.40000) (net "ABRE CORTINA ESQUERDA OPT")
+   (type protect))
+   (wire (path TOP 0.25400 -107.25000 78.94000 -108.00000 78.19000 -108.75500 77.43500
+    -149.22500 77.43500 -149.22500 76.67000 -149.22500 75.92800 -149.22500 75.80000 -149.22500 75.56500
+    -149.22500 72.46000 -149.22500 64.09700 -149.22500 62.06500 -149.22500 60.93000 -149.22500 48.26000
+   -140.14000 48.26000 -140.14000 49.90000) (net "D4") (type protect))
+   (wire (path TOP 0.25400 -98.64000 90.55000 -98.64000 91.15000 -100.29000 89.50000
+    -105.41000 89.50000 -106.04500 90.13500 -105.74500 90.13500 -107.25000 91.64000)
+   (net "MOTORES EXAUSTORES OPT") (type protect))
+   (wire (path TOP 0.25400 -104.02000 97.74800 -104.02000 97.12650 -105.91650 97.12650
+    -109.38350 97.12650 -121.35200 97.12650 -134.66200 97.12650 -124.84350 97.12650 -125.01500 96.95500
+    -125.45000 96.52000 -126.46650 95.50350 -128.37150 95.50350 -131.15150 92.72350 -148.05650 92.72350
+    -149.32650 93.99350 -151.23150 93.99350 -151.86650 93.35850 -151.86650 88.20600 -151.86650 84.46850
+    -151.23150 83.83350 -148.69150 83.83350 -148.05650 84.46850 -138.38650 84.46850 -136.58650 82.66850
+  ) (net "#00028") (type protect))
+   (wire (path TOP 0.25400 -104.11000 76.72800 -104.11000 76.10650 -122.19650 76.10650
+    -123.50300 76.10650 -132.82200 76.10650 -149.22500 76.10650 -125.19650 76.10650 -125.73800 75.56500
+    -125.83150 75.47150 -125.83150 74.89500 -125.83150 72.46000 -125.83150 68.59350 -126.46650 67.95850
+    -128.37150 67.95850 -133.80150 62.52850 -133.98500 62.52850 -136.63650 62.52850)
+   (net "#00041") (type protect))
+   (wire (path TOP 0.25400 -136.91650 110.12850 -129.64150 110.12850 -129.06583 109.55283
+    -126.46650 109.55283 -125.17083 110.84850 -104.00000 110.84850 -104.00000 111.47000
+  ) (net "#00052") (type protect))
+   (wire (path TOP 0.25400 -104.09000 108.68200 -104.09000 108.06050 -115.43866 108.06050
+    -125.73450 108.06050 -126.46650 107.32850 -126.46650 102.88350 -127.10150 102.24850
+    -131.54650 102.24850 -133.04300 100.75200 -133.45150 100.34350 -144.95150 100.34350
+   -146.91650 98.37850) (net "#00061") (type protect))
+   (wire (path TOP 0.25400 -94.61500 75.56500 -94.61500 75.74350 -121.83350 75.74350
+    -125.55950 75.74350 -147.95500 75.74350 -149.22500 75.74350 -124.56150 75.74350 -125.19650 75.10850
+    -125.19650 74.89500 -125.19650 72.63850 -125.19650 72.46000 -125.19650 66.68850 -126.46650 65.41850
+  ) (net "ABRE CORTINA DIREITA OPT") (type protect))
+   (wire (path TOP 0.25400 -131.44500 81.91500 -131.44500 81.54500 -131.44500 81.29350
+    -148.69150 81.29350 -148.05650 80.65850 -135.99150 80.65850 -135.10500 81.54500 -128.26550 88.38450
+    -108.05600 88.38450 -107.31500 87.64350 -107.31500 88.26500) (net "ABRE CORTINA ESQUERDA OPT")
+   (type protect))
+   (wire (path TOP 0.25400 -133.98500 62.86500 -133.98500 62.52850 -133.98500 62.24350
+    -149.22500 62.24350 -151.23150 62.24350 -149.91800 60.93000 -149.22500 60.23700 -148.35500 59.36700
+    -148.35500 48.26000 -149.22500 48.26000 -140.14000 48.26000 -137.60000 48.26000 -137.60000 49.90000
+  ) (net "D5") (type protect))
+   (wire (path TOP 0.25400 -107.31500 115.74850 -124.56150 115.74850 -124.56150 113.67850
+    -125.50150 112.73850 -127.75650 112.73850) (net "FECHA CORTINA DIREITA") (type protect)
+  )
+   (wire (path TOP 0.25400 -107.31500 115.57000 -107.31500 115.74850) (net "FECHA CORTINA DIREITA")
+   (type protect))
+   (wire (path TOP 0.25400 -107.31500 115.74850 -107.31500 116.84000) (net "FECHA CORTINA DIREITA")
+  )
+   (wire (path TOP 0.25400 -127.75650 76.33650 -126.34350 76.33650 -126.28000 76.40000
+    -125.83150 76.84850 -149.22500 76.84850 -106.04500 76.84850 -105.41000 77.48350 -105.41000 79.49200
+   -104.11000 80.79200) (net "GND") (type protect))
+   (wire (path TOP 0.25400 -138.53150 64.27550 -132.05450 64.27550 -149.22500 64.27550
+    -134.96200 64.27550 -135.25500 64.56850 -137.08000 64.56850 -137.08000 65.19000)
+   (net "GND") (type protect))
+   (wire (path TOP 0.25400 -104.02000 101.81200 -104.02000 101.19050 -105.41000 101.19050
+   -105.67000 100.93050 -127.83650 100.93050) (net "GND") (type protect))
+   (wire (path TOP 0.25400 -106.68000 78.74000 -106.68000 78.11850 -106.93000 78.36850
+    -107.82150 78.36850 -133.10000 78.36850 -127.75650 78.36850) (net "MOTOR ALIMENTACAO")
+   (type protect))
+   (wire (path TOP 0.25400 -107.95000 109.85500 -107.95000 109.23350 -108.14934 109.03416
+    -130.91150 109.03416 -135.79216 104.15350 -126.46650 104.15350 -135.25500 104.15350
+   -135.25500 104.77500) (net "MOTOR ALIMENTACAO OPT") (type protect))
+   (wire (path TOP 0.25400 -98.42500 97.15500 -98.42500 97.33350 -100.33000 97.33350
+    -100.96500 96.69850 -109.81150 96.69850 -125.27150 96.69850 -131.61000 96.69850 -135.09000 96.69850
+    -124.56150 96.69850 -124.72650 96.53350 -125.19650 96.06350 -125.19650 92.08850 -126.46650 90.81850
+  ) (net "MOTOR EXAUSTOR INICIO") (type protect))
+   (wire (path TOP 0.25400 -128.37150 61.10850 -149.22500 61.10850 -127.85000 61.10850
+    -107.31500 61.10850 -106.59155 60.38505 -106.59155 54.61000 -105.95655 53.97500 -104.07000 53.97500
+   -104.07000 55.74800) (net "VCC/VDD") (type protect))
+   (wire (path TOP 0.25400 -104.00000 118.33800 -104.00000 117.71650 -106.04500 117.71650
+   -106.16500 117.59650 -127.73650 117.59650) (net "VCC/VDD") (type protect))
+   (wire (path TOP 0.25400 -129.00650 74.94350 -129.05500 74.89500 -131.31150 72.63850
+    -125.83150 72.63850 -125.19650 72.63850 -149.22500 72.63850 -148.19000 72.63850 -137.63000 72.63850
+    -122.49000 72.63850 -107.25000 72.63850 -107.25000 73.86000) (net "ABRE CORTINA DIREITA OPT")
+   (type protect))
+   (wire (path TOP 0.25400 -107.25000 76.40000 -107.25000 76.57850 -122.49000 76.57850
+    -149.22500 76.57850 -125.32450 76.57850 -126.10150 76.57850 -134.86650 76.57850 -141.42150 76.57850
+    -142.02150 76.57850 -150.19650 76.57850 -148.69150 78.08350 -148.69150 79.38850 -148.05650 80.02350
+    -130.07150 80.02350 -128.80150 81.29350 -128.37150 81.72350 -131.44500 81.72350 -103.50500 81.72350
+    -102.87000 82.35850 -102.87000 83.92000 -96.20000 90.59000) (net "FECHA CORTINA DIREITA OPT")
+   (type protect))
+   (wire (path TOP 0.25400 -142.97650 65.41850 -143.61150 64.78350 -147.82150 64.78350
+    -149.22500 66.18700 -155.67650 72.63850 -131.31150 72.63850 -125.83150 72.63850 -125.19650 72.63850
+    -149.22500 72.63850 -148.19000 72.63850 -137.63000 72.63850 -122.49000 72.63850 -122.49000 73.86000
+  ) (net "FECHA CORTINA ESQUERDA OPT") (type protect))
+   (wire (path TOP 0.25400 -109.37650 97.13350 -105.74500 97.13350 -106.33800 97.72650
+   -107.25000 98.63850 -107.25000 99.26000) (net "GND") (type protect))
+   (wire (path TOP 0.25400 -136.75650 98.37850 -136.75650 98.97850 -140.49650 98.97850
+    -142.34150 97.13350 -131.58150 97.13350 -129.27350 97.13350 -125.43650 97.13350 -109.55500 97.13350
+   -109.37650 97.13350) (net "GND") (type protect))
+  (wire (path TOP 0.25400 -109.37650 97.13350 -107.25000 99.26000) (net "GND"))
+   (wire (path TOP 0.25400 -109.37650 97.13350 -112.33000 94.18000 -122.49000 94.18000
+  ) (net "GND"))
+   (wire (path TOP 0.25400 -147.13650 114.00850 -145.57500 115.57000 -145.56150 115.58350
+    -134.72150 115.58350 -134.08650 116.21850 -134.08650 117.41800 -134.08650 122.56850
+    -133.45150 123.20350 -105.42300 123.20350 -104.00000 121.78050 -104.00000 122.40200
+  ) (net "#00008") (type protect))
+   (wire (path BOT 0.25400 -144.78000 57.15000 -139.62000 62.31000 -139.62000 65.19000
+  ) (net "#00000"))
+   (wire (path BOT 0.25400 -144.77999 70.13500 -144.78000 70.13499 -144.78000 62.23000
+  ) (net "#00002"))
+   (wire (path BOT 0.25400 -144.77999 70.13500 -144.14499 69.50000 -139.64000 69.50000
+  ) (net "#00002"))
+   (wire (path BOT 0.25400 -147.13650 114.00850 -142.03054 108.90254 -142.03054 103.21754
+   -141.07150 102.25850 -136.83650 102.25850) (net "#00008"))
+   (wire (path BOT 0.25400 -104.00000 122.40200 -105.41000 120.99200 -105.41000 117.47500
+    -104.77500 116.84000 -102.87000 116.84000 -102.23500 116.20500 -102.23500 96.52000
+    -102.87000 95.88500 -105.41000 95.88500 -106.04500 95.25000 -106.04500 84.30300 -105.41000 83.66800
+   -104.09000 83.66800) (net "#00008"))
+   (wire (path BOT 0.25400 -104.13000 69.86800 -104.13000 66.92200 -104.08000 66.87200
+  ) (net "#00009"))
+   (wire (path BOT 0.25400 -131.54650 56.52850 -132.30850 57.29050 -132.30850 113.19050
+   -137.01650 117.89850) (net "#00009"))
+   (wire (path BOT 0.25400 -88.31000 92.99000 -89.53500 91.76500 -89.53500 82.07500 -91.18000 80.43000
+  ) (net "#00046"))
+   (wire (path BOT 0.25400 -104.05000 90.62800 -100.96500 93.71300 -100.96500 118.11000
+  ) (net "#00053"))
+   (wire (path BOT 0.25400 -100.96500 118.11000 -100.94700 118.12800 -94.79000 118.12800
+  ) (net "#00053"))
+   (wire (path BOT 0.25400 -127.74650 103.81650 -129.00650 102.55650 -129.00650 95.39050
+   -127.75650 94.14050) (net "#00060"))
+  (wire (path BOT 0.25400 -131.54650 103.51850 -131.54650 93.99350) (net "#00060"))
+   (wire (path BOT 0.25400 -134.08650 93.99350 -134.08650 76.86850 -136.59650 74.35850
+  ) (net "#00060"))
+   (wire (path BOT 0.25400 -146.91650 98.37850 -141.01150 98.37850 -139.80150 97.16850
+   -139.80150 73.46350 -136.70650 70.36850) (net "#00061"))
+  (wire (path BOT 0.25400 -127.74650 59.28050 -127.74650 62.31650) (net "#00068"))
+   (wire (path BOT 0.25400 -136.65650 66.39850 -140.43650 70.17850 -140.43650 93.35850
+   -141.56650 94.48850 -146.85650 94.48850) (net "#00069"))
+   (wire (path BOT 0.25400 -130.27650 97.16850 -130.27650 112.25050 -127.75650 114.77050
+  ) (net "#00069"))
+   (wire (path BOT 0.25400 -88.28000 111.67000 -85.85200 109.24200 -85.85200 74.29500
+    -86.86700 73.28000 -89.53500 73.28000 -90.17000 72.64500 -90.17000 67.31000 -90.80500 66.67500
+   -92.61500 66.67500 -94.07000 68.13000) (net "#00093"))
+   (wire (path BOT 0.25400 -80.73000 116.96000 -82.55000 115.14000 -82.55000 86.36000
+  ) (net "#00101"))
+   (wire (path BOT 0.25400 -92.71000 86.36000 -96.20000 82.87000 -96.20000 80.43000)
+   (net "#00101"))
+   (wire (path BOT 0.25400 -98.55000 63.63000 -98.55000 64.77000 -100.33000 66.55000
+    -100.33000 93.34500 -99.69500 93.98000 -97.28000 93.98000 -96.00000 92.70000) (net "#00109")
+  )
+   (wire (path BOT 0.25400 -88.17000 74.55000 -90.73000 74.55000 -91.62000 73.66000 -91.62000 68.03000
+  ) (net "#00133"))
+   (wire (path BOT 0.25400 -127.83650 98.89850 -125.70450 96.76650 -125.70450 64.34850
+   -127.74650 64.34850) (net "ABRE CORINA DIREITA"))
+   (wire (path BOT 0.25400 -97.15500 109.22000 -98.55000 110.61500 -98.55000 115.36000
+  ) (net "ABRE CORINA DIREITA"))
+   (wire (path BOT 0.25400 -125.83150 104.78850 -125.83150 100.90350 -127.83650 98.89850
+  ) (net "ABRE CORINA DIREITA"))
+   (wire (path BOT 0.25400 -125.83150 104.78850 -125.83150 105.21350 -126.46650 105.84850
+   -127.74650 105.84850) (net "ABRE CORINA DIREITA"))
+   (wire (path BOT 0.25400 -126.46650 65.41850 -126.46650 67.32350 -127.10150 67.95850
+    -128.37150 67.95850 -129.00650 68.59350 -129.00650 74.94350) (net "ABRE CORTINA DIREITA OPT")
+  )
+   (wire (path BOT 0.25400 -94.61500 75.56500 -94.07000 76.11000 -94.07000 78.29000)
+   (net "ABRE CORTINA DIREITA OPT"))
+   (wire (path BOT 0.25400 -102.87000 64.77000 -102.87000 58.98000 -104.07000 57.78000
+  ) (net "ABRE CORTINA ESQUERDA"))
+   (wire (path BOT 0.25400 -102.23500 69.85000 -102.23500 65.40500 -102.87000 64.77000
+  ) (net "ABRE CORTINA ESQUERDA"))
+   (wire (path BOT 0.25400 -85.09000 81.28000 -85.09000 112.39500 -85.72500 113.03000
+   -91.44000 113.03000 -93.77000 115.36000) (net "ABRE CORTINA ESQUERDA"))
+   (wire (path BOT 0.25400 -102.87000 64.77000 -103.50500 64.77000) (net "ABRE CORTINA ESQUERDA")
+  )
+   (wire (path BOT 0.25400 -93.77000 115.36000 -93.64700 115.48300 -93.64700 119.01700
+   -94.79000 120.16000) (net "ABRE CORTINA ESQUERDA"))
+   (wire (path BOT 0.25400 -103.50500 64.77000 -104.01000 64.77000 -104.08000 64.84000
+  ) (net "ABRE CORTINA ESQUERDA"))
+   (wire (path BOT 0.25400 -107.31500 88.26500 -107.31500 82.55000 -105.41000 80.64500
+    -105.41000 76.20000 -104.77500 75.56500 -102.87000 75.56500 -102.23500 76.20000 -102.23500 80.01000
+  ) (net "ABRE CORTINA ESQUERDA OPT"))
+   (wire (path BOT 0.25400 -131.44500 81.91500 -131.44500 74.29500) (net "ABRE CORTINA ESQUERDA OPT")
+  )
+   (wire (path BOT 0.25400 -96.52000 69.85000 -96.37000 70.00000 -96.37000 78.25000)
+   (net "ALERTA COMIDA SILO OPT"))
+   (wire (path BOT 0.25400 -130.27650 92.72350 -130.27650 59.77850 -127.74650 57.24850
+  ) (net "FECHA CORTINA DIREITA"))
+   (wire (path BOT 0.25400 -127.75650 112.73850 -129.51450 110.98050 -129.51450 93.48550
+   -130.27650 92.72350) (net "FECHA CORTINA DIREITA"))
+   (wire (path BOT 0.25400 -130.27650 92.72350 -129.64150 92.72350 -129.02650 92.10850
+   -127.75650 92.10850) (net "FECHA CORTINA DIREITA"))
+   (wire (path BOT 0.25400 -88.26500 95.88500 -89.53500 97.15500 -89.53500 105.69000
+   -96.24000 112.39500 -96.24000 115.36000) (net "FECHA CORTINA ESQUERDA"))
+   (wire (path BOT 0.25400 -104.77500 88.90000 -101.60000 88.90000 -100.96500 88.26500
+   -100.96500 75.06500 -104.13000 71.90000) (net "FECHA CORTINA ESQUERDA"))
+   (wire (path BOT 0.25400 -104.05000 92.66000 -105.41000 91.30000 -105.41000 89.53500
+   -104.77500 88.90000) (net "FECHA CORTINA ESQUERDA"))
+   (wire (path BOT 0.25400 -104.77500 88.90000 -105.41000 88.26500 -105.41000 85.70000
+   -104.09000 85.70000) (net "FECHA CORTINA ESQUERDA"))
+   (wire (path BOT 0.25400 -137.08000 65.19000 -137.08000 59.57500 -142.68000 53.97500
+   -142.68000 52.44000) (net "GND"))
+   (wire (path BOT 0.25400 -90.93000 58.55000 -89.53500 59.94500 -89.53500 67.31000 -88.90000 67.94500
+   -88.20000 67.94500 -88.20000 66.36000) (net "GND"))
+   (wire (path BOT 0.25400 -138.53150 64.27550 -138.53150 56.58350 -136.65650 54.70850
+  ) (net "GND"))
+   (wire (path BOT 0.25400 -136.87650 106.20850 -138.53150 107.86350 -138.53150 112.45350
+   -136.97650 114.00850) (net "GND"))
+   (wire (path BOT 0.25400 -136.97650 114.00850 -139.16650 116.19850 -139.16650 119.60850
+   -136.97650 121.79850) (net "GND"))
+   (wire (path BOT 0.25400 -80.69000 101.11000 -79.37500 102.42500 -79.37500 104.14000
+   -80.66000 105.42500 -80.66000 106.59000) (net "GND"))
+   (wire (path BOT 0.25400 -80.58000 63.82000 -79.37500 65.02500 -79.37500 68.29501 -80.55000 69.47000
+  ) (net "GND"))
+   (wire (path BOT 0.25400 -97.45000 54.12200 -97.45000 57.62000 -96.52000 58.55000 -90.93000 58.55000
+  ) (net "GND"))
+   (wire (path BOT 0.25400 -136.67650 90.63850 -138.53150 88.78350 -138.53150 80.24350
+   -136.58650 78.29850) (net "GND"))
+   (wire (path BOT 0.25400 -98.55000 61.09000 -99.69500 59.94500 -99.69500 56.36700 -97.45000 54.12200
+  ) (net "GND"))
+   (wire (path BOT 0.25400 -104.09000 104.61800 -102.87000 105.83800 -102.87000 109.22000
+    -103.50500 109.85500 -104.77500 109.85500 -105.41000 110.49000 -105.41000 114.12400
+   -104.00000 115.53400) (net "GND"))
+   (wire (path BOT 0.25400 -88.35000 122.04000 -92.07500 122.04000 -92.22700 122.19200
+   -94.79000 122.19200) (net "GND"))
+   (wire (path BOT 0.25400 -136.75650 98.37850 -134.72150 98.37850 -134.72150 106.20850
+   -136.87650 106.20850) (net "GND"))
+   (wire (path BOT 0.25400 -80.66000 106.59000 -79.37500 107.87500 -79.37500 118.14500
+   -80.73000 119.50000) (net "GND"))
+   (wire (path BOT 0.25400 -88.31000 90.45000 -86.99500 89.13500 -86.99500 86.49500 -88.38000 85.11000
+  ) (net "GND"))
+   (wire (path BOT 0.25400 -136.75650 98.37850 -136.75650 94.54850 -136.69650 94.48850
+  ) (net "GND"))
+   (wire (path BOT 0.25400 -104.02000 101.81200 -104.02000 104.54800 -104.09000 104.61800
+  ) (net "GND"))
+   (wire (path BOT 0.25400 -88.20000 66.36000 -86.99500 67.56500 -86.99500 70.83500 -88.17000 72.01000
+  ) (net "GND"))
+   (wire (path BOT 0.25400 -88.31000 103.65000 -86.99500 104.96500 -86.99500 107.84500
+   -88.28000 109.13000) (net "GND"))
+   (wire (path BOT 0.25400 -104.11000 80.79200 -102.87000 82.03200 -102.87000 86.51200
+   -104.09000 87.73200) (net "GND"))
+   (wire (path BOT 0.25400 -137.08000 65.19000 -137.10000 65.21000 -137.10000 69.50000
+  ) (net "GND"))
+   (wire (path BOT 0.25400 -136.69650 94.48850 -136.69650 90.65850 -136.67650 90.63850
+  ) (net "GND"))
+   (wire (path BOT 0.25400 -127.75650 76.33650 -127.75650 74.94350 -127.10150 74.94350
+   -126.46650 74.30850 -126.46650 70.59650 -127.74650 69.31650) (net "GND"))
+   (wire (path BOT 0.25400 -80.69000 87.91000 -79.37500 89.22501 -79.37500 99.79500 -80.69000 101.11000
+  ) (net "GND"))
+   (wire (path BOT 0.25400 -80.55000 69.47000 -79.37500 70.64501 -79.37500 81.18500 -80.76000 82.57000
+  ) (net "GND"))
+  (wire (path BOT 0.25400 -80.55000 69.47000 -80.55000 69.47001) (net "GND"))
+   (wire (path BOT 0.25400 -127.75650 83.15650 -129.00650 84.40650 -129.00650 88.82650
+   -127.75650 90.07650) (net "GND"))
+   (wire (path BOT 0.25400 -127.75650 76.33650 -126.46650 77.62650 -126.46650 81.86650
+   -127.75650 83.15650) (net "GND"))
+  (wire (path BOT 0.25400 -80.69000 87.91000 -80.69000 87.91001) (net "GND"))
+   (wire (path BOT 0.25400 -80.76000 82.57000 -79.37500 83.95500 -79.37500 86.59501 -80.69000 87.91000
+  ) (net "GND"))
+  (wire (path BOT 0.25400 -142.68000 52.44000 -142.68000 49.90000) (net "GND"))
+   (wire (path BOT 0.25400 -142.68000 49.90000 -142.68000 48.26000 -145.22000 48.26000
+   -145.22000 49.90000) (net "GND"))
+  (wire (path BOT 0.25400 -147.76000 49.90000 -147.76000 52.44000) (net "GND"))
+   (wire (path BOT 0.25400 -145.22000 49.90000 -145.22001 49.89999 -147.75999 49.89999
+   -147.76000 49.90000) (net "GND"))
+   (wire (path BOT 0.25400 -88.20000 63.82000 -83.82000 68.20000 -83.82000 100.96500
+  ) (net "LAMPADA ALERTA SILO"))
+   (wire (path BOT 0.25400 -83.82000 100.96500 -83.82000 114.67500 -84.45500 115.31000
+   -91.31000 115.31000) (net "LAMPADA ALERTA SILO"))
+   (wire (path BOT 0.25400 -92.71000 71.75500 -92.71000 75.56500 -92.07500 76.20000 -86.99500 76.20000
+    -86.36000 76.83500 -86.36000 93.98000 -86.99500 94.61500 -92.90500 94.61500 -93.54000 95.25000
+   -93.54000 102.91000) (net "MOTOR ALIMENTACAO"))
+   (wire (path BOT 0.25400 -106.68000 78.74000 -106.68000 71.12000) (net "MOTOR ALIMENTACAO")
+  )
+   (wire (path BOT 0.25400 -107.95000 109.85500 -107.95000 107.31500) (net "MOTOR ALIMENTACAO OPT")
+  )
+   (wire (path BOT 0.25400 -95.88500 100.96500 -96.00000 101.08000 -96.00000 102.86000
+  ) (net "MOTOR ALIMENTACAO OPT"))
+   (wire (path BOT 0.25400 -80.55000 72.01000 -80.55000 72.01001) (net "MOTOR EXAUSTOR FIM")
+  )
+   (wire (path BOT 0.25400 -126.46650 90.81850 -126.46650 86.47850 -127.75650 85.18850
+  ) (net "MOTOR EXAUSTOR INICIO"))
+   (wire (path BOT 0.25400 -98.42500 97.15500 -99.69500 98.42500 -99.69500 99.06000 -98.65000 100.10500
+   -98.65000 102.81000) (net "MOTOR EXAUSTOR INICIO"))
+   (wire (path BOT 0.25400 -98.64000 90.55000 -95.72000 87.63000 -92.45300 87.63000 -91.81800 86.99500
+    -91.81800 83.82000 -92.45000 83.18800 -92.45000 79.02000 -91.62000 78.19000) (net "MOTORES EXAUSTORES OPT")
+  )
+   (wire (path BOT 0.25400 -104.07000 55.74800 -102.23500 57.58300 -102.23500 63.50000
+    -101.60000 64.13500 -100.33000 64.13500 -99.56700 63.37200 -99.56700 62.23000 -97.79000 62.23000
+    -97.15500 62.86500 -97.15500 65.06000 -98.77000 66.67500 -98.77000 68.13000) (net "VCC/VDD")
+  )
+   (wire (path BOT 0.25400 -94.61500 94.61500 -99.69500 94.61500 -100.33000 95.25000
+    -100.33000 106.04500 -99.69500 106.68000 -98.55000 106.68000 -98.55000 105.20000
+  ) (net "VCC/VDD"))
+   (wire (path BOT 0.25400 -148.05650 104.15350 -146.99650 104.15350 -146.99650 102.25850
+  ) (net "VCC/VDD"))
+   (wire (path BOT 0.25400 -112.73000 96.48500 -114.63500 96.48500 -114.87000 96.72000
+   -122.49000 96.72000) (net "VCC/VDD"))
+   (wire (path BOT 0.25400 -104.00000 118.33800 -102.23500 118.33800 -101.60000 117.70300
+   -101.60000 95.88500 -102.79300 94.69200 -104.05000 94.69200) (net "VCC/VDD"))
+   (wire (path BOT 0.25400 -131.44500 110.75000 -131.44500 110.49000) (net "VCC/VDD")
+  )
+   (wire (path BOT 0.25400 -131.44500 110.49000 -131.44500 107.95000 -132.08000 107.31500
+  ) (net "VCC/VDD"))
+   (wire (path BOT 0.25400 -146.75650 74.35850 -146.86650 74.24850 -146.86650 70.36850
+  ) (net "VCC/VDD"))
+   (wire (path BOT 0.25400 -146.86650 70.36850 -146.81650 70.31850 -146.81650 66.39850
+  ) (net "VCC/VDD"))
+   (wire (path BOT 0.25400 -127.73650 117.59650 -126.46650 116.32650 -126.46650 111.99650
+   -127.75650 110.70650) (net "VCC/VDD"))
+   (wire (path BOT 0.25400 -146.76650 86.76850 -144.24650 84.24850 -144.24650 76.86850
+   -146.75650 74.35850) (net "VCC/VDD"))
+   (wire (path BOT 0.25400 -93.77000 105.20000 -91.36000 105.20000 -91.31000 105.15000
+  ) (net "VCC/VDD"))
+   (wire (path BOT 0.25400 -127.75650 110.70650 -127.75650 107.89050 -127.74650 107.88050
+  ) (net "VCC/VDD"))
+   (wire (path BOT 0.25400 -98.77000 68.13000 -98.77000 73.37000 -99.06000 73.66000)
+   (net "VCC/VDD"))
+  (wire (path BOT 0.25400 -96.24000 105.20000 -93.77000 105.20000) (net "VCC/VDD"))
+  (wire (path BOT 0.25400 -98.55000 105.20000 -96.24000 105.20000) (net "VCC/VDD"))
+   (wire (path BOT 0.25400 -146.81650 66.39850 -148.69150 64.52350 -148.69150 60.46350
+   -146.81650 58.58850) (net "VCC/VDD") (type protect))
+   (wire (path BOT 0.25400 -139.62000 65.19000 -137.08000 65.19000 -135.78650 65.19000
+    -135.25500 65.19000 -133.98500 65.19000 -113.92000 65.19000 -113.92000 66.67500 -112.67000 67.92500
+    -112.67000 69.86800 -112.67000 90.94500 -113.36500 91.64000 -122.49000 91.64000)
+   (net "#00000") (type protect))
+   (wire (path BOT 0.25400 -122.49000 89.10000 -119.71500 89.10000 -119.07999 88.46499
+    -119.07999 70.13500 -133.98500 70.13500 -135.25500 70.13500 -135.78650 70.13500 -144.77999 70.13500
+  ) (net "#00002") (type protect))
+   (wire (path BOT 0.25400 -146.05000 71.12000 -135.78650 71.12000 -135.25500 71.12000
+    -133.98500 71.12000 -120.35000 71.12000 -120.35000 86.96000 -120.98500 87.59500 -122.89000 87.59500
+    -123.52500 88.23000 -123.52500 104.61000 -123.52500 108.68200 -123.52500 115.57000
+   -123.52500 121.08500 -122.49000 122.12000) (net "#00004") (type protect))
+   (wire (path BOT 0.25400 -107.25000 81.48000 -108.28500 80.44500 -108.28500 69.86800
+   -108.28500 62.86500 -133.98500 62.86500) (net "D5") (type protect))
+   (wire (path BOT 0.25400 -122.49000 78.94000 -123.52500 77.90500 -123.52500 71.12000
+    -123.52500 70.13500 -123.52500 69.86800 -123.52500 65.19000 -123.52500 62.86500 -123.52500 62.80800
+    -123.52500 59.01200 -123.52500 54.61000 -122.89000 53.97500 -134.68150 53.97500 -142.68000 53.97500
+    -145.22000 53.97500 -145.22000 53.86327 -145.22000 52.54000 -145.22000 52.44000)
+   (net "E") (type protect))
+   (wire (path BOT 0.25400 -135.25500 104.77500 -133.98500 104.77500 -123.52500 104.77500
+    -109.55500 104.77500 -109.55500 104.61000 -109.55500 89.73500 -108.92000 89.10000
+   -107.25000 89.10000) (net "MOTOR ALIMENTACAO OPT") (type protect))
+   (wire (path BOT 0.25400 -122.49000 81.48000 -120.98500 79.97500 -120.98500 71.75500
+    -121.62000 71.12000 -121.62000 70.13500 -121.62000 69.86800 -121.62000 65.19000 -121.62000 62.86500
+    -121.62000 62.80800 -121.62000 59.01200 -121.62000 55.24500 -123.52500 55.24500 -135.78650 55.24500
+   -141.41000 55.24500 -147.32000 55.24500) (net "RS") (type protect))
+   (wire (path BOT 0.25400 -131.44500 103.50500 -123.52500 103.50500 -109.55500 103.50500
+    -105.74500 103.50500 -105.74500 103.30500 -107.25000 101.80000) (net "VCC/VDD") (type protect)
+  )
+   (wire (path BOT 0.25400 -132.08000 107.31500 -132.08000 107.91500 -131.48000 107.91500
+    -123.52500 107.91500 -112.09500 107.91500 -112.73000 107.28000 -112.73000 104.77500
+    -112.73000 104.61000 -112.73000 104.10500 -112.73000 103.50500 -112.73000 96.48500
+  ) (net "VCC/VDD") (type protect))
+   (wire (path BOT 0.25400 -125.83150 59.70350 -125.19650 60.33850 -125.19650 62.80800
+    -125.19650 62.86500 -125.19650 65.19000 -125.19650 66.22650 -123.52500 67.89800 -121.62000 69.80300
+    -121.37650 70.04650 -149.22500 70.04650 -147.32000 70.04650 -144.78000 70.04650 -144.69149 70.04650
+    -144.51299 70.04650 -138.37000 70.04650 -135.78650 70.04650 -135.25500 70.04650 -133.98500 70.04650
+    -129.57000 70.04650 -124.46000 70.04650 -123.82500 70.04650 -123.52500 70.04650 -122.25800 70.04650
+    -121.62000 70.04650 -115.57000 70.04650 -113.03000 70.04650 -112.67000 70.04650 -111.76000 70.04650
+    -110.08650 70.04650 -109.55500 70.04650 -108.45800 70.04650 -108.28500 70.04650 -104.13000 70.04650
+   -104.13000 69.86800) (net "#00009") (type protect))
+   (wire (path BOT 0.25400 -136.91650 110.12850 -136.73800 109.95000 -135.47000 108.68200
+    -134.10300 107.31500 -132.81650 106.02850 -132.81650 104.77500 -132.81650 104.61000
+    -132.81650 104.10500 -132.81650 93.38000 -132.81650 89.33500 -132.81650 87.19000
+    -132.81650 71.12000 -132.81650 70.13500 -132.81650 70.04650 -132.81650 65.19000 -132.81650 62.86500
+    -132.81650 62.80800 -132.81650 56.35000 -132.81650 55.24500 -132.81650 54.62350 -132.18150 53.98850
+    -126.51850 53.98850 -125.26200 55.24500 -124.15700 56.35000 -123.52500 56.98200 -121.62000 58.88700
+    -121.31650 59.19050 -121.62000 59.19050 -123.52500 59.19050 -137.46450 59.19050 -142.73950 59.19050
+    -149.22500 59.19050 -147.32000 59.19050 -142.91800 59.19050 -137.64300 59.19050 -135.78650 59.19050
+    -135.25500 59.19050 -127.00000 59.19050 -125.73000 59.19050 -124.46000 59.19050 -123.82500 59.19050
+    -121.28500 59.19050 -111.64200 59.19050 -110.08650 59.19050 -109.55500 59.19050 -107.32600 59.19050
+   -104.07000 59.19050 -104.07000 59.81200) (net "#00052") (type protect))
+   (wire (path BOT 0.25400 -100.96500 118.11000 -100.96500 122.93610 -101.60000 123.57110
+    -138.79890 123.57110 -139.80150 122.56850 -139.80150 115.57000 -139.80150 110.75000
+    -139.80150 109.95000 -139.80150 108.68200 -139.80150 107.31500 -139.80150 104.78850
+    -139.62300 104.61000 -139.16650 104.15350 -135.90600 104.15350 -135.85750 104.10500
+    -135.27100 103.51850 -135.27100 101.06400 -135.99150 100.34350 -137.89650 100.34350
+    -138.53150 99.70850 -138.53150 93.38000 -138.53150 91.45350) (net "#00053") (type protect)
+  )
+   (wire (path BOT 0.25400 -104.09000 108.68200 -104.09000 108.86050 -107.95000 108.86050
+    -110.51000 108.86050 -112.26800 108.86050 -113.03000 108.86050 -121.28500 108.86050
+    -123.52500 108.86050 -131.44500 108.86050 -135.64850 108.86050 -139.80150 108.86050
+    -149.22500 108.86050 -123.29150 108.86050 -123.29150 115.57000 -123.29150 117.21550
+   -123.52500 117.44900 -127.73650 121.66050) (net "#00061") (type protect))
+   (wire (path BOT 0.25400 -104.09000 106.65000 -104.09000 106.02850 -105.41000 106.02850
+    -106.65000 104.78850 -108.28500 104.78850 -112.26800 104.78850 -112.73000 104.78850
+    -117.47500 104.78850 -123.52500 104.78850 -129.75000 104.78850 -130.97500 104.78850
+    -132.81650 104.78850 -133.98500 104.78850 -135.25500 104.78850 -138.43000 104.78850
+    -139.80150 104.78850 -149.22500 104.78850 -125.83150 104.78850) (net "ABRE CORINA DIREITA")
+   (type protect))
+   (wire (path BOT 0.25400 -107.31500 115.57000 -107.31500 115.74850 -109.22000 115.74850
+    -120.67000 115.74850 -123.52500 115.74850 -131.44500 115.74850 -139.80150 115.74850
+    -149.22500 115.74850 -123.29150 115.74850 -124.56150 115.74850 -124.56150 116.45350
+   -127.73650 119.62850) (net "FECHA CORTINA DIREITA") (type protect))
+   (wire (path BOT 0.25400 -82.55000 85.09000 -82.55000 64.13500 -86.99500 59.69000 -86.99500 52.08350
+    -87.63000 51.44850 -126.83500 51.44850 -142.68000 51.44850 -147.76000 51.44850 -142.34150 51.44850
+    -142.68000 51.78700 -142.79800 51.90500 -142.97650 52.08350 -142.97650 52.54000 -142.97650 53.86327
+    -142.97650 53.97500 -142.97650 54.04177 -142.97650 55.24500 -142.97650 56.35000 -142.97650 56.52850
+    -142.97650 58.95350 -142.97650 59.19050 -142.97650 62.80800 -142.97650 65.41850)
+   (net "FECHA CORTINA ESQUERDA OPT") (type protect))
+   (wire (path BOT 0.25400 -127.74650 55.21650 -127.71800 55.24500 -126.61300 56.35000
+    -126.43450 56.52850 -124.56150 58.40150 -124.56150 59.19050 -124.56150 59.75150 -123.52500 60.78800
+    -121.62000 62.69300 -121.44800 62.86500 -121.32650 62.98650 -149.22500 62.98650 -147.32000 62.98650
+    -144.78000 62.98650 -142.97650 62.98650 -139.62000 62.98650 -137.08000 62.98650 -135.78650 62.98650
+    -135.25500 62.98650 -132.81650 62.98650 -131.44500 62.98650 -127.00000 62.98650 -125.19650 62.98650
+    -124.46000 62.98650 -123.52500 62.98650 -121.62000 62.98650 -121.28500 62.98650 -110.08650 62.98650
+    -109.55500 62.98650 -108.28500 62.98650 -104.08000 62.98650 -104.08000 62.80800)
+   (net "GND") (type protect))
+   (wire (path BOT 0.25400 -80.55000 72.01000 -81.91500 70.64501 -81.91500 59.69000 -81.28000 59.05500
+    -81.28000 50.63500 -81.91500 50.00000 -142.68000 50.00000 -147.76000 50.00000 -143.61150 50.00000
+    -144.24650 50.63500 -144.24650 51.44850 -144.24650 51.90500 -144.24650 52.54000 -144.24650 53.86327
+    -144.24650 53.97500 -144.24650 54.04177 -144.24650 55.24500 -144.24650 56.35000 -144.24650 56.52850
+    -144.24650 57.68350 -144.24650 59.19050 -144.24650 62.98650 -144.24650 69.22850)
+   (net "MOTOR EXAUSTOR FIM") (type protect))
+   (wire (path BOT 0.25400 -131.44500 110.75000 -131.44500 110.92850 -149.22500 110.92850
+    -123.52500 110.92850 -123.29150 110.92850 -139.80150 110.92850 -148.69150 110.92850
+    -148.69150 114.94850 -148.05650 115.58350 -147.81150 115.58350 -147.64650 115.74850
+   -147.17650 116.21850 -147.17650 117.89850) (net "VCC/VDD") (type protect))
+   (wire (path BOT 0.25400 -147.07650 110.12850 -139.80150 110.12850 -136.91650 110.12850
+    -123.52500 110.12850 -123.29150 110.12850 -149.22500 110.12850 -131.44500 110.12850
+   -131.44500 110.49000 -131.44500 110.75000) (net "VCC/VDD") (type protect))
+   (wire (path BOT 0.25400 -132.08000 107.31500 -132.08000 107.49350 -137.79500 107.49350
+    -149.22500 107.49350 -134.28150 107.49350 -139.80150 107.49350 -149.32650 107.49350
+    -148.69150 106.85850 -148.69150 104.78850 -148.05650 104.15350) (net "VCC/VDD") (type protect)
+  )
+   (wire (path BOT 0.25400 -148.05650 104.15350 -148.69150 103.51850 -148.69150 104.28350
+    -148.18650 104.28350 -142.03054 104.28350 -139.29650 104.28350 -135.43600 104.28350
+    -134.72150 104.28350 -132.81650 104.28350 -132.30850 104.28350 -130.27650 104.28350
+    -129.51450 104.28350 -125.83150 104.28350 -149.22500 104.28350 -138.43000 104.28350
+    -133.98500 104.28350 -112.73000 104.28350 -109.55500 104.28350 -108.28500 104.28350
+    -123.52500 104.28350 -131.44500 104.28350 -131.44500 103.50500) (net "VCC/VDD") (type protect)
+  )
+   (wire (path BOT 0.25400 -112.73000 96.48500 -112.09500 95.85000 -112.09500 93.38000
+    -112.09500 89.33500 -112.09500 88.24350 -111.22000 87.36850 -112.67000 87.36850 -119.07999 87.36850
+    -120.58000 87.36850 -120.75850 87.36850 -125.70450 87.36850 -126.46650 87.36850 -129.00650 87.36850
+    -130.27650 87.36850 -132.30850 87.36850 -132.81650 87.36850 -134.08650 87.36850 -136.60650 87.36850
+    -138.53150 87.36850 -139.80150 87.36850 -140.43650 87.36850 -141.07150 87.36850 -141.70650 87.36850
+   -146.76650 87.36850 -146.76650 86.76850) (net "VCC/VDD") (type protect))
+   (wire (path BOT 0.25400 -100.33000 62.86500 -100.33000 53.35350 -100.80000 52.88350
+    -100.96500 52.71850 -125.56500 52.71850 -127.00000 52.71850 -127.63500 52.71850 -131.10850 52.71850
+    -142.68000 52.71850 -142.97650 52.71850 -144.24650 52.71850 -145.22000 52.71850 -140.43650 52.71850
+    -141.07150 53.35350 -141.07150 53.86327 -141.07150 53.97500 -141.07150 54.04177 -141.07150 55.24500
+    -141.07150 55.58350 -141.07150 56.35000 -141.07150 56.52850 -141.07150 59.19050 -141.07150 60.85850
+    -141.07150 62.98650 -141.07150 69.50000 -141.07150 70.04650 -141.07150 70.13500 -141.07150 71.12000
+    -141.07150 87.36850 -141.07150 88.91350 -141.07150 89.33500 -141.07150 92.92350 -141.70650 93.55850
+    -140.63650 93.55850 -140.43650 93.55850 -139.80150 93.55850 -138.53150 93.55850 -136.69650 93.55850
+    -134.08650 93.55850 -132.81650 93.55850 -132.30850 93.55850 -129.51450 93.55850 -125.70450 93.55850
+    -149.22500 93.55850 -133.98500 93.55850 -123.52500 93.55850 -112.09500 93.55850 -109.55500 93.55850
+    -108.28500 93.55850 -107.25000 93.55850 -107.25000 94.18000) (net "ALERTA COMIDA SILO OPT")
+   (type protect))
+   (wire (path BOT 0.25400 -107.25000 84.02000 -107.31500 83.95500 -109.55500 81.71500
+    -109.55500 70.04650 -109.55500 69.86800 -109.55500 62.98650 -109.55500 62.86500 -109.55500 62.80800
+    -109.55500 59.19050 -109.55500 59.01200 -109.55500 57.16350 -108.92000 56.52850 -110.08650 56.52850
+    -121.62000 56.52850 -123.52500 56.52850 -135.78650 56.52850 -140.12650 56.52850 -140.30500 56.52850
+    -147.32000 56.52850 -149.22500 56.52850 -123.97850 56.52850 -126.43450 56.52850 -131.54650 56.52850
+    -132.81650 56.52850 -138.47650 56.52850 -141.07150 56.52850 -141.70650 56.52850 -142.97650 56.52850
+    -144.24650 56.52850 -145.51650 56.52850 -144.88150 55.89350 -144.88150 55.24500 -144.88150 54.04177
+    -144.88150 53.97500 -144.88150 53.86327 -144.88150 52.71850 -144.88150 51.90500 -144.88150 51.44850
+    -144.88150 50.00000 -144.88150 49.10000 -144.88150 48.26000 -144.88150 48.09500 -145.51650 47.46000
+    -135.06000 47.46000 -135.06000 49.10000 -135.06000 49.90000) (net "D6") (type protect)
+  )
+   (wire (path BOT 0.25400 -92.37000 54.12200 -92.37000 52.08350 -142.68000 52.08350
+    -142.97650 52.08350 -144.24650 52.08350 -144.88150 52.08350 -147.76000 52.08350 -141.07150 52.08350
+    -141.70650 52.71850 -141.70650 53.97500 -141.70650 54.04177 -141.70650 54.94850 -141.70650 55.24500
+    -141.70650 56.52850 -141.70650 59.19050 -141.70650 60.22350 -141.70650 62.98650 -141.70650 69.50000
+    -141.70650 70.04650 -141.70650 70.13500 -141.70650 71.12000 -141.70650 87.36850 -141.70650 88.87850
+    -142.34150 89.51350 -141.07150 89.51350 -140.43650 89.51350 -139.80150 89.51350 -138.40150 89.51350
+    -137.80150 89.51350 -134.08650 89.51350 -132.81650 89.51350 -132.30850 89.51350 -130.27650 89.51350
+    -128.91950 89.51350 -128.31950 89.51350 -126.46650 89.51350 -125.70450 89.51350 -149.22500 89.51350
+    -123.52500 89.51350 -112.67000 89.51350 -112.09500 89.51350 -109.33350 89.51350 -109.15500 89.51350
+    -107.65000 89.51350 -108.28500 90.14850 -108.28500 93.38000 -108.28500 93.55850 -108.28500 103.50500
+    -108.28500 104.10500 -108.28500 104.28350 -108.28500 104.61000 -108.28500 104.78850
+    -108.28500 105.21000 -108.28500 105.84500 -107.25000 106.88000) (net "UMIDADE E TEMPERATURA")
+   (type protect))
+  (via PS8 -146.05000 71.12000 (net "#00004"))
+  (via PS8 -131.54650 56.52850 (net "#00009"))
+  (via PS8 -125.83150 59.70350 (net "#00009"))
+  (via PS8 -138.53150 91.45350 (net "#00053"))
+  (via PS8 -131.54650 103.51850 (net "#00060"))
+  (via PS8 -131.54650 93.99350 (net "#00060"))
+  (via PS8 -134.08650 93.99350 (net "#00060"))
+  (via PS8 -130.27650 97.16850 (net "#00069"))
+  (via PS8 -82.55000 86.36000 (net "#00101"))
+  (via PS8 -92.71000 86.36000 (net "#00101"))
+  (via PS8 -97.15500 109.22000 (net "ABRE CORINA DIREITA"))
+  (via PS8 -129.00650 74.94350 (net "ABRE CORTINA DIREITA OPT"))
+  (via PS8 -126.46650 65.41850 (net "ABRE CORTINA DIREITA OPT"))
+  (via PS8 -94.61500 75.56500 (net "ABRE CORTINA DIREITA OPT"))
+  (via PS8 -102.23500 69.85000 (net "ABRE CORTINA ESQUERDA"))
+  (via PS8 -85.09000 81.28000 (net "ABRE CORTINA ESQUERDA"))
+  (via PS8 -102.23500 80.01000 (net "ABRE CORTINA ESQUERDA OPT"))
+  (via PS8 -107.31500 88.26500 (net "ABRE CORTINA ESQUERDA OPT"))
+  (via PS8 -131.44500 81.91500 (net "ABRE CORTINA ESQUERDA OPT"))
+  (via PS8 -131.44500 74.29500 (net "ABRE CORTINA ESQUERDA OPT"))
+  (via PS8 -100.33000 62.86500 (net "ALERTA COMIDA SILO OPT"))
+  (via PS8 -96.52000 69.85000 (net "ALERTA COMIDA SILO OPT"))
+  (via PS8 -133.98500 62.86500 (net "D5"))
+  (via PS8 -107.31500 115.57000 (net "FECHA CORTINA DIREITA"))
+  (via PS8 -88.26500 95.88500 (net "FECHA CORTINA ESQUERDA"))
+  (via PS8 -142.97650 65.41850 (net "FECHA CORTINA ESQUERDA OPT"))
+  (via PS8 -82.55000 85.09000 (net "FECHA CORTINA ESQUERDA OPT"))
+  (via PS8 -138.53150 64.27550 (net "GND"))
+  (via PS8 -83.82000 100.96500 (net "LAMPADA ALERTA SILO"))
+  (via PS8 -92.71000 71.75500 (net "MOTOR ALIMENTACAO"))
+  (via PS8 -106.68000 78.74000 (net "MOTOR ALIMENTACAO"))
+  (via PS8 -106.68000 71.12000 (net "MOTOR ALIMENTACAO"))
+  (via PS8 -135.25500 104.77500 (net "MOTOR ALIMENTACAO OPT"))
+  (via PS8 -107.95000 109.85500 (net "MOTOR ALIMENTACAO OPT"))
+  (via PS8 -107.95000 107.31500 (net "MOTOR ALIMENTACAO OPT"))
+  (via PS8 -95.88500 100.96500 (net "MOTOR ALIMENTACAO OPT"))
+  (via PS8 -144.24650 69.22850 (net "MOTOR EXAUSTOR FIM"))
+  (via PS8 -126.46650 90.81850 (net "MOTOR EXAUSTOR INICIO"))
+  (via PS8 -98.42500 97.15500 (net "MOTOR EXAUSTOR INICIO"))
+  (via PS8 -147.32000 55.24500 (net "RS"))
+  (via PS8 -99.06000 73.66000 (net "VCC/VDD"))
+  (via PS8 -94.61500 94.61500 (net "VCC/VDD"))
+ )
+)
