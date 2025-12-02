@@ -80,1078 +80,1299 @@
    (Net #00000 
    (rule
    )
-   (wire (path BOT 25400  -14819000 9104000 -13837000 9104000 -13837000 6667500
-     -13962000 6667500 -13962000 6519000)
-    (connect (terminal pin U1-12) (terminal pin C1-1))
+   (wire (path BOT 25400  -11811000 8255000 -11811000 11303000 -11470000 11303000
+     -11470000 11590000)
+    (connect (terminal via) (terminal pin C1-1))
    )
-   (wire (path BOT 25400  -14478000 5715000 -13962000 5715000 -13962000 6519000)
+   (wire (path TOP 25400  -12636500 8255000 -11811000 8255000)
+    (connect (terminal via) (terminal via))
+   )
+   (wire (path BOT 25400  -12769000 8234000 -12769000 8128000 -12636500 8128000
+     -12636500 8255000)
+    (connect (terminal pin U1-12) (terminal via))
+   )
+   (wire (path BOT 25400  -11465000 12122000 -11465000 11811000 -11470000 11811000
+     -11470000 11590000)
     (connect (terminal pin X1-0) (terminal pin C1-1))
    )
+   (via $VIA#0_SIGNAL -11811000 8255000)
+   (via $VIA#0_SIGNAL -12636500 8255000)
    )
    (Net #00002 
    (rule
    )
-   (wire (path BOT 25400  -14819000 8850000 -14477999 8850000 -14477999 6950000)
-    (connect (terminal pin U1-13) (terminal wire))
+   (wire (path BOT 25400  -11973000 12122000 -12326000 12122000 -12326000 11610000)
+    (connect (terminal pin X1-1) (terminal pin C2-1))
    )
-   (wire (path BOT 25400  -14477999 6950000 -14668500 6950000 -14668500 6540500
-     -14478000 6540500 -14478000 6223000)
-    (connect (terminal wire) (terminal pin X1-1))
+   (wire (path BOT 25400  -11811000 8001000 -11887200 8001000 -11887200 11303000
+     -12326000 11303000 -12326000 11610000)
+    (connect (terminal via) (terminal pin C2-1))
    )
-   (wire (path BOT 25400  -14477999 6950000 -13964000 6950000)
-    (connect (terminal wire) (terminal pin C2-1))
+   (wire (path TOP 25400  -12636500 8001000 -12636500 7981950 -11938000 7981950
+     -11938000 8001000 -11811000 8001000)
+    (connect (terminal via) (terminal via))
    )
+   (wire (path BOT 25400  -12769000 7980000 -12769000 7874000 -12636500 7874000
+     -12636500 8001000)
+    (connect (terminal pin U1-13) (terminal via))
+   )
+   (via $VIA#0_SIGNAL -11811000 8001000)
+   (via $VIA#0_SIGNAL -12636500 8001000)
    )
    (Net #00004 
    (rule
    )
-   (wire (path TOP 25400  -14605000 7112000 -14579000 7112000 -14579000 6907000)
+   (wire (path TOP 25400  -12446000 11811000 -12360000 11811000 -12360000 12110000)
     (connect (terminal via) (terminal smd C3-1))
    )
-   (wire (path BOT 25400  -14819000 12152000 -14922500 12152000 -14922500 8699500
-     -14605000 8699500 -14605000 7112000)
+   (wire (path BOT 25400  -12769000 11282000 -12769000 11811000 -12446000 11811000)
     (connect (terminal pin U1-0) (terminal via))
    )
-   (via $VIA#0_SIGNAL -14605000 7112000)
-   )
-   (Net #00008 
-   (rule
-   )
-   (wire (path TOP 25400  -12989000 11463000 -12700000 11463000 -12700000 11620500
-     -11684000 11620500 -11684000 12382500 -10668000 12382500 -10668000 12240200
-     -10400000 12240200)
-    (connect (terminal pin D5-1) (terminal pin Q4-0))
-   )
-   (wire (path BOT 25400  -11959000 10288000 -12478404 10288000 -12478404 11463000
-     -12989000 11463000)
-    (connect (terminal pin D4-0) (terminal pin D5-1))
-   )
-   (wire (path BOT 25400  -10409000 8366800 -10604500 8366800 -10604500 9588500
-     -10223500 9588500 -10223500 11684000 -10541000 11684000 -10541000 12240200
-     -10400000 12240200)
-    (connect (terminal pin Q8-2) (terminal pin Q4-0))
-   )
+   (via $VIA#0_SIGNAL -12446000 11811000)
    )
    (Net #00009 
    (rule
    )
-   (wire (path TOP 25400  -12989000 12242000 -12622171 12242000 -12622171 11852000
-     -11977000 11852000)
-    (connect (terminal pin D6-1) (terminal pin D7-0))
+   (wire (path BOT 25400  -11947000 4826000 -11684000 4826000 -11684000 7620000)
+    (connect (terminal pin J10-0) (terminal wire))
    )
-   (wire (path BOT 25400  -10408000 6687200 -10413000 6687200 -10413000 6986800)
-    (connect (terminal pin Q6-0) (terminal pin Q5-2))
+   (wire (path TOP 25400  -13793650 10225850 -13017500 10225850 -13017500 10160000
+     -12509500 10160000 -12509500 10287000 -11684000 10287000)
+    (connect (terminal pin D4-0) (terminal via))
    )
-   (wire (path BOT 25400  -11430000 5715000 -11506200 5715000 -11506200 11423003
-     -11557000 11423003 -11557000 11852000 -11977000 11852000)
-    (connect (terminal via) (terminal pin D7-0))
+   (wire (path BOT 25400  -13970000 11239500 -13970000 10225850 -13793650 10225850)
+    (connect (terminal via) (terminal pin D4-0))
    )
-   (wire (path TOP 25400  -10858500 6032500 -10858500 5270500 -12128500 5270500
-     -12128500 5715000 -11430000 5715000)
+   (wire (path TOP 25400  -14668500 11239500 -13970000 11239500)
     (connect (terminal via) (terminal via))
    )
-   (wire (path BOT 25400  -10413000 6986800 -10795000 6986800 -10795000 6032500
-     -10858500 6032500)
+   (wire (path BOT 25400  -14823650 11400850 -14823650 11239500 -14668500 11239500)
+    (connect (terminal pin D5-1) (terminal via))
+   )
+   (wire (path TOP 25400  -10985500 8128000 -11366500 8128000 -11366500 7747000
+     -11684000 7747000)
+    (connect (terminal via) (terminal via))
+   )
+   (wire (path BOT 25400  -11684000 7747000 -11684000 7620000)
+    (connect (terminal via) (terminal wire))
+   )
+   (wire (path BOT 25400  -10819000 8366800 -10985500 8366800 -10985500 8128000)
+    (connect (terminal pin Q8-2) (terminal via))
+   )
+   (wire (path TOP 25400  -11112500 11938000 -11112500 12240200 -10810000 12240200)
+    (connect (terminal via) (terminal pin Q4-0))
+   )
+   (wire (path BOT 25400  -11684000 10287000 -11684000 10414000 -11112500 10414000
+     -11112500 11938000)
+    (connect (terminal via) (terminal via))
+   )
+   (wire (path BOT 25400  -11684000 10287000 -11684000 7747000)
+    (connect (terminal via) (terminal via))
+   )
+   (via $VIA#0_SIGNAL -13970000 11239500)
+   (via $VIA#0_SIGNAL -14668500 11239500)
+   (via $VIA#0_SIGNAL -11684000 7747000)
+   (via $VIA#0_SIGNAL -10985500 8128000)
+   (via $VIA#0_SIGNAL -11112500 11938000)
+   (via $VIA#0_SIGNAL -11684000 10287000)
+   )
+   (Net #00011 
+   (rule
+   )
+   (wire (path TOP 25400  -14823650 12179850 -14339207 12179850 -14339207 11789850
+     -13811650 11789850)
+    (connect (terminal pin D6-1) (terminal pin D7-0))
+   )
+   (wire (path TOP 25400  -10823000 6986800 -11049000 6986800 -11049000 7366000
+     -12446000 7366000)
     (connect (terminal pin Q5-2) (terminal via))
    )
-   (via $VIA#0_SIGNAL -11430000 5715000)
-   (via $VIA#0_SIGNAL -10858500 6032500)
+   (wire (path BOT 25400  -12446000 7366000 -12446000 7112000)
+    (connect (terminal via) (terminal wire))
+   )
+   (wire (path BOT 25400  -10823000 6986800 -10818000 6986800 -10818000 6687200)
+    (connect (terminal pin Q5-2) (terminal pin Q6-0))
+   )
+   (wire (path TOP 25400  -12319000 5270500 -12573000 5270500 -12573000 4699000
+     -12128500 4699000 -12128500 5026000 -11947000 5026000)
+    (connect (terminal via) (terminal pin J10-1))
+   )
+   (wire (path BOT 25400  -12446000 7112000 -12446000 6413500 -12382500 6413500
+     -12382500 5270500 -12319000 5270500)
+    (connect (terminal wire) (terminal via))
+   )
+   (wire (path BOT 25400  -13811650 11789850 -13525500 11789850 -13525500 11620500
+     -12890500 11620500 -12890500 10414000 -12509500 10414000 -12509500 8953500
+     -12446000 8953500 -12446000 7366000)
+    (connect (terminal pin D7-0) (terminal via))
+   )
+   (via $VIA#0_SIGNAL -12446000 7366000)
+   (via $VIA#0_SIGNAL -12319000 5270500)
+   )
+   (Net #00024 
+   (rule
+   )
+   )
+   (Net #00026 
+   (rule
+   )
    )
    (Net #00027 
    (rule
    )
-   )
-   (Net #00028 
-   (rule
-   )
-   (wire (path TOP 25400  -11934000 8329000 -12255500 8329000 -12255500 8509000
-     -13144500 8509000 -13144500 8445500 -13462000 8445500 -13462000 9461500
-     -13144500 9461500 -13144500 9334500 -11303000 9334500 -11303000 9612500
-     -10922000 9612500 -10922000 9774800 -10402000 9774800)
-    (connect (terminal pin D1-0) (terminal pin Q1-2))
+   (wire (path TOP 25400  -10812000 9774800 -10985500 9774800 -10985500 10160000
+     -11430000 10160000 -11430000 9652000 -12954000 9652000 -12954000 8890000
+     -13428803 8890000 -13428803 8266850 -13768650 8266850)
+    (connect (terminal pin Q1-2) (terminal pin D1-0))
    )
    )
    (Net #00032 
    (rule
    )
-   (wire (path TOP 25400  -8076000 8003000 -8699500 8003000 -8699500 8128000
-     -8953500 8128000 -8953500 8191500 -9372000 8191500 -9372000 8048000)
-    (connect (terminal pin U5-0) (terminal pin R8-1))
+   (wire (path TOP 25400  -9782000 8048000 -9782000 8191500 -9398000 8191500
+     -9398000 8128000 -8763000 8128000 -8763000 8003000 -8486000 8003000)
+    (connect (terminal pin R8-1) (terminal pin U5-0))
    )
    )
    (Net #00040 
    (rule
    )
+   (wire (path BOT 25400  -9241000 9299000 -9398000 9299000 -9398000 8826500
+     -9528000 8826500 -9528000 8043000)
+    (connect (terminal pin U3-0) (terminal pin R2-1))
    )
-   (Net #00041 
+   )
+   (Net #00047 
    (rule
    )
-   (wire (path TOP 25400  -11939000 6315000 -11426054 6315000 -11426054 6858000
-     -10858500 6858000 -10858500 7672800 -10411000 7672800)
-    (connect (terminal pin D3-0) (terminal pin Q3-2))
-   )
-   )
-   (Net #00046 
-   (rule
-   )
-   (wire (path BOT 25400  -9118000 8043000 -9118000 8318500 -8953500 8318500
-     -8953500 9299000 -8831000 9299000)
-    (connect (terminal pin R2-1) (terminal pin U3-0))
-   )
-   )
-   (Net #00052 
-   (rule
-   )
-   (wire (path BOT 25400  -10407000 5981200 -10668000 5981200 -10668000 5461000
-     -11557000 5461000 -11557000 11075000 -11967000 11075000)
-    (connect (terminal pin Q9-0) (terminal pin D8-0))
-   )
-   (wire (path TOP 25400  -12979000 10683000 -12293077 10683000 -12293077 11075000
-     -11967000 11075000)
-    (connect (terminal pin D2-1) (terminal pin D8-0))
-   )
-   (wire (path TOP 25400  -10400000 11147000 -10922000 11147000 -10922000 11017433
-     -11176000 11017433 -11176000 11075000 -11967000 11075000)
+   (wire (path TOP 25400  -10810000 11147000 -12954000 11147000 -12954000 10955287
+     -13398500 10955287 -13398500 11012850 -13801650 11012850)
     (connect (terminal pin Q10-2) (terminal pin D8-0))
    )
+   (wire (path TOP 25400  -14813650 10620850 -14343931 10620850 -14343931 11012850
+     -13801650 11012850)
+    (connect (terminal pin D2-1) (terminal pin D8-0))
    )
-   (Net #00053 
+   (wire (path BOT 25400  -10520000 4855000 -10668000 4855000 -10668000 5981200
+     -10817000 5981200)
+    (connect (terminal pin J9-0) (terminal pin Q9-0))
+   )
+   (wire (path BOT 25400  -10810000 11147000 -10604500 11147000 -10604500 6159500
+     -10817000 6159500 -10817000 5981200)
+    (connect (terminal pin Q10-2) (terminal pin Q9-0))
+   )
+   )
+   (Net #00049 
    (rule
    )
-   (wire (path TOP 25400  -12959000 9126000 -13144500 9126000 -13144500 9207500
-     -13398500 9207500 -13398500 8699500 -13144500 8699500 -13144500 8572500
-     -12255500 8572500 -12255500 8739000 -11936000 8739000)
-    (connect (terminal pin D9-1) (terminal pin D10-0))
+   (wire (path TOP 25400  -12382500 10160000 -12382500 9906000 -13017500 9906000
+     -13017500 9550350 -13303949 9550350 -13303949 9525000 -13589000 9525000
+     -13589000 9271000 -13970000 9271000 -13970000 8890000)
+    (connect (terminal via) (terminal wire))
    )
-   (wire (path TOP 25400  -12128500 9207500 -12128500 9126000 -12959000 9126000)
-    (connect (terminal via) (terminal pin D9-1))
+   (wire (path BOT 25400  -10520000 5055000 -10520000 5334000 -10528300 5334000
+     -10528300 11407565 -10604500 11407565 -10604500 11684000)
+    (connect (terminal pin J9-1) (terminal via))
    )
-   (wire (path BOT 25400  -10096500 11811000 -10096500 12419260 -12192000 12419260
-     -12192000 12319000 -12255500 12319000 -12255500 10477500 -11802450 10477500
-     -11802450 10096500 -12128500 10096500 -12128500 9207500)
-    (connect (terminal wire) (terminal via))
+   (wire (path TOP 25400  -11557000 10160000 -12382500 10160000)
+    (connect (terminal via) (terminal via))
    )
-   (wire (path BOT 25400  -10096500 11811000 -10096500 9062800 -10405000 9062800)
-    (connect (terminal wire) (terminal pin Q2-2))
+   (wire (path BOT 25400  -10604500 11684000 -11049000 11684000 -11049000 10160000
+     -11557000 10160000)
+    (connect (terminal via) (terminal via))
    )
-   (wire (path BOT 25400  -9479000 11812800 -10096500 11812800 -10096500 11811000)
-    (connect (terminal pin Q7-0) (terminal wire))
+   (wire (path TOP 25400  -9889000 11812800 -10604500 11812800 -10604500 11684000)
+    (connect (terminal pin Q7-0) (terminal via))
    )
-   (via $VIA#0_SIGNAL -12128500 9207500)
+   (wire (path TOP 25400  -13770650 8676850 -13770650 8890000 -13970000 8890000)
+    (connect (terminal pin D10-0) (terminal wire))
    )
-   (Net #00060 
+   (wire (path TOP 25400  -12382500 9144000 -11112500 9144000 -11112500 9062800
+     -10815000 9062800)
+    (connect (terminal via) (terminal pin Q2-2))
+   )
+   (wire (path BOT 25400  -12382500 10160000 -12382500 9144000)
+    (connect (terminal via) (terminal via))
+   )
+   (wire (path TOP 25400  -13970000 8890000 -14478000 8890000 -14478000 9063850
+     -14793650 9063850)
+    (connect (terminal wire) (terminal pin D9-1))
+   )
+   (via $VIA#0_SIGNAL -11557000 10160000)
+   (via $VIA#0_SIGNAL -12382500 9144000)
+   (via $VIA#0_SIGNAL -12382500 10160000)
+   (via $VIA#0_SIGNAL -10604500 11684000)
+   )
+   (Net #00055 
    (rule
    )
-   (wire (path TOP 25400  -12950000 7892000 -12950000 7683500 -12507622 7683500
-     -12507622 7498000 -11935000 7498000)
+   (wire (path BOT 25400  -13525500 7239000 -13525500 5207000 -12827000 5207000
+     -12827000 4829000 -12943000 4829000)
+    (connect (terminal wire) (terminal pin J7-0))
+   )
+   (wire (path TOP 25400  -14784650 7829850 -14784650 7620000 -14289620 7620000
+     -14289620 7435850 -13769650 7435850)
     (connect (terminal pin D19-1) (terminal pin D20-0))
    )
-   (wire (path BOT 25400  -11051000 9476200 -11176000 9476200 -11176000 10287000
-     -11050000 10287000 -11050000 10443800)
-    (connect (terminal pin Q22-2) (terminal pin Q21-0))
+   (wire (path BOT 25400  -13769650 7435850 -13769650 7239000 -13525500 7239000)
+    (connect (terminal pin D20-0) (terminal wire))
    )
-   (wire (path TOP 25400  -11430000 10414000 -11430000 10443800 -11050000 10443800)
-    (connect (terminal via) (terminal pin Q21-0))
+   (wire (path BOT 25400  -13184650 10381650 -13335000 10381650 -13335000 9414050
+     -13185650 9414050)
+    (connect (terminal pin Q21-0) (terminal pin Q22-2))
    )
-   (wire (path BOT 25400  -11430000 9461500 -11430000 10414000)
-    (connect (terminal via) (terminal via))
+   (wire (path TOP 25400  -13525500 9144000 -13525500 9414050 -13185650 9414050)
+    (connect (terminal via) (terminal pin Q22-2))
    )
-   (wire (path TOP 25400  -11684000 9461500 -11430000 9461500)
-    (connect (terminal via) (terminal via))
+   (wire (path BOT 25400  -13525500 7239000 -13525500 9144000)
+    (connect (terminal wire) (terminal via))
    )
-   (wire (path BOT 25400  -11935000 7498000 -11684000 7498000 -11684000 9461500)
-    (connect (terminal pin D20-0) (terminal via))
+   (via $VIA#0_SIGNAL -13525500 9144000)
    )
-   (via $VIA#0_SIGNAL -11430000 10414000)
-   (via $VIA#0_SIGNAL -11430000 9461500)
-   (via $VIA#0_SIGNAL -11684000 9461500)
-   )
-   (Net #00061 
+   (Net #00057 
    (rule
    )
-   (wire (path BOT 25400  -11946000 7099000 -11946000 7302500 -12255500 7302500
-     -12255500 9900000 -12967000 9900000)
-    (connect (terminal pin D22-0) (terminal pin D21-1))
+   (wire (path TOP 25400  -14033500 9779000 -14033500 10858500 -13589000 10858500
+     -13589000 10903418 -13017500 10903418 -13017500 10875600 -11112500 10875600
+     -11112500 10868200 -10819000 10868200)
+    (connect (terminal via) (terminal pin Q20-0))
    )
-   (wire (path TOP 25400  -10409000 10868200 -10922000 10868200 -10922000 10287000
-     -11557000 10287000 -11557000 10096500 -12636500 10096500 -12636500 9900000
-     -12967000 9900000)
-    (connect (terminal pin Q20-0) (terminal pin D21-1))
+   (wire (path BOT 25400  -14033500 9779000 -14160500 9779000 -14160500 12382500
+     -13462000 12382500 -13462000 12166050 -13183650 12166050)
+    (connect (terminal via) (terminal pin Q19-2))
    )
-   (wire (path BOT 25400  -11049000 12228200 -10604500 12228200 -10604500 10868200
-     -10409000 10868200)
-    (connect (terminal pin Q19-2) (terminal pin Q20-0))
+   (wire (path BOT 25400  -13780650 7036850 -13589000 7036850 -13589000 5143500
+     -13208000 5143500 -13208000 5029000 -12943000 5029000)
+    (connect (terminal pin D22-0) (terminal pin J7-1))
    )
+   (wire (path BOT 25400  -14033500 9779000 -14033500 7036850 -13780650 7036850)
+    (connect (terminal via) (terminal pin D22-0))
    )
-   (Net #00068 
+   (wire (path TOP 25400  -14801650 9837850 -14254499 9837850 -14254499 9779000
+     -14033500 9779000)
+    (connect (terminal pin D21-1) (terminal via))
+   )
+   (via $VIA#0_SIGNAL -14033500 9779000)
+   )
+   (Net #00063 
    (rule
    )
-   (wire (path TOP 25400  -12957000 5533000 -12354344 5533000 -12354344 5921000
-     -11941000 5921000)
-    (connect (terminal pin D23-1) (terminal pin D24-0))
+   (wire (path TOP 25400  -13775650 5858850 -14097000 5858850 -14097000 5651500
+     -14478000 5651500 -14478000 5470850 -14791650 5470850)
+    (connect (terminal pin D24-0) (terminal pin D23-1))
    )
-   (wire (path TOP 25400  -11941000 5921000 -11493500 5921000 -11493500 5990200
-     -11050000 5990200)
-    (connect (terminal pin D24-0) (terminal pin Q26-2))
+   (wire (path BOT 25400  -14791650 5470850 -14791650 4841000 -14495000 4841000)
+    (connect (terminal pin D23-1) (terminal pin J8-0))
    )
-   (wire (path BOT 25400  -11050000 6293800 -11050000 5990200)
-    (connect (terminal pin Q25-0) (terminal pin Q26-2))
+   (wire (path TOP 25400  -13184650 5928050 -13398500 5928050 -13398500 5858850
+     -13775650 5858850)
+    (connect (terminal pin Q26-2) (terminal pin D24-0))
+   )
+   (wire (path BOT 25400  -13184650 5928050 -13184650 6231650)
+    (connect (terminal pin Q26-2) (terminal pin Q25-0))
    )
    )
-   (Net #00069 
+   (Net #00065 
    (rule
    )
-   (wire (path BOT 25400  -12961000 9511000 -12319000 9511000 -12319000 6702000
-     -11941000 6702000)
-    (connect (terminal pin D25-1) (terminal pin D26-0))
+   (wire (path BOT 25400  -14414500 7366000 -14414500 7175500 -14495000 7175500
+     -14495000 5041000)
+    (connect (terminal wire) (terminal pin J8-1))
    )
-   (wire (path TOP 25400  -11303000 9779000 -11430000 9779000 -11430000 9715500
-     -12192000 9715500 -12192000 9511000 -12961000 9511000)
-    (connect (terminal via) (terminal pin D25-1))
+   (wire (path BOT 25400  -14414500 7366000 -14414500 9652000)
+    (connect (terminal wire) (terminal via))
    )
-   (wire (path BOT 25400  -11303000 9779000 -11303000 11539200 -11051000 11539200)
-    (connect (terminal via) (terminal pin Q23-2))
+   (wire (path TOP 25400  -14414500 9652000 -14287500 9652000)
+    (connect (terminal via) (terminal wire))
    )
-   (wire (path TOP 25400  -11303000 9779000 -11176000 9779000 -11176000 9748800
-     -11059000 9748800)
-    (connect (terminal via) (terminal pin Q24-0))
+   (wire (path BOT 25400  -14414500 7366000 -14097000 7366000)
+    (connect (terminal wire) (terminal wire))
    )
-   (via $VIA#0_SIGNAL -11303000 9779000)
+   (wire (path BOT 25400  -14097000 7366000 -14097000 6639850 -13775650 6639850)
+    (connect (terminal wire) (terminal pin D26-0))
    )
-   (Net #00078 
+   (wire (path TOP 25400  -14795650 9448850 -14795650 9652000 -14414500 9652000)
+    (connect (terminal pin D25-1) (terminal via))
+   )
+   (wire (path TOP 25400  -13193650 9686650 -13398500 9686650 -13398500 9652000
+     -14287500 9652000)
+    (connect (terminal pin Q24-0) (terminal wire))
+   )
+   (wire (path BOT 25400  -13185650 11477050 -12954000 11477050 -12954000 9686650
+     -13193650 9686650)
+    (connect (terminal pin Q23-2) (terminal pin Q24-0))
+   )
+   (via $VIA#0_SIGNAL -14414500 9652000)
+   )
+   (Net #00072 
    (rule
    )
+   (wire (path TOP 25400  -13185650 8040050 -12890500 8040050 -12890500 8128000
+     -12319000 8128000 -12319000 8064500)
+    (connect (terminal pin Q11-2) (terminal via))
    )
-   (Net #00083 
+   (wire (path BOT 25400  -12319000 8064500 -12319000 5397500 -12192000 5397500
+     -12192000 4820000 -12443000 4820000)
+    (connect (terminal via) (terminal pin J11-0))
+   )
+   (via $VIA#0_SIGNAL -12319000 8064500)
+   )
+   (Net #00077 
    (rule
    )
+   (wire (path BOT 25400  -13185650 8722050 -13398500 8722050 -13398500 5270500
+     -12636500 5270500 -12636500 4699000 -11239500 4699000 -11239500 4845000
+     -10985000 4845000)
+    (connect (terminal pin Q12-2) (terminal pin J12-0))
    )
-   (Net #00088 
+   )
+   (Net #00082 
    (rule
    )
+   (wire (path TOP 25400  -14224000 7239000 -13589000 7239000 -13589000 7338050
+     -13184650 7338050)
+    (connect (terminal via) (terminal pin Q13-2))
    )
-   (Net #00093 
+   (wire (path BOT 25400  -13987000 4841000 -14224000 4841000 -14224000 7239000)
+    (connect (terminal pin J13-0) (terminal via))
+   )
+   (via $VIA#0_SIGNAL -14224000 7239000)
+   )
+   (Net #00087 
    (rule
    )
-   (wire (path BOT 25400  -9407000 6813000 -9407000 6667500 -9017000 6667500
-     -9017000 7328000 -8699500 7328000 -8699500 7446471 -8585200 7446471
-     -8585200 8412356 -8572500 8412356 -8572500 11167000 -8828000 11167000)
+   (wire (path BOT 25400  -9817000 6813000 -9817000 7620000 -8953500 7620000
+     -8953500 11167000 -9238000 11167000)
     (connect (terminal pin R7-1) (terminal pin U4-0))
    )
    )
-   (Net #00101 
+   (Net #00095 
    (rule
    )
-   (wire (path BOT 25400  -8255000 8636000 -8255000 11696000 -8073000 11696000)
+   (wire (path TOP 25400  -8763000 11366500 -8763000 11378622 -8483000 11378622
+     -8483000 11696000)
     (connect (terminal via) (terminal pin U6-0))
    )
-   (wire (path TOP 25400  -9271000 8636000 -8255000 8636000)
+   (wire (path BOT 25400  -8763000 8382000 -8763000 11366500)
     (connect (terminal via) (terminal via))
    )
-   (wire (path BOT 25400  -9620000 8043000 -9620000 8636000 -9271000 8636000)
+   (wire (path TOP 25400  -10030000 8043000 -10030000 8382000 -8763000 8382000)
     (connect (terminal pin R11-1) (terminal via))
    )
-   (via $VIA#0_SIGNAL -8255000 8636000)
-   (via $VIA#0_SIGNAL -9271000 8636000)
+   (via $VIA#0_SIGNAL -8763000 11366500)
+   (via $VIA#0_SIGNAL -8763000 8382000)
    )
-   (Net #00109 
+   (Net #00103 
    (rule
    )
-   (wire (path BOT 25400  -9600000 9270000 -9600000 9398000 -10033000 9398000
-     -10033000 6477000 -9855000 6477000 -9855000 6363000)
+   (wire (path BOT 25400  -10010000 9270000 -10010000 9398000 -10477500 9398000
+     -10477500 6363000 -10265000 6363000)
     (connect (terminal pin R13-1) (terminal pin U7-0))
    )
    )
-   (Net #00117 
+   (Net #00111 
    (rule
    )
-   (wire (path TOP 25400  -8069000 9857000 -8069000 9715500 -7937500 9715500
-     -7937500 8382000 -9864000 8382000 -9864000 8039000)
-    (connect (terminal pin U8-0) (terminal pin R15-1))
+   (wire (path TOP 25400  -9652000 8572500 -9652000 8636000 -10274000 8636000
+     -10274000 8039000)
+    (connect (terminal via) (terminal pin R15-1))
    )
+   (wire (path BOT 25400  -9652000 8826500 -9652000 8572500)
+    (connect (terminal via) (terminal via))
    )
-   (Net #00125 
+   (wire (path TOP 25400  -8479000 9857000 -9017000 9857000 -9017000 8918000
+     -9398000 8918000 -9398000 8826500 -9652000 8826500)
+    (connect (terminal pin U8-0) (terminal via))
+   )
+   (via $VIA#0_SIGNAL -9652000 8572500)
+   (via $VIA#0_SIGNAL -9652000 8826500)
+   )
+   (Net #00119 
    (rule
    )
-   (wire (path TOP 25400  -8058000 6128000 -8318500 6128000 -8318500 5969000
-     -9637000 5969000 -9637000 6809000)
+   (wire (path TOP 25400  -8468000 6128000 -8699500 6128000 -8699500 5969000
+     -9779000 5969000 -9779000 6350000 -10047000 6350000 -10047000 6809000)
     (connect (terminal pin U9-0) (terminal pin R17-1))
    )
    )
-   (Net #00133 
+   (Net #00127 
    (rule
    )
-   (wire (path BOT 25400  -8817000 7455000 -9162000 7455000 -9162000 6803000)
-    (connect (terminal pin U10-0) (terminal pin R19-1))
+   (wire (path BOT 25400  -9572000 6803000 -9572000 7465000 -9247000 7465000)
+    (connect (terminal pin R19-1) (terminal pin U10-0))
    )
    )
    (Net "ABRE CORINA DIREITA" 
    (rule
    )
-   (wire (path BOT 25400  -10858500 9952000 -10858500 9525000 -10845800 9525000
-     -10845800 6497000 -11050000 6497000)
-    (connect (terminal wire) (terminal pin Q25-1))
+   (wire (path TOP 25400  -10265000 11536000 -10265000 11684000 -9715500 11684000
+     -9715500 12065000 -8953500 12065000 -8953500 10913000 -8476000 10913000)
+    (connect (terminal pin R10-0) (terminal pin U4-4))
    )
-   (wire (path TOP 25400  -10409000 10665000 -9715500 10665000 -9715500 10922000)
-    (connect (terminal pin Q20-1) (terminal via))
+   (wire (path TOP 25400  -13184650 10584850 -13017500 10584850 -13017500 10665000
+     -10819000 10665000)
+    (connect (terminal pin Q21-1) (terminal pin Q20-1))
    )
-   (wire (path BOT 25400  -9715500 10922000 -9855000 10922000 -9855000 11536000)
-    (connect (terminal via) (terminal pin R10-0))
+   (wire (path TOP 25400  -10287000 10858500 -10668000 10858500 -10668000 10665000
+     -10819000 10665000)
+    (connect (terminal via) (terminal pin Q20-1))
    )
-   (wire (path BOT 25400  -10409000 10665000 -10541000 10665000 -10541000 10604500
-     -10858500 10604500)
-    (connect (terminal pin Q20-1) (terminal wire))
+   (wire (path BOT 25400  -10265000 11536000 -10265000 10858500 -10287000 10858500)
+    (connect (terminal pin R10-0) (terminal via))
    )
-   (wire (path TOP 25400  -8066000 10913000 -8318500 10913000 -8318500 11049000
-     -9715500 11049000 -9715500 10922000)
-    (connect (terminal pin U4-4) (terminal via))
+   (wire (path TOP 25400  -13525500 10731500 -13525500 10584850 -13184650 10584850)
+    (connect (terminal via) (terminal pin Q21-1))
    )
-   (wire (path BOT 25400  -10858500 10604500 -11050000 10604500 -11050000 10647000)
-    (connect (terminal wire) (terminal pin Q21-1))
+   (wire (path BOT 25400  -13184650 6434850 -13069325 6434850 -13069325 8890000
+     -13449300 8890000 -13449300 9240924 -13525500 9240924 -13525500 10731500)
+    (connect (terminal pin Q25-1) (terminal via))
    )
-   (wire (path BOT 25400  -10858500 9952000 -10858500 10604500)
-    (connect (terminal wire) (terminal wire))
+   (wire (path BOT 25400  -13184650 10584850 -13017500 10584850 -13017500 9889850
+     -13193650 9889850)
+    (connect (terminal pin Q21-1) (terminal pin Q24-1))
    )
-   (wire (path BOT 25400  -10858500 9952000 -11059000 9952000)
-    (connect (terminal wire) (terminal pin Q24-1))
-   )
-   (via $VIA#0_SIGNAL -9715500 10922000)
+   (via $VIA#0_SIGNAL -10287000 10858500)
+   (via $VIA#0_SIGNAL -13525500 10731500)
    )
    (Net "ABRE CORTINA DIREITA OPT" 
    (rule
    )
-   (wire (path TOP 25400  -11176000 7556500 -11176000 7326000 -13295000 7326000)
-    (connect (terminal via) (terminal pin U1-20))
-   )
-   (wire (path BOT 25400  -10922000 6604000 -10922000 6858000 -11176000 6858000
-     -11176000 7556500)
-    (connect (terminal via) (terminal via))
-   )
-   (wire (path TOP 25400  -9461500 7556500 -10795000 7556500 -10795000 6604000
-     -10922000 6604000)
-    (connect (terminal via) (terminal via))
-   )
-   (wire (path BOT 25400  -9407000 7829000 -9407000 7556500 -9461500 7556500)
+   (wire (path TOP 25400  -9817000 7829000 -9817000 7556500 -11112500 7556500)
     (connect (terminal pin R7-0) (terminal via))
    )
-   (via $VIA#0_SIGNAL -11176000 7556500)
-   (via $VIA#0_SIGNAL -10922000 6604000)
-   (via $VIA#0_SIGNAL -9461500 7556500)
+   (wire (path BOT 25400  -11112500 7556500 -11112500 7620000 -11366500 7620000
+     -11366500 6604000 -11245000 6604000 -11245000 6456000)
+    (connect (terminal via) (terminal pin U1-20))
+   )
+   (via $VIA#0_SIGNAL -11112500 7556500)
    )
    (Net "ABRE CORTINA ESQUERDA" 
    (rule
    )
-   (wire (path BOT 25400  -9377000 11536000 -9377000 11303000 -8509000 11303000
-     -8509000 8128000)
-    (connect (terminal pin R9-0) (terminal via))
+   (wire (path BOT 25400  -9787000 11536000 -9787000 11049000 -9017000 11049000
+     -9017000 8257000 -9248000 8257000)
+    (connect (terminal pin R9-0) (terminal pin U5-4))
    )
-   (wire (path BOT 25400  -10407000 5778000 -10287000 5778000 -10287000 6477000)
-    (connect (terminal pin Q9-1) (terminal wire))
+   (wire (path BOT 25400  -11811000 6604000 -11747500 6604000 -11747500 7429500
+     -11811000 7429500 -11811000 7874000 -11734800 7874000 -11734800 8765292
+     -11760200 8765292 -11760200 10531383 -11747500 10531383 -11747500 11112500
+     -11366500 11112500 -11366500 11430000 -11303000 11430000 -11303000 12037000
+     -10810000 12037000)
+    (connect (terminal via) (terminal pin Q4-1))
    )
-   (wire (path BOT 25400  -9377000 11536000 -9364700 11536000 -9364700 12016000
-     -9479000 12016000)
-    (connect (terminal pin R9-0) (terminal pin Q7-1))
-   )
-   (wire (path TOP 25400  -8509000 8128000 -8509000 8257000 -8838000 8257000)
-    (connect (terminal via) (terminal pin U5-4))
-   )
-   (wire (path TOP 25400  -10223500 6985000 -10223500 7239000 -9675294 7239000
-     -9675294 7328000 -8382000 7328000 -8382000 6794500 -7937500 6794500
-     -7937500 8128000 -8509000 8128000)
+   (wire (path TOP 25400  -10985500 6223000 -10985500 6604000 -11811000 6604000)
     (connect (terminal via) (terminal via))
    )
-   (wire (path BOT 25400  -10287000 6477000 -10287000 6985000 -10223500 6985000)
-    (connect (terminal wire) (terminal via))
+   (wire (path BOT 25400  -10985500 6223000 -10985500 5778000 -10817000 5778000)
+    (connect (terminal via) (terminal pin Q9-1))
    )
-   (wire (path TOP 25400  -10400000 12037000 -9969500 12037000 -9969500 12016000
-     -9479000 12016000)
+   (wire (path BOT 25400  -9889000 12016000 -9715500 12016000 -9715500 11684000
+     -9787000 11684000 -9787000 11536000)
+    (connect (terminal pin Q7-1) (terminal pin R9-0))
+   )
+   (wire (path BOT 25400  -10818000 6484000 -10985500 6484000 -10985500 6223000)
+    (connect (terminal pin Q6-1) (terminal via))
+   )
+   (wire (path BOT 25400  -10810000 12037000 -10560267 12037000 -10560267 12016000
+     -9889000 12016000)
     (connect (terminal pin Q4-1) (terminal pin Q7-1))
    )
-   (wire (path BOT 25400  -10408000 6484000 -10408000 6477000 -10287000 6477000)
-    (connect (terminal pin Q6-1) (terminal wire))
-   )
-   (via $VIA#0_SIGNAL -10223500 6985000)
-   (via $VIA#0_SIGNAL -8509000 8128000)
+   (via $VIA#0_SIGNAL -11811000 6604000)
+   (via $VIA#0_SIGNAL -10985500 6223000)
    )
    (Net "ABRE CORTINA ESQUERDA OPT" 
    (rule
    )
-   (wire (path TOP 25400  -10223500 8001000 -10223500 8636000 -9372000 8636000
-     -9372000 9064000)
-    (connect (terminal via) (terminal pin R8-0))
+   (wire (path TOP 25400  -12769000 6710000 -12769000 6858000 -12573000 6858000
+     -12573000 7874000 -11620500 7874000 -11620500 8890000 -11112500 8890000
+     -11112500 8944650 -10604500 8944650 -10604500 8890000 -9782000 8890000
+     -9782000 9064000)
+    (connect (terminal pin U1-18) (terminal pin R8-0))
    )
-   (wire (path BOT 25400  -10731500 8826500 -10731500 8131714 -10541000 8131714
-     -10541000 7556500 -10223500 7556500 -10223500 8001000)
-    (connect (terminal via) (terminal via))
-   )
-   (wire (path TOP 25400  -13144500 8191500 -13144500 8128000 -11447131 8128000
-     -11447131 8900600 -10731500 8900600 -10731500 8826500)
-    (connect (terminal via) (terminal via))
-   )
-   (wire (path BOT 25400  -13144500 7429500 -13144500 8191500)
-    (connect (terminal via) (terminal via))
-   )
-   (wire (path TOP 25400  -14819000 7580000 -14541500 7580000 -14541500 7429500
-     -13144500 7429500)
-    (connect (terminal pin U1-18) (terminal via))
-   )
-   (via $VIA#0_SIGNAL -10223500 8001000)
-   (via $VIA#0_SIGNAL -10731500 8826500)
-   (via $VIA#0_SIGNAL -13144500 8191500)
-   (via $VIA#0_SIGNAL -13144500 7429500)
    )
    (Net "ALERTA COMIDA SILO OPT" 
    (rule
    )
-   (wire (path BOT 25400  -10033000 6286500 -10033000 5334000 -12382500 5334000
-     -12382500 9358000 -13295000 9358000)
-    (connect (terminal via) (terminal pin U1-28))
+   (wire (path TOP 25400  -11245000 8488000 -11112500 8488000 -11112500 8228350
+     -10705700 8228350 -10705700 8107933 -10668000 8107933 -10668000 7683500
+     -10047000 7683500 -10047000 7825000)
+    (connect (terminal pin U1-28) (terminal pin R17-0))
    )
-   (wire (path TOP 25400  -9652000 6985000 -10033000 6985000 -10033000 6286500)
-    (connect (terminal via) (terminal via))
-   )
-   (wire (path BOT 25400  -9637000 7825000 -9637000 6985000 -9652000 6985000)
-    (connect (terminal pin R17-0) (terminal via))
-   )
-   (via $VIA#0_SIGNAL -10033000 6286500)
-   (via $VIA#0_SIGNAL -9652000 6985000)
    )
    (Net "BOTAO ALIMENTACAO" 
    (rule
    )
-   )
-   (Net "BUZZER ALERTA SILO" 
-   (rule
+   (wire (path BOT 25400  -11245000 9504000 -11245000 9398000 -11112500 9398000
+     -11112500 9906000 -11557000 9906000 -11557000 5524500 -11475000 5524500
+     -11475000 5040000)
+    (connect (terminal pin U1-32) (terminal pin J6-1))
    )
    )
    (Net D4 
    (rule
    )
-   (wire (path TOP 25400  -13295000 7834000 -13525500 7834000 -13525500 7683500
-     -14922500 7683500 -14922500 4826000 -14014000 4826000 -14014000 4990000)
-    (connect (terminal pin U1-22) (terminal pin LCD1-10))
+   (wire (path TOP 25400  -9284000 5064000 -9284000 5207000 -8572500 5207000
+     -8572500 5715000 -10668000 5715000 -10668000 6096000 -11176000 6096000
+     -11176000 6286500 -11567715 6286500 -11567715 6413500 -11938000 6413500
+     -11938000 6964000 -11245000 6964000)
+    (connect (terminal pin LCD1-10) (terminal pin U1-22))
    )
    )
    (Net D5 
    (rule
    )
-   (wire (path TOP 25400  -13398500 6286500 -13110850 6286500 -13110850 4826000
-     -13760000 4826000 -13760000 4990000)
-    (connect (terminal via) (terminal pin LCD1-11))
+   (wire (path TOP 25400  -11874500 7239000 -11493500 7239000 -11493500 7218000
+     -11245000 7218000)
+    (connect (terminal via) (terminal pin U1-23))
    )
-   (wire (path BOT 25400  -13295000 8088000 -13398500 8088000 -13398500 6286500)
-    (connect (terminal pin U1-23) (terminal via))
+   (wire (path BOT 25400  -11811000 4953000 -11811000 5400456 -11938000 5400456
+     -11938000 7239000 -11874500 7239000)
+    (connect (terminal via) (terminal via))
    )
-   (via $VIA#0_SIGNAL -13398500 6286500)
+   (wire (path TOP 25400  -10350500 4826000 -10350500 4699000 -11811000 4699000
+     -11811000 4953000)
+    (connect (terminal via) (terminal via))
+   )
+   (wire (path BOT 25400  -9538000 5064000 -9538000 5207000 -10350500 5207000
+     -10350500 4826000)
+    (connect (terminal pin LCD1-11) (terminal via))
+   )
+   (via $VIA#0_SIGNAL -11874500 7239000)
+   (via $VIA#0_SIGNAL -11811000 4953000)
+   (via $VIA#0_SIGNAL -10350500 4826000)
    )
    (Net D6 
    (rule
    )
-   (wire (path BOT 25400  -13506000 4990000 -13506000 4826000 -12763500 4826000
-     -12763500 5715000 -13525500 5715000 -13525500 8342000 -13295000 8342000)
-    (connect (terminal pin LCD1-12) (terminal pin U1-24))
+   (wire (path TOP 25400  -9792000 5064000 -9792000 5207000 -11303000 5207000)
+    (connect (terminal pin LCD1-12) (terminal via))
    )
+   (wire (path BOT 25400  -11303000 5207000 -11303000 5778500)
+    (connect (terminal via) (terminal via))
+   )
+   (wire (path TOP 25400  -11303000 5778500 -11049000 5778500 -11049000 5651500)
+    (connect (terminal via) (terminal via))
+   )
+   (wire (path BOT 25400  -11049000 5651500 -11112500 5651500 -11112500 7366000
+     -11245000 7366000 -11245000 7472000)
+    (connect (terminal via) (terminal pin U1-24))
+   )
+   (via $VIA#0_SIGNAL -11303000 5207000)
+   (via $VIA#0_SIGNAL -11303000 5778500)
+   (via $VIA#0_SIGNAL -11049000 5651500)
    )
    (Net D7 
    (rule
    )
-   (wire (path BOT 25400  -13252000 4990000 -13110850 4990000 -13110850 5466327
-     -13578650 5466327 -13578650 8191500 -13652500 8191500 -13652500 8596000
-     -13295000 8596000)
+   (wire (path BOT 25400  -10046000 5064000 -10223500 5064000 -10223500 4699000
+     -10858500 4699000 -10858500 5334000 -11176000 5334000 -11176000 6223000
+     -11430000 6223000 -11430000 7726000 -11245000 7726000)
     (connect (terminal pin LCD1-13) (terminal pin U1-25))
    )
    )
    (Net E 
    (rule
    )
-   (wire (path BOT 25400  -14819000 7834000 -14922500 7834000 -14922500 5397500
-     -14522000 5397500 -14522000 5244000)
-    (connect (terminal pin U1-17) (terminal pin LCD1-5))
-   )
    )
    (Net "FECHA CORTINA DIREITA" 
    (rule
    )
-   (wire (path BOT 25400  -11239500 9334500 -11303000 9334500 -11303000 5787000
-     -11050000 5787000)
-    (connect (terminal wire) (terminal pin Q26-1))
+   (wire (path TOP 25400  -9245000 11950000 -9398000 11950000 -9398000 10291000
+     -9536000 10291000)
+    (connect (terminal pin U6-4) (terminal pin R12-0))
    )
-   (wire (path BOT 25400  -11239500 9334500 -11239500 9398000 -11226800 9398000
-     -11226800 10051252 -11239500 10051252 -11239500 11336000 -11051000 11336000)
-    (connect (terminal wire) (terminal pin Q23-1))
+   (wire (path BOT 25400  -13185650 9210850 -13398500 9210850 -13398500 11303000)
+    (connect (terminal pin Q22-1) (terminal wire))
    )
-   (wire (path TOP 25400  -9126000 10291000 -8953500 10291000 -8953500 10795000
-     -7937500 10795000 -7937500 11493500 -8953500 11493500 -8953500 11684000)
-    (connect (terminal pin R12-0) (terminal wire))
+   (wire (path BOT 25400  -13398500 11303000 -13398500 11557000 -13970000 11557000
+     -13970000 11962850 -13183650 11962850)
+    (connect (terminal wire) (terminal pin Q19-1))
    )
-   (wire (path BOT 25400  -11049000 12025000 -10858500 12025000 -10858500 11557000
-     -10731500 11557000)
-    (connect (terminal pin Q19-1) (terminal via))
+   (wire (path BOT 25400  -9245000 11950000 -9398000 11950000 -9398000 12382500
+     -12446000 12382500 -12446000 11962850 -13183650 11962850)
+    (connect (terminal pin U6-4) (terminal pin Q19-1))
    )
-   (wire (path TOP 25400  -10731500 11557000 -10731500 11684000)
-    (connect (terminal via) (terminal wire))
+   (wire (path BOT 25400  -13185650 11273850 -13335000 11273850 -13335000 11303000
+     -13398500 11303000)
+    (connect (terminal pin Q23-1) (terminal wire))
    )
-   (wire (path TOP 25400  -8835000 11950000 -8953500 11950000 -8953500 11684000)
-    (connect (terminal pin U6-4) (terminal wire))
+   (wire (path BOT 25400  -13185650 9210850 -13017500 9210850 -13017500 5724850
+     -13184650 5724850)
+    (connect (terminal pin Q22-1) (terminal pin Q26-1))
    )
-   (wire (path BOT 25400  -11239500 9334500 -11239500 9273000 -11051000 9273000)
-    (connect (terminal wire) (terminal pin Q22-1))
-   )
-   (wire (path TOP 25400  -10731500 11684000 -8953500 11684000)
-    (connect (terminal wire) (terminal wire))
-   )
-   (wire (path TOP 25400  -11051000 11336000 -10731500 11336000 -10731500 11557000)
-    (connect (terminal pin Q23-1) (terminal via))
-   )
-   (via $VIA#0_SIGNAL -10731500 11557000)
    )
    (Net "FECHA CORTINA DIREITA OPT" 
    (rule
    )
-   (wire (path TOP 25400  -9620000 9059000 -9620000 8699500 -10287000 8699500
-     -10287000 8234500 -11243365 8234500 -11243365 8064500 -13144500 8064500
-     -13144500 7580000 -13295000 7580000)
-    (connect (terminal pin R11-0) (terminal pin U1-21))
+   (wire (path TOP 25400  -10350500 7429500 -10511357 7429500 -10511357 6858000
+     -11112500 6858000 -11112500 6710000 -11245000 6710000)
+    (connect (terminal via) (terminal pin U1-21))
    )
+   (wire (path BOT 25400  -10160000 8255000 -10414000 8255000 -10414000 7429500
+     -10350500 7429500)
+    (connect (terminal via) (terminal via))
+   )
+   (wire (path TOP 25400  -10160000 8509000 -10160000 8255000)
+    (connect (terminal via) (terminal via))
+   )
+   (wire (path BOT 25400  -10030000 9059000 -10030000 8509000 -10160000 8509000)
+    (connect (terminal pin R11-0) (terminal via))
+   )
+   (via $VIA#0_SIGNAL -10350500 7429500)
+   (via $VIA#0_SIGNAL -10160000 8255000)
+   (via $VIA#0_SIGNAL -10160000 8509000)
    )
    (Net "FECHA CORTINA ESQUERDA" 
    (rule
    )
-   (wire (path BOT 25400  -9624000 11536000 -9624000 10858500 -8953500 10858500
-     -8953500 9715500 -8826500 9715500 -8826500 9588500)
-    (connect (terminal pin R3-0) (terminal via))
+   (wire (path TOP 25400  -8479000 9045001 -8707441 9045001 -8707441 8686800
+     -10497995 8686800 -10497995 8570000 -10819000 8570000)
+    (connect (terminal pin U3-4) (terminal pin Q8-1))
    )
-   (wire (path TOP 25400  -8826500 9588500 -8445500 9588500 -8445500 9045001
-     -8069000 9045001)
-    (connect (terminal via) (terminal pin U3-4))
-   )
-   (wire (path TOP 25400  -10405000 9266000 -10541000 9266000 -10541000 9588500
-     -8953500 9588500)
-    (connect (terminal pin Q2-1) (terminal wire))
-   )
-   (wire (path BOT 25400  -10541000 8890000 -10096500 8890000 -10096500 7190000
-     -10413000 7190000)
+   (wire (path BOT 25400  -10668000 8572500 -10668000 7190000 -10823000 7190000)
     (connect (terminal wire) (terminal pin Q5-1))
    )
-   (wire (path TOP 25400  -9624000 11536000 -9624000 11350200 -10400000 11350200)
+   (wire (path TOP 25400  -10034000 11536000 -10034000 11350200 -10810000 11350200)
     (connect (terminal pin R3-0) (terminal pin Q10-1))
    )
-   (wire (path BOT 25400  -10541000 8890000 -10541000 9266000 -10405000 9266000)
-    (connect (terminal wire) (terminal pin Q2-1))
+   (wire (path BOT 25400  -10810000 11350200 -10929500 11350200 -10929500 10985500
+     -10668000 10985500 -10668000 9266000 -10815000 9266000)
+    (connect (terminal pin Q10-1) (terminal pin Q2-1))
    )
-   (wire (path BOT 25400  -10409000 8570000 -10541000 8570000 -10541000 8890000)
+   (wire (path BOT 25400  -10819000 8570000 -10819000 8572500 -10668000 8572500)
     (connect (terminal pin Q8-1) (terminal wire))
    )
-   (wire (path TOP 25400  -8953500 9588500 -8826500 9588500)
-    (connect (terminal wire) (terminal via))
+   (wire (path BOT 25400  -10668000 8572500 -10668000 9215200 -10815000 9215200
+     -10815000 9266000)
+    (connect (terminal wire) (terminal pin Q2-1))
    )
-   (via $VIA#0_SIGNAL -8826500 9588500)
    )
    (Net "FECHA CORTINA ESQUERDA OPT" 
    (rule
    )
-   (wire (path TOP 25400  -12573000 6604000 -12573000 6540500 -13398500 6540500
-     -13398500 7326000 -14819000 7326000)
-    (connect (terminal via) (terminal pin U1-19))
-   )
-   (wire (path BOT 25400  -8255000 8509000 -8255000 6134818 -8699500 6134818
-     -8699500 5207000 -12573000 5207000 -12573000 6604000)
-    (connect (terminal via) (terminal via))
-   )
-   (wire (path TOP 25400  -9118000 9059000 -9118000 8688100 -8556498 8688100
-     -8556498 8726200 -8178200 8726200 -8178200 8509000 -8255000 8509000)
+   (wire (path TOP 25400  -9528000 9059000 -9398000 9059000 -9398000 9588500)
     (connect (terminal pin R2-0) (terminal via))
    )
-   (via $VIA#0_SIGNAL -12573000 6604000)
-   (via $VIA#0_SIGNAL -8255000 8509000)
+   (wire (path BOT 25400  -9398000 9588500 -9398000 10033000 -9344900 10033000
+     -9344900 10985500 -9906000 10985500)
+    (connect (terminal via) (terminal via))
+   )
+   (wire (path TOP 25400  -9906000 10985500 -11112500 10985500 -11112500 10926400
+     -11620500 10926400 -11620500 10985500)
+    (connect (terminal via) (terminal via))
+   )
+   (wire (path BOT 25400  -11620500 10985500 -11620500 10541000)
+    (connect (terminal via) (terminal via))
+   )
+   (wire (path TOP 25400  -11620500 10541000 -12636500 10541000 -12636500 10287000)
+    (connect (terminal via) (terminal via))
+   )
+   (wire (path BOT 25400  -12636500 10287000 -12636500 8983082 -12560300 8983082
+     -12560300 6604000 -12769000 6604000 -12769000 6456000)
+    (connect (terminal via) (terminal pin U1-19))
+   )
+   (via $VIA#0_SIGNAL -9398000 9588500)
+   (via $VIA#0_SIGNAL -9906000 10985500)
+   (via $VIA#0_SIGNAL -11620500 10985500)
+   (via $VIA#0_SIGNAL -11620500 10541000)
+   (via $VIA#0_SIGNAL -12636500 10287000)
    )
    (Net GND 
    (rule
    )
-   (wire (path BOT 25400  -14268000 5244000 -14268000 5397500 -13708000 5397500
-     -13708000 6519000)
-    (connect (terminal pin LCD1-4) (terminal pin C1-0))
+   (wire (path TOP 25400  -11620500 5143500 -11620500 5334000 -10414000 5334000
+     -10414000 5500000 -10122000 5500000)
+    (connect (terminal wire) (terminal pin U2-3))
    )
-   (wire (path TOP 25400  -13295000 9715500 -13589000 9715500 -13589000 9358000
-     -14819000 9358000)
-    (connect (terminal wire) (terminal pin U1-11))
-   )
-   (wire (path TOP 25400  -12128500 6489700 -11557000 6489700 -11557000 6993800
-     -11050000 6993800)
-    (connect (terminal via) (terminal pin Q13-0))
-   )
-   (wire (path BOT 25400  -10408000 6280800 -10731500 6280800 -10731500 5583800
-     -11050000 5583800)
-    (connect (terminal pin Q6-2) (terminal pin Q26-0))
-   )
-   (wire (path TOP 25400  -13295000 9715500 -12382500 9715500 -12382500 9900000
-     -11951000 9900000)
-    (connect (terminal wire) (terminal pin D21-0))
-   )
-   (wire (path TOP 25400  -10411000 8079200 -10541000 8079200 -10541000 7747000
-     -10922000 7747000 -10922000 7695800 -11051000 7695800)
-    (connect (terminal pin Q3-0) (terminal pin Q11-0))
-   )
-   (wire (path TOP 25400  -11059000 10155200 -11439341 10155200 -11439341 9900000
-     -11951000 9900000)
-    (connect (terminal pin Q24-2) (terminal pin D21-0))
-   )
-   (wire (path TOP 25400  -8831000 10365000 -8255000 10365000 -8255000 10111000
-     -8069000 10111000)
+   (wire (path TOP 25400  -9241000 10365000 -8729413 10365000 -8729413 10111000
+     -8479000 10111000)
     (connect (terminal pin U8-3) (terminal pin U8-1))
    )
-   (wire (path BOT 25400  -8820000 6636000 -8820000 6794500 -8953500 6794500
-     -8953500 5855000 -9093000 5855000)
-    (connect (terminal pin U9-3) (terminal pin U7-3))
+   (wire (path BOT 25400  -13335000 6931650 -13335000 5521650 -13184650 5521650)
+    (connect (terminal wire) (terminal pin Q26-0))
    )
-   (wire (path TOP 25400  -8835000 12204000 -8572500 12204000 -8572500 12065000
-     -8318500 12065000 -8318500 11950000 -8073000 11950000)
-    (connect (terminal pin U6-3) (terminal pin U6-1))
+   (wire (path BOT 25400  -10985500 8996000 -10985500 10181200 -10812000 10181200)
+    (connect (terminal wire) (terminal pin Q1-0))
    )
-   (wire (path TOP 25400  -8058000 6382000 -8414647 6382000 -8414647 6636000
-     -8820000 6636000)
-    (connect (terminal pin U9-1) (terminal pin U9-3))
+   (wire (path TOP 25400  -10265000 6109000 -9969500 6109000 -9969500 5855000
+     -9503000 5855000)
+    (connect (terminal pin U7-1) (terminal pin U7-3))
    )
-   (wire (path TOP 25400  -8831000 9045000 -8636000 9045000 -8636000 8791001
-     -8069000 8791001)
-    (connect (terminal pin U3-1) (terminal pin U3-3))
+   (wire (path TOP 25400  -8486000 8257000 -8636000 8257000 -8636000 8511000
+     -9248000 8511000)
+    (connect (terminal pin U5-1) (terminal pin U5-3))
    )
-   (wire (path BOT 25400  -11941000 5533000 -12128500 5533000 -12128500 6489700)
-    (connect (terminal pin D23-0) (terminal via))
+   (wire (path BOT 25400  -8636000 6413500 -8636000 5905500 -9017000 5905500)
+    (connect (terminal wire) (terminal wire))
    )
-   (wire (path TOP 25400  -11934000 7892000 -11620500 7892000 -11620500 7695800
-     -11051000 7695800)
+   (wire (path BOT 25400  -9245000 12204000 -8636000 12204000 -8636000 11950000)
+    (connect (terminal pin U6-3) (terminal wire))
+   )
+   (wire (path TOP 25400  -13193650 10093050 -13398500 10093050 -13398500 9837850
+     -13785650 9837850)
+    (connect (terminal pin Q24-2) (terminal pin D21-0))
+   )
+   (wire (path TOP 25400  -13768650 7829850 -13768650 7633650 -13185650 7633650)
     (connect (terminal pin D19-0) (terminal pin Q11-0))
    )
-   (wire (path BOT 25400  -11963000 10683000 -12128500 10683000 -12128500 11463000)
-    (connect (terminal pin D2-0) (terminal wire))
+   (wire (path BOT 25400  -13185650 8315650 -13335000 8315650 -13335000 7633650)
+    (connect (terminal pin Q12-0) (terminal wire))
    )
-   (wire (path BOT 25400  -11973000 12242000 -12192000 12242000 -12192000 11463000
-     -12128500 11463000)
-    (connect (terminal pin D6-0) (terminal wire))
+   (wire (path TOP 25400  -11620500 5143500 -12192000 5143500 -12192000 5020000
+     -12443000 5020000)
+    (connect (terminal wire) (terminal pin J11-1))
    )
-   (wire (path TOP 25400  -8541000 5672200 -8826500 5672200 -8826500 5855000
-     -9093000 5855000)
-    (connect (terminal pin J1-1) (terminal pin U7-3))
+   (wire (path TOP 25400  -11475000 4840000 -11176000 4840000 -11176000 5045000
+     -10985000 5045000)
+    (connect (terminal pin J6-0) (terminal pin J12-1))
    )
-   (wire (path TOP 25400  -9855000 6109000 -10160000 6109000 -10160000 6280800
-     -10408000 6280800)
+   (wire (path TOP 25400  -10265000 6109000 -10604500 6109000 -10604500 6280800
+     -10818000 6280800)
     (connect (terminal pin U7-1) (terminal pin Q6-2))
    )
-   (wire (path BOT 25400  -8066000 10659000 -8066000 10477500 -7937500 10477500
-     -7937500 10111000)
-    (connect (terminal pin U4-3) (terminal wire))
+   (wire (path BOT 25400  -13775650 5470850 -13987000 5470850 -13987000 5041000)
+    (connect (terminal pin D23-0) (terminal pin J13-1))
    )
-   (wire (path BOT 25400  -8058000 6382000 -7937500 6382000 -7937500 6947001)
-    (connect (terminal pin U9-1) (terminal wire))
-   )
-   (wire (path TOP 25400  -12128500 6489700 -13462000 6489700 -13462000 6519000
-     -13708000 6519000)
-    (connect (terminal via) (terminal pin C1-0))
-   )
-   (wire (path TOP 25400  -11050000 5583800 -11176000 5583800 -11176000 5533000
-     -11941000 5533000)
-    (connect (terminal pin Q26-0) (terminal pin D23-0))
-   )
-   (wire (path TOP 25400  -13710000 6950000 -13710000 6731000 -14289000 6731000
-     -14289000 6907000)
-    (connect (terminal pin C2-0) (terminal smd C3-0))
-   )
-   (wire (path TOP 25400  -10402000 10181200 -10604500 10181200 -10604500 10155200
-     -11059000 10155200)
-    (connect (terminal pin Q1-0) (terminal pin Q24-2))
-   )
-   (wire (path BOT 25400  -9093000 5855000 -9093000 5588000 -9745000 5588000
-     -9745000 5412200)
-    (connect (terminal pin U7-3) (terminal pin U2-3))
-   )
-   (wire (path BOT 25400  -11943000 9126000 -12128500 9126000 -12128500 7892000
-     -11934000 7892000)
-    (connect (terminal pin D9-0) (terminal pin D19-0))
-   )
-   (wire (path BOT 25400  -9745000 5412200 -9745000 5715000 -9969500 5715000
-     -9969500 6109000 -9855000 6109000)
+   (wire (path BOT 25400  -10122000 5500000 -10122000 6109000 -10265000 6109000)
     (connect (terminal pin U2-3) (terminal pin U7-1))
    )
-   (wire (path BOT 25400  -10409000 10461800 -10287000 10461800 -10287000 10985500
-     -10541000 10985500 -10541000 11553400 -10400000 11553400)
-    (connect (terminal pin Q20-2) (terminal pin Q10-0))
+   (wire (path TOP 25400  -13807650 12179850 -13525500 12179850 -13525500 12319000
+     -12650000 12319000 -12650000 12110000)
+    (connect (terminal pin D6-0) (terminal smd C3-0))
    )
-   (wire (path BOT 25400  -9479000 12219200 -9254101 12219200 -9254101 12204000
-     -8835000 12204000)
-    (connect (terminal pin Q7-2) (terminal pin U6-3))
+   (wire (path BOT 25400  -9334500 5905500 -9334500 6636000 -9230000 6636000)
+    (connect (terminal wire) (terminal pin U9-3))
    )
-   (wire (path BOT 25400  -11963000 10683000 -11747500 10683000 -11747500 9900000
-     -11951000 9900000)
-    (connect (terminal pin D2-0) (terminal pin D21-0))
+   (wire (path TOP 25400  -12769000 8488000 -13017500 8488000 -13017500 8315650
+     -13185650 8315650)
+    (connect (terminal pin U1-11) (terminal pin Q12-0))
    )
-   (wire (path BOT 25400  -8066000 10659000 -7937500 10659000 -7937500 11950000
-     -8073000 11950000)
-    (connect (terminal pin U4-3) (terminal pin U6-1))
+   (wire (path BOT 25400  -12560000 6100000 -12446000 6100000 -12446000 5521650)
+    (connect (terminal pin J3-0) (terminal wire))
    )
-   (wire (path BOT 25400  -8831000 9045000 -8699500 9045000 -8699500 8511000
-     -8838000 8511000)
-    (connect (terminal pin U3-1) (terminal pin U5-3))
+   (wire (path TOP 25400  -11475000 4840000 -11620500 4840000 -11620500 5143500)
+    (connect (terminal pin J6-0) (terminal wire))
    )
-   (wire (path BOT 25400  -11945000 9511000 -11951000 9511000 -11951000 9900000)
-    (connect (terminal pin D25-0) (terminal pin D21-0))
+   (wire (path BOT 25400  -10819000 8773200 -10985500 8773200 -10985500 8996000)
+    (connect (terminal pin Q8-0) (terminal wire))
    )
-   (wire (path BOT 25400  -10409000 10461800 -10402000 10461800 -10402000 10181200)
-    (connect (terminal pin Q20-2) (terminal pin Q1-0))
+   (wire (path BOT 25400  -8776000 5064000 -8776000 5207000 -9030000 5207000)
+    (connect (terminal pin LCD1-8) (terminal wire))
    )
-   (wire (path BOT 25400  -8817000 7201000 -8699500 7201000 -8699500 6636000
-     -8820000 6636000)
-    (connect (terminal pin U10-1) (terminal pin U9-3))
+   (wire (path TOP 25400  -12580000 11610000 -12580000 11747500 -12650000 11747500
+     -12650000 12110000)
+    (connect (terminal pin C2-0) (terminal smd C3-0))
    )
-   (wire (path BOT 25400  -8828000 10913000 -8699500 10913000 -8699500 10365000
-     -8831000 10365000)
-    (connect (terminal pin U4-1) (terminal pin U8-3))
+   (wire (path TOP 25400  -11724000 11590000 -11724000 11430000 -11303000 11430000
+     -11303000 11553400 -10810000 11553400)
+    (connect (terminal pin C1-0) (terminal pin Q10-0))
    )
-   (wire (path BOT 25400  -10411000 8079200 -10287000 8079200 -10287000 8773200
-     -10409000 8773200)
-    (connect (terminal pin Q3-0) (terminal pin Q8-0))
+   (wire (path TOP 25400  -13777650 9063850 -13589000 9063850 -13589000 9007650
+     -13185650 9007650)
+    (connect (terminal pin D9-0) (terminal pin Q22-0))
    )
-   (wire (path BOT 25400  -13708000 6519000 -13710000 6519000 -13710000 6950000)
+   (wire (path TOP 25400  -13184650 5521650 -13398500 5521650 -13398500 5470850
+     -13775650 5470850)
+    (connect (terminal pin Q26-0) (terminal pin D23-0))
+   )
+   (wire (path BOT 25400  -8974000 5490000 -8974000 5778500 -9017000 5778500
+     -9017000 5905500)
+    (connect (terminal pin J1-1) (terminal wire))
+   )
+   (wire (path TOP 25400  -11724000 11590000 -11938000 11590000 -11938000 11430000
+     -12580000 11430000 -12580000 11610000)
     (connect (terminal pin C1-0) (terminal pin C2-0))
    )
-   (wire (path BOT 25400  -11943000 9126000 -11945000 9126000 -11945000 9511000)
-    (connect (terminal pin D9-0) (terminal pin D25-0))
+   (wire (path BOT 25400  -9030000 5207000 -9144000 5207000 -9144000 5490000
+     -8974000 5490000)
+    (connect (terminal wire) (terminal pin J1-1))
    )
-   (wire (path BOT 25400  -11051000 7695800 -11051000 7556500 -10922000 7556500
-     -10922000 6993800 -11050000 6993800)
-    (connect (terminal pin Q11-0) (terminal pin Q13-0))
+   (wire (path BOT 25400  -13768650 7829850 -13768650 8001000 -13970000 8001000
+     -13970000 9448850 -13779650 9448850)
+    (connect (terminal pin D19-0) (terminal pin D25-0))
    )
-   (wire (path BOT 25400  -7937500 10111000 -7937500 8791001)
+   (wire (path BOT 25400  -10819000 10461800 -10985500 10461800 -10985500 11553400
+     -10810000 11553400)
+    (connect (terminal pin Q20-2) (terminal pin Q10-0))
+   )
+   (wire (path TOP 25400  -9889000 12219200 -9461500 12219200 -9461500 12204000
+     -9245000 12204000)
+    (connect (terminal pin Q7-2) (terminal pin U6-3))
+   )
+   (wire (path BOT 25400  -9247000 7211000 -9080500 7211000 -9080500 6636000
+     -9230000 6636000)
+    (connect (terminal pin U10-1) (terminal pin U9-3))
+   )
+   (wire (path BOT 25400  -13797650 10620850 -13589000 10620850 -13589000 9448850
+     -13779650 9448850)
+    (connect (terminal pin D2-0) (terminal pin D25-0))
+   )
+   (wire (path BOT 25400  -9334500 5905500 -9398000 5905500 -9398000 5855000
+     -9503000 5855000)
+    (connect (terminal wire) (terminal pin U7-3))
+   )
+   (wire (path BOT 25400  -13807650 11400850 -13589000 11400850 -13589000 10858500
+     -13797650 10858500 -13797650 10620850)
+    (connect (terminal pin D5-0) (terminal pin D2-0))
+   )
+   (wire (path BOT 25400  -8636000 6413500 -8468000 6413500 -8468000 6382000)
+    (connect (terminal wire) (terminal pin U9-1))
+   )
+   (wire (path TOP 25400  -11820000 6090000 -11557000 6090000 -11557000 6100000
+     -11440000 6100000)
+    (connect (terminal pin J4-0) (terminal pin J2-0))
+   )
+   (wire (path TOP 25400  -12180000 6090000 -12446000 6090000 -12446000 6100000
+     -12560000 6100000)
+    (connect (terminal pin J5-0) (terminal pin J3-0))
+   )
+   (wire (path BOT 25400  -9248000 8511000 -9080500 8511000 -9080500 9045000
+     -9241000 9045000)
+    (connect (terminal pin U5-3) (terminal pin U3-1))
+   )
+   (wire (path TOP 25400  -13987000 5041000 -13716000 5041000 -13716000 5035000
+     -13435000 5035000)
+    (connect (terminal pin J13-1) (terminal pin J14-1))
+   )
+   (wire (path BOT 25400  -13785650 9837850 -13779650 9837850 -13779650 9448850)
+    (connect (terminal pin D21-0) (terminal pin D25-0))
+   )
+   (wire (path BOT 25400  -10812000 10181200 -10819000 10181200 -10819000 10461800)
+    (connect (terminal pin Q1-0) (terminal pin Q20-2))
+   )
+   (wire (path BOT 25400  -9238000 10913000 -9080500 10913000 -9080500 10365000
+     -9241000 10365000)
+    (connect (terminal pin U4-1) (terminal pin U8-3))
+   )
+   (wire (path BOT 25400  -12446000 5521650 -12446000 5270500 -12443000 5270500
+     -12443000 5020000)
+    (connect (terminal wire) (terminal pin J11-1))
+   )
+   (wire (path BOT 25400  -13779650 9448850 -13777650 9448850 -13777650 9063850)
+    (connect (terminal pin D25-0) (terminal pin D9-0))
+   )
+   (wire (path BOT 25400  -8636000 10111000 -8636000 8791001)
     (connect (terminal wire) (terminal wire))
    )
-   (wire (path BOT 25400  -7937500 8257000 -7937500 6947001)
+   (wire (path BOT 25400  -8636000 6957001 -8636000 8257000)
     (connect (terminal wire) (terminal wire))
    )
-   (wire (path BOT 25400  -11051000 9069800 -11176000 9069800 -11176000 8377800
-     -11051000 8377800)
-    (connect (terminal pin Q22-0) (terminal pin Q12-0))
-   )
-   (wire (path BOT 25400  -11051000 8377800 -10922000 8377800 -10922000 7695800
-     -11051000 7695800)
-    (connect (terminal pin Q12-0) (terminal pin Q11-0))
-   )
-   (wire (path BOT 25400  -7937500 8791001 -7937500 8257000)
+   (wire (path BOT 25400  -8636000 11950000 -8636000 10659000)
     (connect (terminal wire) (terminal wire))
    )
-   (wire (path BOT 25400  -14268000 4990000 -14268000 5244000)
-    (connect (terminal pin LCD1-9) (terminal pin LCD1-4))
+   (wire (path BOT 25400  -13807650 11400850 -14033500 11400850 -14033500 12179850
+     -13807650 12179850)
+    (connect (terminal pin D5-0) (terminal pin D6-0))
    )
-   (wire (path BOT 25400  -14522000 4990000 -14522000 4826000 -14268000 4826000
-     -14268000 4990000)
-    (connect (terminal pin LCD1-8) (terminal pin LCD1-9))
+   (wire (path BOT 25400  -12446000 5521650 -13184650 5521650)
+    (connect (terminal wire) (terminal pin Q26-0))
    )
-   (wire (path BOT 25400  -14776000 5244000 -14776000 4990000)
-    (connect (terminal pin LCD1-6) (terminal pin LCD1-7))
+   (wire (path BOT 25400  -13335000 7633650 -13335000 6931650)
+    (connect (terminal wire) (terminal wire))
    )
-   (wire (path BOT 25400  -14776000 4990000 -14776000 4989999 -14522000 4989999
-     -14522000 4990000)
-    (connect (terminal pin LCD1-7) (terminal pin LCD1-8))
+   (wire (path BOT 25400  -8636000 10659000 -8636000 10111000)
+    (connect (terminal wire) (terminal wire))
    )
-   (wire (path BOT 25400  -12128500 11463000 -11973000 11463000)
-    (connect (terminal wire) (terminal pin D5-0))
+   (wire (path BOT 25400  -8636000 6413500 -8636000 6957001)
+    (connect (terminal wire) (terminal wire))
    )
-   (wire (path TOP 25400  -13295000 9866000 -13295000 9715500)
+   (wire (path BOT 25400  -8636000 8257000 -8636000 8791001)
+    (connect (terminal wire) (terminal wire))
+   )
+   (wire (path BOT 25400  -9334500 5905500 -9017000 5905500)
+    (connect (terminal wire) (terminal wire))
+   )
+   (wire (path BOT 25400  -11245000 8996000 -10985500 8996000)
     (connect (terminal pin U1-30) (terminal wire))
    )
-   (wire (path BOT 25400  -7937500 8257000 -8076000 8257000)
-    (connect (terminal wire) (terminal pin U5-1))
+   (wire (path BOT 25400  -8522000 4810000 -8522000 5064000)
+    (connect (terminal pin LCD1-6) (terminal pin LCD1-7))
    )
-   (wire (path BOT 25400  -8069000 10111000 -7937500 10111000)
-    (connect (terminal pin U8-1) (terminal wire))
+   (wire (path BOT 25400  -9030000 4810000 -9030000 5064000)
+    (connect (terminal pin LCD1-4) (terminal pin LCD1-9))
    )
-   (wire (path BOT 25400  -8069000 8791001 -7937500 8791001)
-    (connect (terminal pin U3-3) (terminal wire))
+   (wire (path BOT 25400  -8522000 5064000 -8522000 5063999 -8776000 5063999
+     -8776000 5064000)
+    (connect (terminal pin LCD1-7) (terminal pin LCD1-8))
    )
-   (wire (path BOT 25400  -7937500 6947001 -8055000 6947001)
+   (wire (path BOT 25400  -8636000 10659000 -8476000 10659000)
+    (connect (terminal wire) (terminal pin U4-3))
+   )
+   (wire (path BOT 25400  -8636000 8791001 -8479000 8791001)
+    (connect (terminal wire) (terminal pin U3-3))
+   )
+   (wire (path BOT 25400  -8636000 10111000 -8479000 10111000)
+    (connect (terminal wire) (terminal pin U8-1))
+   )
+   (wire (path BOT 25400  -8483000 11950000 -8636000 11950000)
+    (connect (terminal pin U6-1) (terminal wire))
+   )
+   (wire (path BOT 25400  -8636000 6957001 -8485000 6957001)
     (connect (terminal wire) (terminal pin U10-3))
    )
-   (via $VIA#0_POWER -12128500 6489700)
+   (wire (path BOT 25400  -13184650 6931650 -13335000 6931650)
+    (connect (terminal pin Q13-0) (terminal wire))
+   )
+   (wire (path BOT 25400  -8486000 8257000 -8636000 8257000)
+    (connect (terminal pin U5-1) (terminal wire))
+   )
+   (wire (path BOT 25400  -13335000 7633650 -13185650 7633650)
+    (connect (terminal wire) (terminal pin Q11-0))
+   )
+   (wire (path BOT 25400  -9030000 5207000 -9030000 5064000)
+    (connect (terminal wire) (terminal pin LCD1-9))
+   )
+   (wire (path TOP 25400  -11820000 6090000 -12180000 6090000)
+    (connect (terminal pin J4-0) (terminal pin J5-0))
+    (attr bus)
+   )
    )
    (Net "LAMPADA ALERTA SILO" 
    (rule
    )
-   (wire (path BOT 25400  -8820000 6382000 -8382000 6382000 -8382000 10096500)
-    (connect (terminal pin U9-4) (terminal via))
+   (wire (path TOP 25400  -9541000 11531000 -9541000 10668000 -10541000 10668000
+     -10541000 9978000 -10812000 9978000)
+    (connect (terminal pin R18-0) (terminal pin Q1-1))
    )
-   (wire (path BOT 25400  -8382000 10096500 -8382000 11531000 -9131000 11531000)
-    (connect (terminal via) (terminal pin R18-0))
+   (wire (path BOT 25400  -9230000 6382000 -8890000 6382000 -8890000 11531000
+     -9541000 11531000)
+    (connect (terminal pin U9-4) (terminal pin R18-0))
    )
-   (wire (path TOP 25400  -8382000 10096500 -8382000 10223500 -8953500 10223500
-     -8953500 9978000 -10402000 9978000)
-    (connect (terminal via) (terminal pin Q1-1))
-   )
-   (via $VIA#0_SIGNAL -8382000 10096500)
    )
    (Net "MOTOR ALIMENTACAO" 
    (rule
    )
-   (wire (path BOT 25400  -9271000 7175500 -9271000 7620000 -8636000 7620000
-     -8636000 9461500 -9354000 9461500 -9354000 10291000)
-    (connect (terminal via) (terminal pin R14-0))
-   )
-   (wire (path TOP 25400  -9271000 7175500 -9398000 7175500)
+   (wire (path TOP 25400  -9271000 11303000 -9344599 11303000 -9344599 10251800
+     -9334500 10251800 -9334500 10223500 -9144000 10223500)
     (connect (terminal via) (terminal wire))
    )
-   (wire (path TOP 25400  -10668000 7874000 -10668000 7899000 -11051000 7899000)
-    (connect (terminal via) (terminal pin Q11-1))
-   )
-   (wire (path BOT 25400  -10668000 7112000 -10668000 7874000)
+   (wire (path BOT 25400  -9652000 11303000 -9271000 11303000)
     (connect (terminal via) (terminal via))
    )
-   (wire (path TOP 25400  -9398000 7175500 -10096500 7175500 -10096500 6858000
-     -10668000 6858000 -10668000 7112000)
-    (connect (terminal wire) (terminal via))
+   (wire (path TOP 25400  -12192000 10414000 -11112500 10414000 -11112500 10321500
+     -10701200 10321500 -10701200 10461604 -10604500 10461604 -10604500 10731500
+     -9652000 10731500 -9652000 11303000)
+    (connect (terminal via) (terminal via))
    )
-   (wire (path TOP 25400  -9093000 6109000 -9093000 6223000 -8953500 6223000
-     -8953500 7175500 -9271000 7175500)
-    (connect (terminal pin U7-4) (terminal via))
+   (wire (path BOT 25400  -12192000 8128000 -12192000 10414000)
+    (connect (terminal via) (terminal via))
    )
-   (via $VIA#0_SIGNAL -9271000 7175500)
-   (via $VIA#0_SIGNAL -10668000 7874000)
-   (via $VIA#0_SIGNAL -10668000 7112000)
+   (wire (path TOP 25400  -13185650 7836850 -12636500 7836850 -12636500 7924800
+     -11684000 7924800 -11684000 8128000 -12192000 8128000)
+    (connect (terminal pin Q11-1) (terminal via))
+   )
+   (wire (path BOT 25400  -9398000 7366000 -9398000 6109000 -9503000 6109000)
+    (connect (terminal via) (terminal pin U7-4))
+   )
+   (wire (path TOP 25400  -9398000 7747000 -9398000 7366000)
+    (connect (terminal via) (terminal via))
+   )
+   (wire (path BOT 25400  -9144000 9969500 -9080500 9969500 -9080500 9172000
+     -9344900 9172000 -9344900 8636000 -9398000 8636000 -9398000 7747000)
+    (connect (terminal via) (terminal via))
+   )
+   (wire (path TOP 25400  -9144000 9969500 -9017000 9969500 -9017000 10223500
+     -9144000 10223500)
+    (connect (terminal via) (terminal wire))
+   )
+   (wire (path TOP 25400  -9779000 9969500 -9144000 9969500)
+    (connect (terminal via) (terminal via))
+   )
+   (wire (path BOT 25400  -9764000 10291000 -9764000 9969500 -9779000 9969500)
+    (connect (terminal pin R14-0) (terminal via))
+   )
+   (via $VIA#0_SIGNAL -9271000 11303000)
+   (via $VIA#0_SIGNAL -9652000 11303000)
+   (via $VIA#0_SIGNAL -12192000 10414000)
+   (via $VIA#0_SIGNAL -12192000 8128000)
+   (via $VIA#0_SIGNAL -9398000 7366000)
+   (via $VIA#0_SIGNAL -9398000 7747000)
+   (via $VIA#0_SIGNAL -9144000 9969500)
+   (via $VIA#0_SIGNAL -9779000 9969500)
    )
    (Net "MOTOR ALIMENTACAO OPT" 
    (rule
    )
-   (wire (path BOT 25400  -13525500 10477500 -13525500 8850000 -13295000 8850000)
+   (wire (path BOT 25400  -11112500 10033000 -11049000 10033000 -11049000 9144000
+     -11366500 9144000 -11366500 7980000 -11245000 7980000)
     (connect (terminal via) (terminal pin U1-26))
    )
-   (wire (path TOP 25400  -10795000 10985500 -10795000 10965566 -11239500 10965566
-     -11239500 10795000 -11620500 10795000 -11620500 10477500 -13525500 10477500)
+   (wire (path TOP 25400  -10414000 9906000 -10414000 9652000 -11112500 9652000
+     -11112500 10033000)
     (connect (terminal via) (terminal via))
    )
-   (wire (path BOT 25400  -10795000 10731500 -10795000 10985500)
-    (connect (terminal via) (terminal via))
-   )
-   (wire (path TOP 25400  -9588500 10096500 -10096500 10096500 -10096500 10321500
-     -10795000 10321500 -10795000 10731500)
-    (connect (terminal via) (terminal via))
-   )
-   (wire (path BOT 25400  -9600000 10286000 -9600000 10096500 -9588500 10096500)
+   (wire (path BOT 25400  -10010000 10286000 -10010000 9906000 -10414000 9906000)
     (connect (terminal pin R13-0) (terminal via))
    )
-   (via $VIA#0_SIGNAL -13525500 10477500)
-   (via $VIA#0_SIGNAL -10795000 10985500)
-   (via $VIA#0_SIGNAL -10795000 10731500)
-   (via $VIA#0_SIGNAL -9588500 10096500)
+   (via $VIA#0_SIGNAL -11112500 10033000)
+   (via $VIA#0_SIGNAL -10414000 9906000)
    )
    (Net "MOTOR EXAUSTOR FIM" 
    (rule
    )
-   (wire (path TOP 25400  -9877000 7829000 -9877000 7683500 -8318500 7683500
-     -8318500 7201001 -8055000 7201001)
-    (connect (terminal pin R20-0) (terminal pin U10-4))
+   (wire (path BOT 25400  -10287000 7829000 -10287000 7556500 -9906000 7556500
+     -9906000 7302500)
+    (connect (terminal pin R20-0) (terminal wire))
    )
-   (wire (path TOP 25400  -12700000 6985000 -12700000 6921500 -11620500 6921500
-     -11620500 7197000 -11050000 7197000)
-    (connect (terminal via) (terminal pin Q13-1))
+   (wire (path TOP 25400  -9906000 7175500 -9398000 7175500 -9398000 6794500
+     -9080500 6794500 -9080500 7211001 -8485000 7211001)
+    (connect (terminal via) (terminal pin U10-4))
    )
-   (wire (path BOT 25400  -8055000 7201001 -8191500 7201001 -8191500 5905500
-     -8128000 5905500 -8128000 5080000 -12700000 5080000 -12700000 6985000)
-    (connect (terminal pin U10-4) (terminal via))
+   (wire (path BOT 25400  -9906000 7175500 -9906000 7302500)
+    (connect (terminal wire) (terminal wire))
    )
-   (via $VIA#0_SIGNAL -12700000 6985000)
+   (wire (path BOT 25400  -9906000 7175500 -10033000 7175500)
+    (connect (terminal wire) (terminal wire))
+   )
+   (wire (path TOP 25400  -13184650 7134850 -13398500 7134850 -13398500 6858000
+     -14351000 6858000 -14351000 6921500)
+    (connect (terminal pin Q13-1) (terminal via))
+   )
+   (wire (path BOT 25400  -14351000 6921500 -14351000 5270500)
+    (connect (terminal via) (terminal via))
+   )
+   (wire (path TOP 25400  -14351000 5270500 -12763500 5270500 -12763500 5397500
+     -10604500 5397500 -10604500 5588000 -10414000 5588000)
+    (connect (terminal via) (terminal via))
+   )
+   (wire (path BOT 25400  -10414000 5588000 -10414000 6223000 -10160000 6223000
+     -10160000 6477000 -10414000 6477000 -10414000 7175500 -10033000 7175500)
+    (connect (terminal via) (terminal wire))
+   )
+   (via $VIA#0_SIGNAL -9906000 7175500)
+   (via $VIA#0_SIGNAL -14351000 6921500)
+   (via $VIA#0_SIGNAL -14351000 5270500)
+   (via $VIA#0_SIGNAL -10414000 5588000)
    )
    (Net "MOTOR EXAUSTOR INICIO" 
    (rule
    )
-   (wire (path TOP 25400  -10922000 9144000 -10795000 9144000 -10795000 9652000
-     -10107145 9652000 -10107145 9715500 -9842500 9715500)
-    (connect (terminal via) (terminal via))
+   (wire (path TOP 25400  -13185650 8518850 -13069825 8518850 -13069825 8572500
+     -12890500 8572500 -12890500 9398000 -11112500 9398000 -11112500 9588500
+     -10223500 9588500 -10223500 10096500)
+    (connect (terminal pin Q12-1) (terminal wire))
    )
-   (wire (path BOT 25400  -11051000 8581000 -10922000 8581000 -10922000 9144000)
-    (connect (terminal pin Q12-1) (terminal via))
+   (wire (path TOP 25400  -9241000 10111000 -9398000 10111000 -9398000 10096500
+     -10223500 10096500)
+    (connect (terminal pin U8-4) (terminal wire))
    )
-   (wire (path BOT 25400  -9865000 10281000 -9865000 9969500 -9969500 9969500
-     -9969500 9715500 -9842500 9715500)
-    (connect (terminal pin R16-0) (terminal via))
+   (wire (path TOP 25400  -10275000 10281000 -10275000 10096500 -10223500 10096500)
+    (connect (terminal pin R16-0) (terminal wire))
    )
-   (wire (path TOP 25400  -9842500 9715500 -8699500 9715500 -8699500 10111000
-     -8831000 10111000)
-    (connect (terminal via) (terminal pin U8-4))
-   )
-   (via $VIA#0_SIGNAL -10922000 9144000)
-   (via $VIA#0_SIGNAL -9842500 9715500)
    )
    (Net "MOTORES EXAUSTORES OPT" 
    (rule
    )
-   (wire (path TOP 25400  -13295000 9104000 -13295000 8953500 -10604500 8953500
-     -10604500 8890000 -10160000 8890000 -10160000 9055000 -9864000 9055000)
-    (connect (terminal pin U1-27) (terminal pin R15-0))
+   (wire (path BOT 25400  -10274000 8763000 -10350500 8763000 -10350500 8382000
+     -9655000 8382000 -9655000 7819000 -9572000 7819000)
+    (connect (terminal via) (terminal pin R19-0))
    )
-   (wire (path BOT 25400  -9864000 9055000 -9864000 8763000 -9181800 8763000
-     -9181800 8326767 -9245000 8326767 -9245000 7819000 -9162000 7819000)
-    (connect (terminal pin R15-0) (terminal pin R19-0))
+   (wire (path TOP 25400  -11245000 8234000 -11245000 8382000 -11366500 8382000
+     -11366500 8636000 -11049000 8636000 -11049000 8890000 -10668000 8890000
+     -10668000 8763000 -10274000 8763000)
+    (connect (terminal pin U1-27) (terminal via))
    )
+   (wire (path BOT 25400  -10274000 9055000 -10274000 8763000)
+    (connect (terminal pin R15-0) (terminal via))
+   )
+   (via $VIA#0_SIGNAL -10274000 8763000)
    )
    (Net RS 
    (rule
    )
-   (wire (path TOP 25400  -14732000 5524500 -14014000 5524500 -14014000 5244000)
-    (connect (terminal via) (terminal pin LCD1-3))
-   )
-   (wire (path BOT 25400  -14819000 8088000 -14668500 8088000 -14668500 7206300
-     -14732000 7206300 -14732000 5524500)
-    (connect (terminal pin U1-16) (terminal via))
-   )
-   (via $VIA#0_SIGNAL -14732000 5524500)
    )
    (Net "SENSOR DE GASES" 
    (rule
    )
+   (wire (path TOP 25400  -11811000 6286500 -11811000 6223000 -11303000 6223000
+     -11303000 5900000 -11440000 5900000)
+    (connect (terminal via) (terminal pin J2-1))
+   )
+   (wire (path BOT 25400  -12769000 11028000 -12509500 11028000 -12509500 10922000
+     -11938000 10922000 -11938000 7366000 -11798300 7366000 -11798300 6836134
+     -11887200 6836134 -11887200 6350000 -11811000 6350000 -11811000 6286500)
+    (connect (terminal pin U1-1) (terminal via))
+   )
+   (via $VIA#0_SIGNAL -11811000 6286500)
    )
    (Net "SENSOR DE PESO SILO" 
    (rule
    )
+   (wire (path TOP 25400  -12065000 5778500 -12065000 5890000 -11820000 5890000)
+    (connect (terminal via) (terminal pin J4-1))
+   )
+   (wire (path BOT 25400  -12769000 10774000 -12001500 10774000 -12001500 5778500
+     -12065000 5778500)
+    (connect (terminal pin U1-2) (terminal via))
+   )
+   (via $VIA#0_SIGNAL -12065000 5778500)
    )
    (Net "SENSOR VENTO DIREITO" 
    (rule
+   )
+   (wire (path BOT 25400  -12769000 10266000 -12769000 10160000 -12890500 10160000
+     -12890500 5900000 -12560000 5900000)
+    (connect (terminal pin U1-4) (terminal pin J3-1))
    )
    )
    (Net "SENSOR VENTO ESQUERDO" 
    (rule
    )
+   (wire (path BOT 25400  -12180000 5890000 -12065000 5890000 -12065000 10520000
+     -12769000 10520000)
+    (connect (terminal pin J5-1) (terminal pin U1-3))
+   )
    )
    (Net "UMIDADE E TEMPERATURA" 
    (rule
    )
-   (wire (path BOT 25400  -13295000 10628000 -13398500 10628000 -13398500 8953500
-     -12446000 8953500 -12446000 5270500 -9237000 5270500 -9237000 5412200)
-    (connect (terminal pin U1-33) (terminal pin U2-1))
+   (wire (path BOT 25400  -9906000 6223000 -9906000 5651500 -9614000 5651500
+     -9614000 5500000)
+    (connect (terminal via) (terminal pin U2-1))
    )
+   (wire (path TOP 25400  -10985500 6731000 -10985500 6804350 -10668000 6804350
+     -10668000 6684279 -10541000 6684279 -10541000 6223000 -9906000 6223000)
+    (connect (terminal via) (terminal via))
+   )
+   (wire (path BOT 25400  -11245000 9758000 -11245000 9652000 -11430000 9652000
+     -11430000 7874000 -10985500 7874000 -10985500 6731000)
+    (connect (terminal pin U1-33) (terminal via))
+   )
+   (via $VIA#0_SIGNAL -9906000 6223000)
+   (via $VIA#0_SIGNAL -10985500 6731000)
    )
    (Net VCC/VDD 
    (rule
    )
-   (wire (path BOT 25400  -13779500 9588500 -13779500 10731500 -13144500 10731500)
+   (wire (path BOT 25400  -9360000 5500000 -9360000 5715000 -9652000 5715000
+     -9652000 6540500 -10287000 6540500 -10287000 6813000)
+    (connect (terminal pin U2-0) (terminal pin R20-1))
+   )
+   (wire (path TOP 25400  -11245000 9250000 -12573000 9250000 -12573000 8636000)
+    (connect (terminal pin U1-31) (terminal wire))
+   )
+   (wire (path BOT 25400  -10265000 10520000 -10477500 10520000 -10477500 11833800
+     -10810000 11833800)
+    (connect (terminal pin R10-1) (terminal pin Q4-2))
+   )
+   (wire (path TOP 25400  -14791650 6639850 -14478000 6639850 -14478000 6794500
+     -13462000 6794500 -13462000 6638050 -13184650 6638050)
+    (connect (terminal pin D26-1) (terminal pin Q25-2))
+   )
+   (wire (path TOP 25400  -13184650 6638050 -13017500 6638050 -13017500 5700000
+     -12560000 5700000)
+    (connect (terminal pin Q25-2) (terminal pin J3-2))
+   )
+   (wire (path TOP 25400  -10287000 6813000 -10287000 7239000 -10223500 7239000
+     -10223500 7505700 -10541000 7505700 -10541000 7493000 -10668000 7493000
+     -10668000 7393200 -10823000 7393200)
+    (connect (terminal pin R20-1) (terminal pin Q5-0))
+   )
+   (wire (path BOT 25400  -14786650 8676850 -14786650 8890000 -14605000 8890000)
+    (connect (terminal pin D10-1) (terminal wire))
+   )
+   (wire (path BOT 25400  -14541500 11049000 -14541500 10225850 -14605000 10225850)
     (connect (terminal wire) (terminal wire))
    )
-   (wire (path BOT 25400  -13779500 9588500 -13779500 8739000 -12952000 8739000)
-    (connect (terminal wire) (terminal pin D10-1))
-   )
-   (wire (path BOT 25400  -10407000 5574800 -10223500 5574800 -10223500 6413500
-     -9956700 6413500 -9956700 6223000 -9715500 6223000 -9715500 6540500
-     -9877000 6540500 -9877000 6813000)
-    (connect (terminal pin Q9-2) (terminal pin R20-1))
-   )
-   (wire (path TOP 25400  -10407000 5574800 -10407000 5397500 -10659155 5397500
-     -10659155 6173000 -11176000 6173000)
-    (connect (terminal pin Q9-2) (terminal wire))
-   )
-   (wire (path TOP 25400  -11176000 6173000 -11176000 6096000 -12636500 6096000
-     -12636500 5921000 -12957000 5921000)
-    (connect (terminal wire) (terminal pin D24-1))
-   )
-   (wire (path BOT 25400  -9855000 10520000 -9855000 10668000 -10033000 10668000
-     -10033000 9461500 -9461500 9461500)
-    (connect (terminal pin R10-1) (terminal via))
-   )
-   (wire (path TOP 25400  -8983000 5412200 -8983000 5574800 -10407000 5574800)
-    (connect (terminal pin U2-0) (terminal pin Q9-2))
-   )
-   (wire (path TOP 25400  -8287000 5672200 -8287000 5412200 -8983000 5412200)
-    (connect (terminal pin J1-0) (terminal pin U2-0))
-   )
-   (wire (path TOP 25400  -11051000 11132800 -11525611 11132800 -11525611 11239500
-     -12700000 11239500 -12700000 11075000 -12983000 11075000)
-    (connect (terminal pin Q23-0) (terminal pin D8-1))
-   )
-   (wire (path BOT 25400  -13144500 10477500 -12975000 10477500 -12975000 10288000)
-    (connect (terminal wire) (terminal pin D4-1))
-   )
-   (wire (path BOT 25400  -13144500 10477500 -13144500 10731500)
-    (connect (terminal wire) (terminal wire))
-   )
-   (wire (path TOP 25400  -11176000 6173000 -11176000 6700200 -11050000 6700200)
-    (connect (terminal wire) (terminal pin Q25-2))
-   )
-   (wire (path BOT 25400  -13144500 10350500 -13144500 10120000 -13295000 10120000)
-    (connect (terminal wire) (terminal pin U1-31))
-   )
-   (wire (path BOT 25400  -13144500 10350500 -13144500 10477500)
-    (connect (terminal wire) (terminal wire))
-   )
-   (wire (path BOT 25400  -14819000 9612000 -14088654 9612000 -14088654 9588500
-     -13779500 9588500)
-    (connect (terminal pin U1-10) (terminal wire))
-   )
-   (wire (path TOP 25400  -9354000 9275000 -9354000 9461500 -9461500 9461500)
-    (connect (terminal pin R14-1) (terminal via))
-   )
-   (wire (path BOT 25400  -10400000 11833800 -10160000 11833800 -10160000 9469200
-     -10405000 9469200)
-    (connect (terminal pin Q4-2) (terminal pin Q2-0))
-   )
-   (wire (path TOP 25400  -10400000 11833800 -10668000 11833800 -10668000 11821800
-     -11049000 11821800)
-    (connect (terminal pin Q4-2) (terminal pin Q19-0))
-   )
-   (wire (path BOT 25400  -13144500 11049000 -13144500 11620500 -12993000 11620500
-     -12993000 11852000)
-    (connect (terminal wire) (terminal pin D7-1))
-   )
-   (wire (path BOT 25400  -13144500 11049000 -13144500 11075000 -12983000 11075000)
+   (wire (path BOT 25400  -14541500 11049000 -14541500 11012850 -14817650 11012850)
     (connect (terminal wire) (terminal pin D8-1))
    )
-   (wire (path BOT 25400  -13144500 10731500 -13144500 11049000)
-    (connect (terminal wire) (terminal wire))
+   (wire (path TOP 25400  -10815000 9469200 -10592529 9469200 -10592529 9265000
+     -10275000 9265000)
+    (connect (terminal pin Q2-0) (terminal pin R16-1))
    )
-   (wire (path BOT 25400  -12951000 7498000 -12962000 7498000 -12962000 7099000)
+   (wire (path TOP 25400  -10817000 5574800 -10668000 5574800 -10668000 5664200
+     -9684871 5664200 -9684871 5651500 -9360000 5651500 -9360000 5500000)
+    (connect (terminal pin Q9-2) (terminal pin U2-0))
+   )
+   (wire (path TOP 25400  -10815000 9469200 -11049000 9469200 -11049000 9250000
+     -11245000 9250000)
+    (connect (terminal pin Q2-0) (terminal pin U1-31))
+   )
+   (wire (path TOP 25400  -12573000 8636000 -12509500 8636000 -12509500 8382000
+     -12954000 8382000 -12954000 8191500 -13398500 8191500 -13398500 8064500
+     -14033500 8064500 -14033500 8676850 -14786650 8676850)
+    (connect (terminal wire) (terminal pin D10-1))
+   )
+   (wire (path TOP 25400  -11440000 5700000 -11176000 5700000 -11176000 5574800
+     -10817000 5574800)
+    (connect (terminal pin J2-2) (terminal pin Q9-2))
+   )
+   (wire (path TOP 25400  -14827650 11789850 -14541500 11789850 -14541500 11557000
+     -13398500 11557000 -13398500 11070650 -13185650 11070650)
+    (connect (terminal pin D7-1) (terminal pin Q23-0))
+   )
+   (wire (path BOT 25400  -14605000 8509000 -14786650 8509000 -14786650 8676850)
+    (connect (terminal wire) (terminal pin D10-1))
+   )
+   (wire (path BOT 25400  -14605000 8509000 -14605000 7435850 -14785650 7435850)
+    (connect (terminal wire) (terminal pin D20-1))
+   )
+   (wire (path TOP 25400  -12769000 8742000 -12769000 8636000 -12573000 8636000)
+    (connect (terminal pin U1-10) (terminal wire))
+   )
+   (wire (path BOT 25400  -14827650 11789850 -14541500 11789850 -14541500 11049000)
+    (connect (terminal pin D7-1) (terminal wire))
+   )
+   (wire (path TOP 25400  -8720000 5490000 -8720000 5334000 -9207500 5334000
+     -9207500 5500000 -9360000 5500000)
+    (connect (terminal pin J1-0) (terminal pin U2-0))
+   )
+   (wire (path BOT 25400  -9541000 10515000 -9398000 10515000 -9398000 10096500
+     -9536000 10096500 -9536000 9275000)
+    (connect (terminal pin R18-1) (terminal pin R12-1))
+   )
+   (wire (path TOP 25400  -10275000 9265000 -10275000 9461500 -9764000 9461500
+     -9764000 9275000)
+    (connect (terminal pin R16-1) (terminal pin R14-1))
+   )
+   (wire (path BOT 25400  -14785650 7435850 -14796650 7435850 -14796650 7036850)
     (connect (terminal pin D20-1) (terminal pin D22-1))
    )
-   (wire (path TOP 25400  -10405000 9469200 -10405000 9461500 -9864999 9461500)
-    (connect (terminal pin Q2-0) (terminal wire))
+   (wire (path TOP 25400  -12560000 5700000 -12319000 5700000 -12319000 5690000
+     -12180000 5690000)
+    (connect (terminal pin J3-2) (terminal pin J5-2))
    )
-   (wire (path BOT 25400  -12962000 7099000 -12957000 7099000 -12957000 6702000)
+   (wire (path TOP 25400  -11440000 5700000 -11684000 5700000 -11684000 5690000
+     -11820000 5690000)
+    (connect (terminal pin J2-2) (terminal pin J4-2))
+   )
+   (wire (path BOT 25400  -14796650 7036850 -14791650 7036850 -14791650 6639850)
     (connect (terminal pin D22-1) (terminal pin D26-1))
    )
-   (wire (path BOT 25400  -11049000 11821800 -10922000 11821800 -10922000 11132800
-     -11051000 11132800)
-    (connect (terminal pin Q19-0) (terminal pin Q23-0))
+   (wire (path TOP 25400  -13185650 11070650 -13017500 11070650 -13017500 11759650
+     -13183650 11759650)
+    (connect (terminal pin Q23-0) (terminal pin Q19-0))
    )
-   (wire (path BOT 25400  -12952000 8739000 -12952000 8509000 -12700000 8509000
-     -12700000 7498000 -12951000 7498000)
-    (connect (terminal pin D10-1) (terminal pin D20-1))
+   (wire (path BOT 25400  -9787000 10520000 -9787000 10515000 -9541000 10515000)
+    (connect (terminal pin R9-1) (terminal pin R18-1))
    )
-   (wire (path BOT 25400  -9131000 10515000 -9131000 10520000 -9377000 10520000)
-    (connect (terminal pin R18-1) (terminal pin R9-1))
+   (wire (path BOT 25400  -13185650 11070650 -13184650 11070650 -13184650 10788050)
+    (connect (terminal pin Q23-0) (terminal pin Q21-2))
    )
-   (wire (path BOT 25400  -11050000 10850200 -11051000 10850200 -11051000 11132800)
-    (connect (terminal pin Q21-2) (terminal pin Q23-0))
+   (wire (path BOT 25400  -14605000 10225850 -14605000 8890000)
+    (connect (terminal wire) (terminal wire))
    )
-   (wire (path BOT 25400  -12957000 6702000 -12957000 6477000 -13144500 6477000
-     -13144500 5921000 -12957000 5921000)
-    (connect (terminal pin D26-1) (terminal pin D24-1))
+   (wire (path BOT 25400  -14791650 5858850 -14791650 6032500 -14605000 6032500
+     -14605000 6639850 -14791650 6639850)
+    (connect (terminal pin D24-1) (terminal pin D26-1))
    )
-   (wire (path TOP 25400  -9864999 9461500 -9461500 9461500)
-    (connect (terminal wire) (terminal via))
+   (wire (path BOT 25400  -10034000 10520000 -9787000 10520000)
+    (connect (terminal pin R3-1) (terminal pin R9-1))
    )
-   (wire (path TOP 25400  -9865000 9265000 -9864999 9265000 -9864999 9461500)
-    (connect (terminal pin R16-1) (terminal wire))
-   )
-   (wire (path TOP 25400  -9906000 7366000 -9906000 7393200 -10413000 7393200)
-    (connect (terminal via) (terminal pin Q5-0))
-   )
-   (wire (path BOT 25400  -9877000 6813000 -9877000 7366000 -9906000 7366000)
-    (connect (terminal pin R20-1) (terminal via))
-   )
-   (wire (path BOT 25400  -9377000 10520000 -9624000 10520000)
-    (connect (terminal pin R9-1) (terminal pin R3-1))
-   )
-   (wire (path BOT 25400  -9855000 10520000 -9624000 10520000)
+   (wire (path BOT 25400  -10265000 10520000 -10034000 10520000)
     (connect (terminal pin R10-1) (terminal pin R3-1))
    )
-   (wire (path TOP 25400  -9354000 9275000 -9126000 9275000)
-    (connect (terminal pin R14-1) (terminal pin R12-1))
+   (wire (path TOP 25400  -9536000 9275000 -9764000 9275000)
+    (connect (terminal pin R12-1) (terminal pin R14-1))
    )
-   (via $VIA#0_POWER -9906000 7366000)
-   (via $VIA#0_POWER -9461500 9461500)
+   (wire (path BOT 25400  -14605000 10225850 -14809650 10225850)
+    (connect (terminal wire) (terminal pin D4-1))
+   )
+   (wire (path TOP 25400  -11820000 5690000 -12180000 5690000)
+    (connect (terminal pin J4-2) (terminal pin J5-2))
+    (attr bus)
+   )
    )
   )
  )
