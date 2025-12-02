@@ -584,13 +584,152 @@ Version 4.0 HI-TECH Software Intermediate Code
 [i _contador_timer
 -> -> 0 `i `ui
 ]
+<<<<<<< Updated upstream
 [v $root$_main `(v ~T0 @X0 0 e ]
 "63
 [; ;main.c: 63: void main(void) {
+=======
+"60
+[; ;main.c: 60: volatile unsigned int contador_tempo = 0;
+[v _contador_tempo `Vui ~T0 @X0 1 e ]
+[i _contador_tempo
+-> -> 0 `i `ui
+]
+"61
+[; ;main.c: 61: volatile unsigned char motor_ativo = 0;
+[v _motor_ativo `Vuc ~T0 @X0 1 e ]
+[i _motor_ativo
+-> -> 0 `i `uc
+]
+[v $root$_alimentacao `(v ~T0 @X0 0 e ]
+"71
+[; ;main.c: 71: void __attribute__((picinterrupt(("")))) alimentacao(void)
+[v _alimentacao `(v ~T1 @X0 1 ef ]
+"72
+[; ;main.c: 72: {
+{
+[e :U _alimentacao ]
+[f ]
+"74
+[; ;main.c: 74:     if (INTF)
+[e $ ! _INTF 146  ]
+"75
+[; ;main.c: 75:     {
+{
+"76
+[; ;main.c: 76:         if(v_peso > 51)
+[e $ ! > -> _v_peso `i -> 51 `i 147  ]
+"77
+[; ;main.c: 77:         {
+{
+"78
+[; ;main.c: 78:             Lcd_Clear();
+[e ( _Lcd_Clear ..  ]
+"79
+[; ;main.c: 79:             Lcd_Set_Cursor(1,1);
+[e ( _Lcd_Set_Cursor (2 , -> -> 1 `i `uc -> -> 1 `i `uc ]
+"80
+[; ;main.c: 80:             Lcd_Write_String("ALIMENTANDO");
+[e ( _Lcd_Write_String (1 :s 1C ]
+"81
+[; ;main.c: 81:             _delay((unsigned long)((1000)*(4000000/4000.0)));
+[e ( __delay (1 -> * -> -> 1000 `i `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"82
+[; ;main.c: 82:             PORTDbits.RD4 = 1;
+[e = . . _PORTDbits 0 4 -> -> 1 `i `uc ]
+"83
+[; ;main.c: 83:             motor_ativo = 1;
+[e = _motor_ativo -> -> 1 `i `uc ]
+"84
+[; ;main.c: 84:             contador_tempo = 0;
+[e = _contador_tempo -> -> 0 `i `ui ]
+"87
+[; ;main.c: 87:             TMR1H = 0x0B;
+[e = _TMR1H -> -> 11 `i `uc ]
+"88
+[; ;main.c: 88:             TMR1L = 0xDC;
+[e = _TMR1L -> -> 220 `i `uc ]
+"89
+[; ;main.c: 89:             TMR1ON = 1;
+[e = _TMR1ON -> -> 1 `i `b ]
+"91
+[; ;main.c: 91:         }
+}
+[e :U 147 ]
+"93
+[; ;main.c: 93:             INTF = 0;
+[e = _INTF -> -> 0 `i `b ]
+"94
+[; ;main.c: 94:     }
+}
+[e :U 146 ]
+"97
+[; ;main.c: 97:     if (TMR1IF)
+[e $ ! _TMR1IF 148  ]
+"98
+[; ;main.c: 98:     {
+{
+"99
+[; ;main.c: 99:         TMR1IF = 0;
+[e = _TMR1IF -> -> 0 `i `b ]
+"102
+[; ;main.c: 102:         TMR1H = 0x0B;
+[e = _TMR1H -> -> 11 `i `uc ]
+"103
+[; ;main.c: 103:         TMR1L = 0xDC;
+[e = _TMR1L -> -> 220 `i `uc ]
+"105
+[; ;main.c: 105:         if (motor_ativo)
+[e $ ! != -> _motor_ativo `i -> 0 `i 149  ]
+"106
+[; ;main.c: 106:         {
+{
+"107
+[; ;main.c: 107:             contador_tempo++;
+[e ++ _contador_tempo -> -> 1 `i `Vui ]
+"110
+[; ;main.c: 110:             if (contador_tempo >= 50)
+[e $ ! >= _contador_tempo -> -> 50 `i `ui 150  ]
+"111
+[; ;main.c: 111:             {
+{
+"112
+[; ;main.c: 112:                 PORTDbits.RD4 = 0;
+[e = . . _PORTDbits 0 4 -> -> 0 `i `uc ]
+"113
+[; ;main.c: 113:                 motor_ativo = 0;
+[e = _motor_ativo -> -> 0 `i `uc ]
+"114
+[; ;main.c: 114:                 TMR1ON = 0;
+[e = _TMR1ON -> -> 0 `i `b ]
+"115
+[; ;main.c: 115:                 contador_tempo = 0;
+[e = _contador_tempo -> -> 0 `i `ui ]
+"116
+[; ;main.c: 116:             }
+}
+[e :U 150 ]
+"117
+[; ;main.c: 117:         }
+}
+[e :U 149 ]
+"118
+[; ;main.c: 118:     }
+}
+[e :U 148 ]
+"119
+[; ;main.c: 119: }
+[e :UE 145 ]
+}
+[v $root$_main `(v ~T0 @X0 0 e ]
+"121
+[; ;main.c: 121: void main(void) {
+>>>>>>> Stashed changes
 [v _main `(v ~T0 @X0 1 ef ]
 {
 [e :U _main ]
 [f ]
+<<<<<<< Updated upstream
 "64
 [; ;main.c: 64:     Setup();
 [e ( _Setup ..  ]
@@ -712,11 +851,198 @@ Version 4.0 HI-TECH Software Intermediate Code
 }
 "148
 [; ;main.c: 148: unsigned char Leitura_AD(unsigned char entrada_Ra) {
+=======
+"122
+[; ;main.c: 122:     Setup();
+[e ( _Setup ..  ]
+"126
+[; ;main.c: 126:     unsigned int timer_dht = 0;
+[v _timer_dht `ui ~T0 @X0 1 a ]
+[e = _timer_dht -> -> 0 `i `ui ]
+"127
+[; ;main.c: 127:     Lcd_Init();
+[e ( _Lcd_Init ..  ]
+"130
+[; ;main.c: 130:     while(1) {
+[e :U 153 ]
+{
+"131
+[; ;main.c: 131:         __asm("clrwdt");
+[; <" clrwdt ;# ">
+"134
+[; ;main.c: 134:         v_gas = Leitura_AD(0);
+[e = _v_gas ( _Leitura_AD (1 -> -> 0 `i `uc ]
+"135
+[; ;main.c: 135:         v_peso = Leitura_AD(1);
+[e = _v_peso ( _Leitura_AD (1 -> -> 1 `i `uc ]
+"136
+[; ;main.c: 136:         v_ventoEsq = Leitura_AD(2);
+[e = _v_ventoEsq ( _Leitura_AD (1 -> -> 2 `i `uc ]
+"137
+[; ;main.c: 137:         v_ventoDir = Leitura_AD(3);
+[e = _v_ventoDir ( _Leitura_AD (1 -> -> 3 `i `uc ]
+"140
+[; ;main.c: 140:         timer_dht++;
+[e ++ _timer_dht -> -> 1 `i `ui ]
+"141
+[; ;main.c: 141:         if (timer_dht > 10) {
+[e $ ! > _timer_dht -> -> 10 `i `ui 155  ]
+{
+"142
+[; ;main.c: 142:             DHT_Ler_Dados();
+[e ( _DHT_Ler_Dados ..  ]
+"143
+[; ;main.c: 143:             v_temperatura = dht_temperatura;
+[e = _v_temperatura _dht_temperatura ]
+"144
+[; ;main.c: 144:             v_umidade = dht_umidade;
+[e = _v_umidade _dht_umidade ]
+"145
+[; ;main.c: 145:             timer_dht = 0;
+[e = _timer_dht -> -> 0 `i `ui ]
+"147
+[; ;main.c: 147:         }
+}
+[e :U 155 ]
+"150
+[; ;main.c: 150:         Controle_Inteligente();
+[e ( _Controle_Inteligente ..  ]
+"152
+[; ;main.c: 152:         if(v_peso < 51)
+[e $ ! < -> _v_peso `i -> 51 `i 156  ]
+"153
+[; ;main.c: 153:         {
+{
+"154
+[; ;main.c: 154:             PORTDbits.RD6 = 0;
+[e = . . _PORTDbits 0 6 -> -> 0 `i `uc ]
+"155
+[; ;main.c: 155:             Lcd_Clear();
+[e ( _Lcd_Clear ..  ]
+"156
+[; ;main.c: 156:             Lcd_Set_Cursor(1,1);
+[e ( _Lcd_Set_Cursor (2 , -> -> 1 `i `uc -> -> 1 `i `uc ]
+"157
+[; ;main.c: 157:             Lcd_Write_String("COMIDA INSUFICIENTE");
+[e ( _Lcd_Write_String (1 :s 2C ]
+"158
+[; ;main.c: 158:             _delay((unsigned long)((1000)*(4000000/4000.0)));
+[e ( __delay (1 -> * -> -> 1000 `i `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"161
+[; ;main.c: 161:         }
+}
+[e $U 157  ]
+"162
+[; ;main.c: 162:         else{
+[e :U 156 ]
+{
+"163
+[; ;main.c: 163:             PORTDbits.RD6 = 1;
+[e = . . _PORTDbits 0 6 -> -> 1 `i `uc ]
+"164
+[; ;main.c: 164:         }
+}
+[e :U 157 ]
+"166
+[; ;main.c: 166:         _delay((unsigned long)((10)*(4000000/4000.0)));
+[e ( __delay (1 -> * -> -> 10 `i `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"167
+[; ;main.c: 167:     };
+}
+[e :U 152 ]
+[e $U 153  ]
+[e :U 154 ]
+"170
+[; ;main.c: 170:     return;
+[e $UE 151  ]
+"171
+[; ;main.c: 171: }
+[e :UE 151 ]
+}
+"173
+[; ;main.c: 173: void Setup(void)
+[v _Setup `(v ~T0 @X0 1 ef ]
+"174
+[; ;main.c: 174: {
+{
+[e :U _Setup ]
+[f ]
+"175
+[; ;main.c: 175:     TRISA = 0b11111111;
+[e = _TRISA -> -> 255 `i `uc ]
+"176
+[; ;main.c: 176:     TRISC = 0b00000000;
+[e = _TRISC -> -> 0 `i `uc ]
+"177
+[; ;main.c: 177:     TRISB = 0b00000011;
+[e = _TRISB -> -> 3 `i `uc ]
+"178
+[; ;main.c: 178:     TRISD = 0b00000000;
+[e = _TRISD -> -> 0 `i `uc ]
+"180
+[; ;main.c: 180:     OPTION_REGbits.nRBPU = 0;
+[e = . . _OPTION_REGbits 0 5 -> -> 0 `i `uc ]
+"182
+[; ;main.c: 182:     OPTION_REGbits.INTEDG = 0;
+[e = . . _OPTION_REGbits 0 4 -> -> 0 `i `uc ]
+"183
+[; ;main.c: 183:     INTE = 1;
+[e = _INTE -> -> 1 `i `b ]
+"185
+[; ;main.c: 185:     T1CONbits.T1CKPS1 = 1;
+[e = . . _T1CONbits 1 4 -> -> 1 `i `uc ]
+"186
+[; ;main.c: 186:     T1CONbits.T1CKPS0 = 1;
+[e = . . _T1CONbits 1 3 -> -> 1 `i `uc ]
+"187
+[; ;main.c: 187:     T1CONbits.TMR1CS = 0;
+[e = . . _T1CONbits 0 1 -> -> 0 `i `uc ]
+"188
+[; ;main.c: 188:     TMR1IE = 1;
+[e = _TMR1IE -> -> 1 `i `b ]
+"189
+[; ;main.c: 189:     PEIE = 1;
+[e = _PEIE -> -> 1 `i `b ]
+"191
+[; ;main.c: 191:     GIE = 1;
+[e = _GIE -> -> 1 `i `b ]
+"193
+[; ;main.c: 193:     PORTD = 0b11001111;
+[e = _PORTD -> -> 207 `i `uc ]
+"195
+[; ;main.c: 195:     ADCON0 = 0b01000001;
+[e = _ADCON0 -> -> 65 `i `uc ]
+"198
+[; ;main.c: 198:     ADCON1 = 0b00000000;
+[e = _ADCON1 -> -> 0 `i `uc ]
+"201
+[; ;main.c: 201:     CMCON = 0x07;
+[e = _CMCON -> -> 7 `i `uc ]
+"205
+[; ;main.c: 205:     INTCONbits.GIE = 1;
+[e = . . _INTCONbits 0 7 -> -> 1 `i `uc ]
+"206
+[; ;main.c: 206:     INTCONbits.INTE = 1;
+[e = . . _INTCONbits 0 4 -> -> 1 `i `uc ]
+"207
+[; ;main.c: 207:     INTCONbits.T0IE = 1;
+[e = . . _INTCONbits 1 3 -> -> 1 `i `uc ]
+"208
+[; ;main.c: 208:     OPTION_REGbits.INTEDG = 0;
+[e = . . _OPTION_REGbits 0 4 -> -> 0 `i `uc ]
+"222
+[; ;main.c: 222: }
+[e :UE 158 ]
+}
+"225
+[; ;main.c: 225: unsigned char Leitura_AD(unsigned char entrada_Ra) {
+>>>>>>> Stashed changes
 [v _Leitura_AD `(uc ~T0 @X0 1 ef1`uc ]
 {
 [e :U _Leitura_AD ]
 [v _entrada_Ra `uc ~T0 @X0 1 r1 ]
 [f ]
+<<<<<<< Updated upstream
 "151
 [; ;main.c: 151:     ADCON0bits.CHS2 = 0;
 [e = . . _ADCON0bits 1 4 -> -> 0 `i `uc ]
@@ -933,10 +1259,229 @@ Version 4.0 HI-TECH Software Intermediate Code
 }
 "227
 [; ;main.c: 227: void Controle_Inteligente(void) {
+=======
+"228
+[; ;main.c: 228:     ADCON0bits.CHS2 = 0;
+[e = . . _ADCON0bits 1 4 -> -> 0 `i `uc ]
+"229
+[; ;main.c: 229:     ADCON0bits.CHS1 = 0;
+[e = . . _ADCON0bits 1 3 -> -> 0 `i `uc ]
+"230
+[; ;main.c: 230:     ADCON0bits.CHS0 = 0;
+[e = . . _ADCON0bits 1 2 -> -> 0 `i `uc ]
+"233
+[; ;main.c: 233:     if (entrada_Ra == 0) {
+[e $ ! == -> _entrada_Ra `i -> 0 `i 160  ]
+{
+"234
+[; ;main.c: 234:         ADCON0bits.CHS0 = 0; ADCON0bits.CHS1 = 0; ADCON0bits.CHS2 = 0;
+[e = . . _ADCON0bits 1 2 -> -> 0 `i `uc ]
+[e = . . _ADCON0bits 1 3 -> -> 0 `i `uc ]
+[e = . . _ADCON0bits 1 4 -> -> 0 `i `uc ]
+"235
+[; ;main.c: 235:     }
+}
+[e $U 161  ]
+"236
+[; ;main.c: 236:     else if (entrada_Ra == 1) {
+[e :U 160 ]
+[e $ ! == -> _entrada_Ra `i -> 1 `i 162  ]
+{
+"237
+[; ;main.c: 237:         ADCON0bits.CHS0 = 1; ADCON0bits.CHS1 = 0; ADCON0bits.CHS2 = 0;
+[e = . . _ADCON0bits 1 2 -> -> 1 `i `uc ]
+[e = . . _ADCON0bits 1 3 -> -> 0 `i `uc ]
+[e = . . _ADCON0bits 1 4 -> -> 0 `i `uc ]
+"238
+[; ;main.c: 238:     }
+}
+[e $U 163  ]
+"239
+[; ;main.c: 239:     else if (entrada_Ra == 2) {
+[e :U 162 ]
+[e $ ! == -> _entrada_Ra `i -> 2 `i 164  ]
+{
+"240
+[; ;main.c: 240:         ADCON0bits.CHS0 = 0; ADCON0bits.CHS1 = 1; ADCON0bits.CHS2 = 0;
+[e = . . _ADCON0bits 1 2 -> -> 0 `i `uc ]
+[e = . . _ADCON0bits 1 3 -> -> 1 `i `uc ]
+[e = . . _ADCON0bits 1 4 -> -> 0 `i `uc ]
+"241
+[; ;main.c: 241:     }
+}
+[e $U 165  ]
+"242
+[; ;main.c: 242:     else if (entrada_Ra == 3) {
+[e :U 164 ]
+[e $ ! == -> _entrada_Ra `i -> 3 `i 166  ]
+{
+"243
+[; ;main.c: 243:         ADCON0bits.CHS0 = 1; ADCON0bits.CHS1 = 1; ADCON0bits.CHS2 = 0;
+[e = . . _ADCON0bits 1 2 -> -> 1 `i `uc ]
+[e = . . _ADCON0bits 1 3 -> -> 1 `i `uc ]
+[e = . . _ADCON0bits 1 4 -> -> 0 `i `uc ]
+"244
+[; ;main.c: 244:     }
+}
+[e :U 166 ]
+[e :U 165 ]
+[e :U 163 ]
+[e :U 161 ]
+"247
+[; ;main.c: 247:     _delay((unsigned long)((20)*(4000000/4000000.0)));
+[e ( __delay (1 -> * -> -> 20 `i `d / -> -> 4000000 `l `d .4000000.0 `ul ]
+"250
+[; ;main.c: 250:     ADCON0bits.GO = 1;
+[e = . . _ADCON0bits 1 1 -> -> 1 `i `uc ]
+"253
+[; ;main.c: 253:     while (ADCON0bits.GO == 1);
+[e $U 167  ]
+[e :U 168 ]
+[e :U 167 ]
+[e $ == -> . . _ADCON0bits 1 1 `i -> 1 `i 168  ]
+[e :U 169 ]
+"256
+[; ;main.c: 256:     return ADRESH;
+[e ) _ADRESH ]
+[e $UE 159  ]
+"257
+[; ;main.c: 257: }
+[e :UE 159 ]
+}
+"260
+[; ;main.c: 260: void MotorEsq_Abrir(void)
+[v _MotorEsq_Abrir `(v ~T0 @X0 1 ef ]
+"261
+[; ;main.c: 261: {
+{
+[e :U _MotorEsq_Abrir ]
+[f ]
+"262
+[; ;main.c: 262:     PORTDbits.RD1 = 1;
+[e = . . _PORTDbits 0 1 -> -> 1 `i `uc ]
+"263
+[; ;main.c: 263:     _delay((unsigned long)((20)*(4000000/4000.0)));
+[e ( __delay (1 -> * -> -> 20 `i `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"264
+[; ;main.c: 264:     PORTDbits.RD0 = 0;
+[e = . . _PORTDbits 0 0 -> -> 0 `i `uc ]
+"265
+[; ;main.c: 265: }
+[e :UE 170 ]
+}
+"267
+[; ;main.c: 267: void MotorEsq_Fechar(void)
+[v _MotorEsq_Fechar `(v ~T0 @X0 1 ef ]
+"268
+[; ;main.c: 268: {
+{
+[e :U _MotorEsq_Fechar ]
+[f ]
+"269
+[; ;main.c: 269:     PORTDbits.RD0 = 1;
+[e = . . _PORTDbits 0 0 -> -> 1 `i `uc ]
+"270
+[; ;main.c: 270:     _delay((unsigned long)((20)*(4000000/4000.0)));
+[e ( __delay (1 -> * -> -> 20 `i `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"271
+[; ;main.c: 271:     PORTDbits.RD1 = 0;
+[e = . . _PORTDbits 0 1 -> -> 0 `i `uc ]
+"272
+[; ;main.c: 272: }
+[e :UE 171 ]
+}
+"274
+[; ;main.c: 274: void MotorEsq_Parar(void)
+[v _MotorEsq_Parar `(v ~T0 @X0 1 ef ]
+"275
+[; ;main.c: 275: {
+{
+[e :U _MotorEsq_Parar ]
+[f ]
+"276
+[; ;main.c: 276:     PORTDbits.RD0 = 1;
+[e = . . _PORTDbits 0 0 -> -> 1 `i `uc ]
+"277
+[; ;main.c: 277:     _delay((unsigned long)((50)*(4000000/4000000.0)));
+[e ( __delay (1 -> * -> -> 50 `i `d / -> -> 4000000 `l `d .4000000.0 `ul ]
+"278
+[; ;main.c: 278:     PORTDbits.RD1 = 1;
+[e = . . _PORTDbits 0 1 -> -> 1 `i `uc ]
+"279
+[; ;main.c: 279: }
+[e :UE 172 ]
+}
+"281
+[; ;main.c: 281: void MotorDir_Abrir(void)
+[v _MotorDir_Abrir `(v ~T0 @X0 1 ef ]
+"282
+[; ;main.c: 282: {
+{
+[e :U _MotorDir_Abrir ]
+[f ]
+"283
+[; ;main.c: 283:     PORTDbits.RD3 = 1;
+[e = . . _PORTDbits 0 3 -> -> 1 `i `uc ]
+"284
+[; ;main.c: 284:     _delay((unsigned long)((20)*(4000000/4000.0)));
+[e ( __delay (1 -> * -> -> 20 `i `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"285
+[; ;main.c: 285:     PORTDbits.RD2 = 0;
+[e = . . _PORTDbits 0 2 -> -> 0 `i `uc ]
+"286
+[; ;main.c: 286: }
+[e :UE 173 ]
+}
+"288
+[; ;main.c: 288: void MotorDir_Fechar(void)
+[v _MotorDir_Fechar `(v ~T0 @X0 1 ef ]
+"289
+[; ;main.c: 289: {
+{
+[e :U _MotorDir_Fechar ]
+[f ]
+"290
+[; ;main.c: 290:     PORTDbits.RD2 = 1;
+[e = . . _PORTDbits 0 2 -> -> 1 `i `uc ]
+"291
+[; ;main.c: 291:     _delay((unsigned long)((20)*(4000000/4000.0)));
+[e ( __delay (1 -> * -> -> 20 `i `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"292
+[; ;main.c: 292:     PORTDbits.RD3 = 0;
+[e = . . _PORTDbits 0 3 -> -> 0 `i `uc ]
+"293
+[; ;main.c: 293: }
+[e :UE 174 ]
+}
+"295
+[; ;main.c: 295: void MotorDir_Parar(void)
+[v _MotorDir_Parar `(v ~T0 @X0 1 ef ]
+"296
+[; ;main.c: 296: {
+{
+[e :U _MotorDir_Parar ]
+[f ]
+"297
+[; ;main.c: 297:     PORTDbits.RD2 = 1;
+[e = . . _PORTDbits 0 2 -> -> 1 `i `uc ]
+"298
+[; ;main.c: 298:     _delay((unsigned long)((50)*(4000000/4000000.0)));
+[e ( __delay (1 -> * -> -> 50 `i `d / -> -> 4000000 `l `d .4000000.0 `ul ]
+"299
+[; ;main.c: 299:     PORTDbits.RD3 = 1;
+[e = . . _PORTDbits 0 3 -> -> 1 `i `uc ]
+"300
+[; ;main.c: 300: }
+[e :UE 175 ]
+}
+"304
+[; ;main.c: 304: void Controle_Inteligente(void) {
+>>>>>>> Stashed changes
 [v _Controle_Inteligente `(v ~T0 @X0 1 ef ]
 {
 [e :U _Controle_Inteligente ]
 [f ]
+<<<<<<< Updated upstream
 "230
 [; ;main.c: 230:     if (v_gas > 153) {
 [e $ ! > -> _v_gas `i -> 153 `i 145  ]
@@ -1112,3 +1657,212 @@ Version 4.0 HI-TECH Software Intermediate Code
 [; ;main.c: 300: }
 [e :UE 156 ]
 }
+=======
+"305
+[; ;main.c: 305:     __asm("clrwdt");
+[; <" clrwdt ;# ">
+"308
+[; ;main.c: 308:     if (v_gas > 153) {
+[e $ ! > -> _v_gas `i -> 153 `i 177  ]
+{
+"310
+[; ;main.c: 310:         PORTDbits.RD5 = 1;
+[e = . . _PORTDbits 0 5 -> -> 1 `i `uc ]
+"314
+[; ;main.c: 314:         if (v_temperatura < 20) {
+[e $ ! < -> _v_temperatura `i -> 20 `i 178  ]
+{
+"315
+[; ;main.c: 315:             MotorEsq_Fechar();
+[e ( _MotorEsq_Fechar ..  ]
+"316
+[; ;main.c: 316:             MotorDir_Fechar();
+[e ( _MotorDir_Fechar ..  ]
+"317
+[; ;main.c: 317:         }
+}
+[e $U 179  ]
+"319
+[; ;main.c: 319:         else {
+[e :U 178 ]
+{
+"320
+[; ;main.c: 320:             MotorEsq_Abrir();
+[e ( _MotorEsq_Abrir ..  ]
+"321
+[; ;main.c: 321:             MotorDir_Abrir();
+[e ( _MotorDir_Abrir ..  ]
+"322
+[; ;main.c: 322:         }
+}
+[e :U 179 ]
+"323
+[; ;main.c: 323:         return;
+[e $UE 176  ]
+"324
+[; ;main.c: 324:     }
+}
+[e :U 177 ]
+"329
+[; ;main.c: 329:     if (v_temperatura > 27) {
+[e $ ! > -> _v_temperatura `i -> 27 `i 180  ]
+{
+"330
+[; ;main.c: 330:         PORTDbits.RD5 = 1;
+[e = . . _PORTDbits 0 5 -> -> 1 `i `uc ]
+"333
+[; ;main.c: 333:         if (v_ventoEsq > 76 && v_ventoEsq > (v_ventoDir + 20)) {
+[e $ ! && > -> _v_ventoEsq `i -> 76 `i > -> _v_ventoEsq `i + -> _v_ventoDir `i -> 20 `i 181  ]
+{
+"335
+[; ;main.c: 335:             MotorEsq_Fechar();
+[e ( _MotorEsq_Fechar ..  ]
+"336
+[; ;main.c: 336:             MotorDir_Abrir();
+[e ( _MotorDir_Abrir ..  ]
+"337
+[; ;main.c: 337:             Lcd_Clear();
+[e ( _Lcd_Clear ..  ]
+"338
+[; ;main.c: 338:             Lcd_Set_Cursor(1,1);
+[e ( _Lcd_Set_Cursor (2 , -> -> 1 `i `uc -> -> 1 `i `uc ]
+"339
+[; ;main.c: 339:             Lcd_Write_String("CORTINA DIR ABERTA  CORTINA ESQ FECHADA");
+[e ( _Lcd_Write_String (1 :s 3C ]
+"340
+[; ;main.c: 340:             _delay((unsigned long)((1000)*(4000000/4000.0)));
+[e ( __delay (1 -> * -> -> 1000 `i `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"342
+[; ;main.c: 342:         }
+}
+[e $U 182  ]
+"343
+[; ;main.c: 343:         else if (v_ventoDir > 76 && v_ventoDir > (v_ventoEsq + 20)) {
+[e :U 181 ]
+[e $ ! && > -> _v_ventoDir `i -> 76 `i > -> _v_ventoDir `i + -> _v_ventoEsq `i -> 20 `i 183  ]
+{
+"345
+[; ;main.c: 345:             MotorDir_Fechar();
+[e ( _MotorDir_Fechar ..  ]
+"346
+[; ;main.c: 346:             MotorEsq_Abrir();
+[e ( _MotorEsq_Abrir ..  ]
+"347
+[; ;main.c: 347:             Lcd_Clear();
+[e ( _Lcd_Clear ..  ]
+"348
+[; ;main.c: 348:             Lcd_Set_Cursor(1,1);
+[e ( _Lcd_Set_Cursor (2 , -> -> 1 `i `uc -> -> 1 `i `uc ]
+"349
+[; ;main.c: 349:             Lcd_Write_String("CORTINA ESQ ABERTA  CORTINA DIR FECHADA");
+[e ( _Lcd_Write_String (1 :s 4C ]
+"350
+[; ;main.c: 350:             _delay((unsigned long)((1000)*(4000000/4000.0)));
+[e ( __delay (1 -> * -> -> 1000 `i `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"352
+[; ;main.c: 352:         }
+}
+[e $U 184  ]
+"353
+[; ;main.c: 353:         else {
+[e :U 183 ]
+{
+"355
+[; ;main.c: 355:             MotorEsq_Abrir();
+[e ( _MotorEsq_Abrir ..  ]
+"356
+[; ;main.c: 356:             MotorDir_Abrir();
+[e ( _MotorDir_Abrir ..  ]
+"357
+[; ;main.c: 357:             Lcd_Clear();
+[e ( _Lcd_Clear ..  ]
+"358
+[; ;main.c: 358:             Lcd_Set_Cursor(1,1);
+[e ( _Lcd_Set_Cursor (2 , -> -> 1 `i `uc -> -> 1 `i `uc ]
+"359
+[; ;main.c: 359:             Lcd_Write_String("CORTINAS ABERTAS");
+[e ( _Lcd_Write_String (1 :s 5C ]
+"360
+[; ;main.c: 360:             _delay((unsigned long)((1000)*(4000000/4000.0)));
+[e ( __delay (1 -> * -> -> 1000 `i `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"362
+[; ;main.c: 362:         }
+}
+[e :U 184 ]
+[e :U 182 ]
+"363
+[; ;main.c: 363:     }
+}
+[e $U 185  ]
+"366
+[; ;main.c: 366:     else if (v_temperatura < 20) {
+[e :U 180 ]
+[e $ ! < -> _v_temperatura `i -> 20 `i 186  ]
+{
+"367
+[; ;main.c: 367:         PORTDbits.RD5 = 0;
+[e = . . _PORTDbits 0 5 -> -> 0 `i `uc ]
+"369
+[; ;main.c: 369:         MotorEsq_Fechar();
+[e ( _MotorEsq_Fechar ..  ]
+"370
+[; ;main.c: 370:         MotorDir_Fechar();
+[e ( _MotorDir_Fechar ..  ]
+"371
+[; ;main.c: 371:             Lcd_Clear();
+[e ( _Lcd_Clear ..  ]
+"372
+[; ;main.c: 372:             Lcd_Set_Cursor(1,1);
+[e ( _Lcd_Set_Cursor (2 , -> -> 1 `i `uc -> -> 1 `i `uc ]
+"373
+[; ;main.c: 373:             Lcd_Write_String("CORTINAS FECHADAS");
+[e ( _Lcd_Write_String (1 :s 6C ]
+"374
+[; ;main.c: 374:             _delay((unsigned long)((1000)*(4000000/4000.0)));
+[e ( __delay (1 -> * -> -> 1000 `i `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"375
+[; ;main.c: 375:     }
+}
+[e $U 187  ]
+"378
+[; ;main.c: 378:     else {
+[e :U 186 ]
+{
+"379
+[; ;main.c: 379:         PORTDbits.RD5 = 0;
+[e = . . _PORTDbits 0 5 -> -> 0 `i `uc ]
+"380
+[; ;main.c: 380:         MotorEsq_Parar();
+[e ( _MotorEsq_Parar ..  ]
+"381
+[; ;main.c: 381:         MotorDir_Parar();
+[e ( _MotorDir_Parar ..  ]
+"382
+[; ;main.c: 382:         Lcd_Clear();
+[e ( _Lcd_Clear ..  ]
+"383
+[; ;main.c: 383:         Lcd_Set_Cursor(1,1);
+[e ( _Lcd_Set_Cursor (2 , -> -> 1 `i `uc -> -> 1 `i `uc ]
+"384
+[; ;main.c: 384:         Lcd_Write_String("CORT PARCIALMENTE     ABERTAS");
+[e ( _Lcd_Write_String (1 :s 7C ]
+"385
+[; ;main.c: 385:         _delay((unsigned long)((1000)*(4000000/4000.0)));
+[e ( __delay (1 -> * -> -> 1000 `i `d / -> -> 4000000 `l `d .4000.0 `ul ]
+"386
+[; ;main.c: 386:     }
+}
+[e :U 187 ]
+[e :U 185 ]
+"387
+[; ;main.c: 387: }
+[e :UE 176 ]
+}
+[a 5C 67 79 82 84 73 78 65 83 32 65 66 69 82 84 65 83 0 ]
+[a 7C 67 79 82 84 32 80 65 82 67 73 65 76 77 69 78 84 69 32 32 32 32 32 65 66 69 82 84 65 83 0 ]
+[a 6C 67 79 82 84 73 78 65 83 32 70 69 67 72 65 68 65 83 0 ]
+[a 1C 65 76 73 77 69 78 84 65 78 68 79 0 ]
+[a 2C 67 79 77 73 68 65 32 73 78 83 85 70 73 67 73 69 78 84 69 0 ]
+[a 4C 67 79 82 84 73 78 65 32 69 83 81 32 65 66 69 82 84 65 32 32 67 79 82 84 73 78 65 32 68 73 82 32 70 69 67 72 65 68 65 0 ]
+[a 3C 67 79 82 84 73 78 65 32 68 73 82 32 65 66 69 82 84 65 32 32 67 79 82 84 73 78 65 32 69 83 81 32 70 69 67 72 65 68 65 0 ]
+>>>>>>> Stashed changes

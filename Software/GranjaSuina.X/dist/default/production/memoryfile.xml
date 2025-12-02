@@ -4,14 +4,24 @@
     <memory name="program">
       <units>words</units>
       <length>8192</length>
+<<<<<<< Updated upstream
       <used>738</used>
       <free>7454</free>
+=======
+      <used>1869</used>
+      <free>6323</free>
+>>>>>>> Stashed changes
     </memory>
     <memory name="data">
       <units>bytes</units>
       <length>368</length>
+<<<<<<< Updated upstream
       <used>41</used>
       <free>327</free>
+=======
+      <used>62</used>
+      <free>306</free>
+>>>>>>> Stashed changes
     </memory>
   </executable>
 </project>

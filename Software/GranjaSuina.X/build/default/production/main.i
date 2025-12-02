@@ -2073,6 +2073,61 @@ void Setup(void);
 unsigned char Leitura_AD(unsigned char entrada_Ra);
 void Controle_Inteligente(void);
 void Controle_Silo(void);
+<<<<<<< Updated upstream
+=======
+void MotorDir_Parar(void);
+void MotorEsq_Parar(void);
+
+void __attribute__((picinterrupt(("")))) alimentacao(void)
+{
+
+    if (INTF)
+    {
+        if(v_peso > 51)
+        {
+            Lcd_Clear();
+            Lcd_Set_Cursor(1,1);
+            Lcd_Write_String("ALIMENTANDO");
+            _delay((unsigned long)((1000)*(4000000/4000.0)));
+            PORTDbits.RD4 = 1;
+            motor_ativo = 1;
+            contador_tempo = 0;
+
+
+            TMR1H = 0x0B;
+            TMR1L = 0xDC;
+            TMR1ON = 1;
+
+        }
+
+            INTF = 0;
+    }
+
+
+    if (TMR1IF)
+    {
+        TMR1IF = 0;
+
+
+        TMR1H = 0x0B;
+        TMR1L = 0xDC;
+
+        if (motor_ativo)
+        {
+            contador_tempo++;
+
+
+            if (contador_tempo >= 50)
+            {
+                PORTDbits.RD4 = 0;
+                motor_ativo = 0;
+                TMR1ON = 0;
+                contador_tempo = 0;
+            }
+        }
+    }
+}
+>>>>>>> Stashed changes
 
 void main(void) {
     Setup();
@@ -2099,13 +2154,28 @@ void main(void) {
             v_umidade = dht_umidade;
             timer_dht = 0;
 
-
-
         }
 
 
         Controle_Inteligente();
+<<<<<<< Updated upstream
         Controle_Silo();
+=======
+
+        if(v_peso < 51)
+        {
+            PORTDbits.RD6 = 0;
+            Lcd_Clear();
+            Lcd_Set_Cursor(1,1);
+            Lcd_Write_String("COMIDA INSUFICIENTE");
+            _delay((unsigned long)((1000)*(4000000/4000.0)));
+
+
+        }
+        else{
+            PORTDbits.RD6 = 1;
+        }
+>>>>>>> Stashed changes
 
         _delay((unsigned long)((10)*(4000000/4000.0)));
     };
@@ -2121,15 +2191,24 @@ void Setup(void)
     TRISD = 0b00000000;
     OPTION_REGbits.nRBPU = 0;
 
+<<<<<<< Updated upstream
 
+=======
+    OPTION_REGbits.INTEDG = 0;
+    INTE = 1;
+
+    T1CONbits.T1CKPS1 = 1;
+    T1CONbits.T1CKPS0 = 1;
+    T1CONbits.TMR1CS = 0;
+    TMR1IE = 1;
+    PEIE = 1;
+
+    GIE = 1;
+>>>>>>> Stashed changes
 
     PORTD = 0b11001111;
 
-
     ADCON0 = 0b01000001;
-
-
-
 
 
     ADCON1 = 0b00000000;
@@ -2143,7 +2222,11 @@ void Setup(void)
     INTCONbits.INTE = 1;
     INTCONbits.T0IE = 1;
     OPTION_REGbits.INTEDG = 0;
+<<<<<<< Updated upstream
 # 145 "main.c"
+=======
+# 222 "main.c"
+>>>>>>> Stashed changes
 }
 
 
@@ -2182,9 +2265,13 @@ unsigned char Leitura_AD(unsigned char entrada_Ra) {
 }
 
 
+<<<<<<< Updated upstream
 
 
 void MotorEsq_Abrir()
+=======
+void MotorEsq_Abrir(void)
+>>>>>>> Stashed changes
 {
     PORTDbits.RD1 = 1;
     _delay((unsigned long)((20)*(4000000/4000.0)));
@@ -2226,7 +2313,10 @@ void MotorDir_Parar()
     PORTDbits.RD3 = 1;
 }
 
+
+
 void Controle_Inteligente(void) {
+    __asm("clrwdt");
 
 
     if (v_gas > 153) {
@@ -2250,8 +2340,7 @@ void Controle_Inteligente(void) {
 
 
 
-
-    if (v_temperatura > 28) {
+    if (v_temperatura > 27) {
         PORTDbits.RD5 = 1;
 
 
@@ -2259,16 +2348,34 @@ void Controle_Inteligente(void) {
 
             MotorEsq_Fechar();
             MotorDir_Abrir();
+            Lcd_Clear();
+            Lcd_Set_Cursor(1,1);
+            Lcd_Write_String("CORTINA DIR ABERTA  CORTINA ESQ FECHADA");
+            _delay((unsigned long)((1000)*(4000000/4000.0)));
+
         }
         else if (v_ventoDir > 76 && v_ventoDir > (v_ventoEsq + 20)) {
 
             MotorDir_Fechar();
             MotorEsq_Abrir();
+            Lcd_Clear();
+            Lcd_Set_Cursor(1,1);
+            Lcd_Write_String("CORTINA ESQ ABERTA  CORTINA DIR FECHADA");
+            _delay((unsigned long)((1000)*(4000000/4000.0)));
+
         }
         else {
 
             MotorEsq_Abrir();
             MotorDir_Abrir();
+<<<<<<< Updated upstream
+=======
+            Lcd_Clear();
+            Lcd_Set_Cursor(1,1);
+            Lcd_Write_String("CORTINAS ABERTAS");
+            _delay((unsigned long)((1000)*(4000000/4000.0)));
+
+>>>>>>> Stashed changes
         }
     }
 
@@ -2278,6 +2385,13 @@ void Controle_Inteligente(void) {
 
         MotorEsq_Fechar();
         MotorDir_Fechar();
+<<<<<<< Updated upstream
+=======
+            Lcd_Clear();
+            Lcd_Set_Cursor(1,1);
+            Lcd_Write_String("CORTINAS FECHADAS");
+            _delay((unsigned long)((1000)*(4000000/4000.0)));
+>>>>>>> Stashed changes
     }
 
 
@@ -2285,6 +2399,10 @@ void Controle_Inteligente(void) {
         PORTDbits.RD5 = 0;
         MotorEsq_Parar();
         MotorDir_Parar();
+        Lcd_Clear();
+        Lcd_Set_Cursor(1,1);
+        Lcd_Write_String("CORT PARCIALMENTE     ABERTAS");
+        _delay((unsigned long)((1000)*(4000000/4000.0)));
     }
 }
 void Controle_Silo(void)

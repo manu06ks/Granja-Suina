@@ -6,10 +6,17 @@ Linker command line:
   --edf=C:\Program Files\Microchip\xc8\v3.10\pic\dat\20250813170317_en.msgs \
   -cn -h+dist/default/production\GranjaSuina.X.production.sym \
   --cmf=dist/default/production\GranjaSuina.X.production.cmf -z -Q16F877A \
+<<<<<<< Updated upstream
   -oC:\Users\emanu\AppData\Local\Temp\xcAsfb0.0\driver_tmp_3.o \
   --defsym=__MPLAB_BUILD=1 --fixupoverflow=error \
   -Mdist/default/production/GranjaSuina.X.production.map \
   --md=C:\Users\emanu\AppData\Local\Temp\xcAsfb0.0\driver_tmp_0.dat -E1 \
+=======
+  -oC:\Users\emanu\AppData\Local\Temp\xcBsba0.1\driver_tmp_3.o \
+  --defsym=__MPLAB_BUILD=1 --fixupoverflow=error \
+  -Mdist/default/production/GranjaSuina.X.production.map \
+  --md=C:\Users\emanu\AppData\Local\Temp\xcBsba0.1\driver_tmp_0.dat -E1 \
+>>>>>>> Stashed changes
   -ver=XC8 Compiler -ACODE=00h-07FFhx4 -ASTRCODE=00h-01FFFh \
   -ASTRING=00h-0FFhx32 -ACONST=00h-0FFhx32 -AENTRY=00h-0FFhx32 \
   -ACOMMON=070h-07Fh -ABANK0=020h-06Fh -ABANK1=0A0h-0EFh \
@@ -20,9 +27,15 @@ Linker command line:
   -ACONFIG=02007h-02007h -DCONFIG=2 -AIDLOC=02000h-02003h -DIDLOC=2 \
   -AEEDATA=00h-0FFh/02100h -peeprom_data=EEDATA -DEEDATA=2 -DCODE=2 \
   -DSTRCODE=2 -DSTRING=2 -DCONST=2 -DENTRY=2 \
+<<<<<<< Updated upstream
   -preset_vec=00h,intentry,sivt,init,end_init -ppowerup=CODE -pcinit=CODE \
   -pfunctab=ENTRY -k \
   C:\Users\emanu\AppData\Local\Temp\xcAsfb0.0\driver_tmp_12.o \
+=======
+  -preset_vec=00h,intentry=04h,sivt,init,end_init -ppowerup=CODE \
+  -pcinit=CODE -pfunctab=ENTRY -k \
+  C:\Users\emanu\AppData\Local\Temp\xcBsba0.1\driver_tmp_12.o \
+>>>>>>> Stashed changes
   dist/default/production\GranjaSuina.X.production.o 
 
 Object code version is 3.11
@@ -32,6 +45,7 @@ Machine type is 16F877A
 
 
                 Name                               Link     Load   Length Selector   Space Scale
+<<<<<<< Updated upstream
 C:\Users\emanu\AppData\Local\Temp\xcAsfb0.0\driver_tmp_12.o
                 end_init                              0        0        3        0       0
                 config                             2007     2007        1        0       4
@@ -84,16 +98,104 @@ TOTAL           Name                               Link     Load   Length     Sp
                 text1                               588      588       18         0
                 maintext                            67B      67B       5D         0
                 idataCOMMON                         521      521        1         0
+=======
+C:\Users\emanu\AppData\Local\Temp\xcBsba0.1\driver_tmp_12.o
+                end_init                             12       12        3        8       0
+                reset_vec                             0        0        3        0       0
+                config                             2007     2007        1        0       4
+dist/default/production\GranjaSuina.X.production.o
+                cinit                                15       15       16        8       0
+                intentry                              4        4        E        8       0
+                config                             2007     2007        1        0       4
+                text28                              6E5      6E5       22      56E       0
+                text27                              761      761       1A      56E       0
+                text26                              7EC      7EC        D      56E       0
+                text25                              4EE      4EE       48      56E       0
+                text24                              5F0      5F0       35      56E       0
+                text23                              6C1      6C1       24      56E       0
+                text22                              3D7      3D7       66      56E       0
+                text21                              707      707       20      56E       0
+                text20                              745      745       1C      56E       0
+                text19                              7DF      7DF        D      56E       0
+                text18                              4A0      4A0       4E      56E       0
+                text17                              5B5      5B5       3B      56E       0
+                text16                              64F      64F       28      56E       0
+                text15                              7B1      7B1       12      56E       0
+                text14                              79F      79F       12      56E       0
+                text13                              7D1      7D1        E      56E       0
+                text12                              78D      78D       12      56E       0
+                text11                              77B      77B       12      56E       0
+                text10                              7C3      7C3        E      56E       0
+                text9                                2B       2B      129        8       0
+                text8                               69C      69C       25      56E       0
+                text7                               625      625       2A      56E       0
+                text6                               727      727       1E      56E       0
+                text5                               536      536       44      56E       0
+                text4                               34A      34A       8D      56E       0
+                text3                               43D      43D       63      56E       0
+                text2                               57A      57A       3B      56E       0
+                text1                               677      677       25      56E       0
+                maintext                            2B7      2B7       93      56E       0
+                cstackBANK0                          20       20       25       20       1
+                cstackCOMMON                         70       70        A       70       1
+                dataBANK0                            4E       4E        1       20       1
+                bssBANK0                             45       45        9       20       1
+                bssCOMMON                            7A       7A        3       70       1
+                strings                             200      200       B7      400       0
+                idataBANK0                          7F9      7F9        1      56E       0
+
+TOTAL           Name                               Link     Load   Length     Space
+        CLASS   CODE           
+                end_init                             12       12        3         0
+                cinit                                15       15       16         0
+                intentry                              4        4        E         0
+                reset_vec                             0        0        3         0
+                text28                              6E5      6E5       22         0
+                text27                              761      761       1A         0
+                text26                              7EC      7EC        D         0
+                text25                              4EE      4EE       48         0
+                text24                              5F0      5F0       35         0
+                text23                              6C1      6C1       24         0
+                text22                              3D7      3D7       66         0
+                text21                              707      707       20         0
+                text20                              745      745       1C         0
+                text19                              7DF      7DF        D         0
+                text18                              4A0      4A0       4E         0
+                text17                              5B5      5B5       3B         0
+                text16                              64F      64F       28         0
+                text15                              7B1      7B1       12         0
+                text14                              79F      79F       12         0
+                text13                              7D1      7D1        E         0
+                text12                              78D      78D       12         0
+                text11                              77B      77B       12         0
+                text10                              7C3      7C3        E         0
+                text9                                2B       2B      129         0
+                text8                               69C      69C       25         0
+                text7                               625      625       2A         0
+                text6                               727      727       1E         0
+                text5                               536      536       44         0
+                text4                               34A      34A       8D         0
+                text3                               43D      43D       63         0
+                text2                               57A      57A       3B         0
+                text1                               677      677       25         0
+                maintext                            2B7      2B7       93         0
+                idataBANK0                          7F9      7F9        1         0
+>>>>>>> Stashed changes
 
         CLASS   STRCODE        
 
         CLASS   STRING         
+<<<<<<< Updated upstream
+=======
+                strings                             200      200       B7         0
+>>>>>>> Stashed changes
 
         CLASS   CONST          
 
         CLASS   ENTRY          
 
         CLASS   COMMON         
+<<<<<<< Updated upstream
                 cstackCOMMON                         70       70        B         1
                 dataCOMMON                           7D       7D        1         1
                 bssCOMMON                            7C       7C        1         1
@@ -103,6 +205,15 @@ TOTAL           Name                               Link     Load   Length     Sp
                 cstackBANK0                          20       20       12         1
                 bssBANK0                             32       32        4         1
                 nvBANK0                              36       36        3         1
+=======
+                cstackCOMMON                         70       70        A         1
+                bssCOMMON                            7A       7A        3         1
+
+        CLASS   BANK0          
+                cstackBANK0                          20       20       25         1
+                dataBANK0                            4E       4E        1         1
+                bssBANK0                             45       45        9         1
+>>>>>>> Stashed changes
 
         CLASS   BANK1          
 
@@ -139,6 +250,7 @@ TOTAL           Name                               Link     Load   Length     Sp
 SEGMENTS        Name                           Load    Length   Top    Selector   Space  Class     Delta
 
                 reset_vec                      000000  000003  000003         0       0  CODE        2
+<<<<<<< Updated upstream
                 cstackBANK0                    000020  000019  000039        20       1  BANK0       1
                 cstackCOMMON                   000070  00000E  00007E        70       1  COMMON      1
                 idataCOMMON                    000521  000001  000522       A42       0  CODE        2
@@ -159,11 +271,19 @@ SEGMENTS        Name                           Load    Length   Top    Selector 
                 text9                          0006D8  00008C  000764       DB0       0  CODE        2
                 text3                          000764  00008D  0007F1       EC8       0  CODE        2
                 cinit                          0007F1  00000F  000800       FE2       0  CODE        2
+=======
+                intentry                       000004  000150  000154         8       0  CODE        2
+                cstackBANK0                    000020  00002F  00004F        20       1  BANK0       1
+                cstackCOMMON                   000070  00000D  00007D        70       1  COMMON      1
+                strings                        000200  0000B7  0002B7       400       0  STRING      2
+                maintext                       0002B7  000543  0007FA       56E       0  CODE        2
+>>>>>>> Stashed changes
 
 
 UNUSED ADDRESS RANGES
 
         Name                Unused          Largest block    Delta
+<<<<<<< Updated upstream
         BANK0            0039-006F             37           1
         BANK1            00A0-00EF             50           1
         BANK2            0110-016F             60           1
@@ -177,6 +297,25 @@ UNUSED ADDRESS RANGES
                          0800-1FFF            100
         IDLOC            2000-2003              4           2
         RAM              0039-006F             37           1
+=======
+        BANK0            004F-006F             21           1
+        BANK1            00A0-00EF             50           1
+        BANK2            0110-016F             60           1
+        BANK3            0190-01EF             60           1
+        CODE             0003-0003              1           2
+                         0154-01FF             AC
+                         07FA-1FFF            800
+        COMMON           007D-007D              1           1
+        CONST            0003-0003              1           2
+                         0154-01FF             AC
+                         07FA-1FFF            100
+        EEDATA           2100-21FF            100           2
+        ENTRY            0003-0003              1           2
+                         0154-01FF             AC
+                         07FA-1FFF            100
+        IDLOC            2000-2003              4           2
+        RAM              004F-006F             21           1
+>>>>>>> Stashed changes
                          00A0-00EF             50
                          0110-016F             60
                          0190-01EF             60
@@ -184,6 +323,7 @@ UNUSED ADDRESS RANGES
         SFR1             0080-009F             20           1
         SFR2             0100-010F             10           1
         SFR3             0180-018F             10           1
+<<<<<<< Updated upstream
         STRCODE          0003-0520            51E           2
                          0800-1FFF           1800
         STRING           0003-0520            100           2
@@ -202,11 +342,46 @@ DHT_Ler_Dados@temp_int        cstackBANK0  0030
 DHT_Read_Byte@i               cstackCOMMON 0071
 DHT_Read_Byte@resultado       cstackCOMMON 0072
 Leitura_AD@entrada_Ra         cstackCOMMON 0071
+=======
+        STRCODE          0003-0003              1           2
+                         0154-01FF             AC
+                         07FA-1FFF           1806
+        STRING           0003-0003              1           2
+                         0154-01FF             AC
+                         07FA-1FFF            100
+
+                                  Symbol Table
+
+?___lwdiv                     cstackBANK0  0027
+DHT_Ler_Dados@check           cstackBANK0  0038
+DHT_Ler_Dados@checksum        cstackBANK0  003A
+DHT_Ler_Dados@rh_dec          cstackBANK0  0039
+DHT_Ler_Dados@rh_int          cstackBANK0  003D
+DHT_Ler_Dados@temp_completa   cstackBANK0  003B
+DHT_Ler_Dados@temp_dec        cstackBANK0  003F
+DHT_Ler_Dados@temp_int        cstackBANK0  003E
+DHT_Read_Byte@i               cstackBANK0  0028
+DHT_Read_Byte@resultado       cstackBANK0  0029
+Lcd_Cmd@a                     cstackBANK0  002A
+Lcd_Port@a                    cstackBANK0  0027
+Lcd_Set_Cursor@a              cstackBANK0  002D
+Lcd_Set_Cursor@b              cstackBANK0  002B
+Lcd_Set_Cursor@temp           cstackBANK0  0030
+Lcd_Set_Cursor@y              cstackBANK0  002F
+Lcd_Set_Cursor@z              cstackBANK0  002E
+Lcd_Write_Char@a              cstackBANK0  002B
+Lcd_Write_Char@temp           cstackBANK0  0029
+Lcd_Write_Char@y              cstackBANK0  002A
+Lcd_Write_String@a            cstackBANK0  002C
+Lcd_Write_String@i            cstackBANK0  002D
+Leitura_AD@entrada_Ra         cstackBANK0  0028
+>>>>>>> Stashed changes
 _ADCON0                       (abs)        001F
 _ADCON0bits                   (abs)        001F
 _ADCON1                       (abs)        009F
 _ADRESH                       (abs)        001E
 _CMCON                        (abs)        009C
+<<<<<<< Updated upstream
 _Controle_Inteligente         text9        06D8
 _Controle_Silo                text8        053A
 _DHT_Check_Response           text7        05BA
@@ -221,11 +396,52 @@ _MotorDir_Parar               text13       0522
 _MotorEsq_Abrir               text12       0568
 _MotorEsq_Fechar              text11       0578
 _MotorEsq_Parar               text10       052E
+=======
+_Controle_Inteligente         text9        002B
+_DHT_Check_Response           text8        069C
+_DHT_Ler_Dados                text4        034A
+_DHT_Read_Byte                text7        0625
+_DHT_Start_Signal             text6        0727
+_GIE                          (abs)        005F
+_INTCONbits                   (abs)        000B
+_INTE                         (abs)        005C
+_INTF                         (abs)        0059
+_Lcd_Clear                    text19       07DF
+_Lcd_Cmd                      text20       0745
+_Lcd_Init                     text3        043D
+_Lcd_Port                     text21       0707
+_Lcd_Set_Cursor               text18       04A0
+_Lcd_Write_Char               text17       05B5
+_Lcd_Write_String             text16       064F
+_Leitura_AD                   text2        057A
+_MotorDir_Abrir               text15       07B1
+_MotorDir_Fechar              text14       079F
+_MotorDir_Parar               text13       07D1
+_MotorEsq_Abrir               text12       078D
+_MotorEsq_Fechar              text11       077B
+_MotorEsq_Parar               text10       07C3
+>>>>>>> Stashed changes
 _OPTION_REGbits               (abs)        0081
 _PORTBbits                    (abs)        0006
 _PORTD                        (abs)        0008
 _PORTDbits                    (abs)        0008
+<<<<<<< Updated upstream
 _Setup                        text1        0588
+=======
+_RC2                          (abs)        003A
+_RC3                          (abs)        003B
+_RC4                          (abs)        003C
+_RC5                          (abs)        003D
+_RC6                          (abs)        003E
+_RC7                          (abs)        003F
+_Setup                        text1        0677
+_T1CONbits                    (abs)        0010
+_TMR1H                        (abs)        000F
+_TMR1IE                       (abs)        0460
+_TMR1IF                       (abs)        0060
+_TMR1L                        (abs)        000E
+_TMR1ON                       (abs)        0080
+>>>>>>> Stashed changes
 _TRISA                        (abs)        0085
 _TRISB                        (abs)        0086
 _TRISBbits                    (abs)        0086
@@ -238,7 +454,11 @@ __Hbank2                      bank2        0000
 __Hbank3                      bank3        0000
 __HbssBANK0                   bssBANK0     0000
 __HbssCOMMON                  bssCOMMON    0000
+<<<<<<< Updated upstream
 __Hcinit                      cinit        0800
+=======
+__Hcinit                      cinit        002B
+>>>>>>> Stashed changes
 __Hclrtext                    clrtext      0000
 __Hcode                       code         0000
 __Hcommon                     common       0000
@@ -247,12 +467,21 @@ __HcstackBANK0                cstackBANK0  0000
 __HcstackCOMMON               cstackCOMMON 0000
 __HdataCOMMON                 dataCOMMON   0000
 __Heeprom_data                eeprom_data  0000
+<<<<<<< Updated upstream
 __Hend_init                   end_init     0003
 __Hfunctab                    functab      0000
 __Hheap                       heap         0000
 __HidataCOMMON                idataCOMMON  0000
 __Hinit                       init         0000
 __Hintentry                   intentry     0000
+=======
+__Hend_init                   end_init     0015
+__Hfunctab                    functab      0000
+__Hheap                       heap         0000
+__HidataBANK0                 idataBANK0   0000
+__Hinit                       init         0012
+__Hintentry                   intentry     0012
+>>>>>>> Stashed changes
 __Hmaintext                   maintext     0000
 __HnvBANK0                    nvBANK0      0000
 __HnvCOMMON                   nvCOMMON     0000
@@ -263,9 +492,15 @@ __Hsfr0                       sfr0         0000
 __Hsfr1                       sfr1         0000
 __Hsfr2                       sfr2         0000
 __Hsfr3                       sfr3         0000
+<<<<<<< Updated upstream
 __Hsivt                       sivt         0000
 __Hspace_0                    (abs)        0800
 __Hspace_1                    (abs)        007E
+=======
+__Hsivt                       sivt         0012
+__Hspace_0                    (abs)        07FA
+__Hspace_1                    (abs)        007D
+>>>>>>> Stashed changes
 __Hspace_2                    (abs)        0000
 __Hspace_3                    (abs)        0000
 __Hspace_4                    (abs)        400F
@@ -280,7 +515,11 @@ __Lbank2                      bank2        0000
 __Lbank3                      bank3        0000
 __LbssBANK0                   bssBANK0     0000
 __LbssCOMMON                  bssCOMMON    0000
+<<<<<<< Updated upstream
 __Lcinit                      cinit        07F1
+=======
+__Lcinit                      cinit        0015
+>>>>>>> Stashed changes
 __Lclrtext                    clrtext      0000
 __Lcode                       code         0000
 __Lcommon                     common       0000
@@ -289,12 +528,21 @@ __LcstackBANK0                cstackBANK0  0000
 __LcstackCOMMON               cstackCOMMON 0000
 __LdataCOMMON                 dataCOMMON   0000
 __Leeprom_data                eeprom_data  0000
+<<<<<<< Updated upstream
 __Lend_init                   end_init     0000
 __Lfunctab                    functab      0000
 __Lheap                       heap         0000
 __LidataCOMMON                idataCOMMON  0000
 __Linit                       init         0000
 __Lintentry                   intentry     0000
+=======
+__Lend_init                   end_init     0012
+__Lfunctab                    functab      0000
+__Lheap                       heap         0000
+__LidataBANK0                 idataBANK0   0000
+__Linit                       init         0012
+__Lintentry                   intentry     0004
+>>>>>>> Stashed changes
 __Lmaintext                   maintext     0000
 __LnvBANK0                    nvBANK0      0000
 __LnvCOMMON                   nvCOMMON     0000
@@ -305,7 +553,11 @@ __Lsfr0                       sfr0         0000
 __Lsfr1                       sfr1         0000
 __Lsfr2                       sfr2         0000
 __Lsfr3                       sfr3         0000
+<<<<<<< Updated upstream
 __Lsivt                       sivt         0000
+=======
+__Lsivt                       sivt         0012
+>>>>>>> Stashed changes
 __Lspace_0                    (abs)        0000
 __Lspace_1                    (abs)        0000
 __Lspace_2                    (abs)        0000
@@ -314,8 +566,13 @@ __Lspace_4                    (abs)        0000
 __Lstack                      stack        0000
 __Lstrings                    strings      0000
 __Ltext                       text         0000
+<<<<<<< Updated upstream
 __S0                          (abs)        0800
 __S1                          (abs)        007E
+=======
+__S0                          (abs)        07FA
+__S1                          (abs)        007D
+>>>>>>> Stashed changes
 __S3                          (abs)        0000
 ___heap_hi                    (abs)        0000
 ___heap_lo                    (abs)        0000
@@ -323,16 +580,25 @@ ___int_sp                     stack        0000
 ___int_stack_hi               stack        0000
 ___int_stack_lo               stack        0000
 ___latbits                    (abs)        0002
+<<<<<<< Updated upstream
 ___lwdiv                      text4        0639
 ___lwdiv@counter              cstackCOMMON 0076
 ___lwdiv@dividend             cstackCOMMON 0072
 ___lwdiv@divisor              cstackCOMMON 0070
 ___lwdiv@quotient             cstackCOMMON 0074
+=======
+___lwdiv                      text5        0536
+___lwdiv@counter              cstackBANK0  002D
+___lwdiv@dividend             cstackBANK0  0029
+___lwdiv@divisor              cstackBANK0  0027
+___lwdiv@quotient             cstackBANK0  002B
+>>>>>>> Stashed changes
 ___sp                         stack        0000
 ___stack_hi                   stack        0000
 ___stack_lo                   stack        0000
 ___stackhi                    (abs)        0000
 ___stacklo                    (abs)        0000
+<<<<<<< Updated upstream
 __end_of_Controle_Inteligente text9        0764
 __end_of_Controle_Silo        text8        0548
 __end_of_DHT_Check_Response   text7        05D7
@@ -388,6 +654,114 @@ btemp                         (abs)        007E
 btemp0                        (abs)        007E
 btemp1                        (abs)        007F
 end_of_initialization         cinit        07FC
+=======
+__end_of_Controle_Inteligente text9        0154
+__end_of_DHT_Check_Response   text8        06C1
+__end_of_DHT_Ler_Dados        text4        03D7
+__end_of_DHT_Read_Byte        text7        064F
+__end_of_DHT_Start_Signal     text6        0745
+__end_of_Lcd_Clear            text19       07EC
+__end_of_Lcd_Cmd              text20       0761
+__end_of_Lcd_Init             text3        04A0
+__end_of_Lcd_Port             text21       0727
+__end_of_Lcd_Set_Cursor       text18       04EE
+__end_of_Lcd_Write_Char       text17       05F0
+__end_of_Lcd_Write_String     text16       0677
+__end_of_Leitura_AD           text2        05B5
+__end_of_MotorDir_Abrir       text15       07C3
+__end_of_MotorDir_Fechar      text14       07B1
+__end_of_MotorDir_Parar       text13       07DF
+__end_of_MotorEsq_Abrir       text12       079F
+__end_of_MotorEsq_Fechar      text11       078D
+__end_of_MotorEsq_Parar       text10       07D1
+__end_of_Setup                text1        069C
+__end_of___lwdiv              text5        057A
+__end_of__initialization      cinit        0027
+__end_of__stringtab           strings      0206
+__end_of_alimentacao          text22       043D
+__end_of_main                 maintext     034A
+__end_ofi1_Lcd_Clear          text26       07F9
+__end_ofi1_Lcd_Cmd            text27       077B
+__end_ofi1_Lcd_Port           text28       0707
+__end_ofi1_Lcd_Set_Cursor     text25       0536
+__end_ofi1_Lcd_Write_Char     text24       0625
+__end_ofi1_Lcd_Write_String   text23       06E5
+__initialization              cinit        0015
+__pbssBANK0                   bssBANK0     0045
+__pbssCOMMON                  bssCOMMON    007A
+__pcstackBANK0                cstackBANK0  0020
+__pcstackCOMMON               cstackCOMMON 0070
+__pdataBANK0                  dataBANK0    004E
+__pidataBANK0                 idataBANK0   07F9
+__pintentry                   intentry     0004
+__pmaintext                   maintext     02B7
+__pstrings                    strings      0200
+__ptext1                      text1        0677
+__ptext10                     text10       07C3
+__ptext11                     text11       077B
+__ptext12                     text12       078D
+__ptext13                     text13       07D1
+__ptext14                     text14       079F
+__ptext15                     text15       07B1
+__ptext16                     text16       064F
+__ptext17                     text17       05B5
+__ptext18                     text18       04A0
+__ptext19                     text19       07DF
+__ptext2                      text2        057A
+__ptext20                     text20       0745
+__ptext21                     text21       0707
+__ptext22                     text22       03D7
+__ptext23                     text23       06C1
+__ptext24                     text24       05F0
+__ptext25                     text25       04EE
+__ptext26                     text26       07EC
+__ptext27                     text27       0761
+__ptext28                     text28       06E5
+__ptext3                      text3        043D
+__ptext4                      text4        034A
+__ptext5                      text5        0536
+__ptext6                      text6        0727
+__ptext7                      text7        0625
+__ptext8                      text8        069C
+__ptext9                      text9        002B
+__stringbase                  strings      0205
+__stringtab                   strings      0200
+_alimentacao                  text22       03D7
+_contador_tempo               bssCOMMON    007A
+_dht_temperatura              bssBANK0     004D
+_dht_umidade                  bssBANK0     004C
+_main                         maintext     02B7
+_motor_ativo                  bssCOMMON    007C
+_v_gas                        bssBANK0     004B
+_v_peso                       bssBANK0     004A
+_v_temperatura                dataBANK0    004E
+_v_umidade                    bssBANK0     0047
+_v_ventoDir                   bssBANK0     0048
+_v_ventoEsq                   bssBANK0     0049
+btemp                         (abs)        007E
+btemp0                        (abs)        007E
+btemp1                        (abs)        007F
+end_of_initialization         cinit        0027
+i1Lcd_Cmd@a                   cstackCOMMON 0073
+i1Lcd_Port@a                  cstackCOMMON 0070
+i1Lcd_Set_Cursor@a            cstackCOMMON 0076
+i1Lcd_Set_Cursor@b            cstackCOMMON 0074
+i1Lcd_Set_Cursor@temp         cstackCOMMON 0079
+i1Lcd_Set_Cursor@y            cstackCOMMON 0078
+i1Lcd_Set_Cursor@z            cstackCOMMON 0077
+i1Lcd_Write_Char@a            cstackCOMMON 0074
+i1Lcd_Write_Char@temp         cstackCOMMON 0072
+i1Lcd_Write_Char@y            cstackCOMMON 0073
+i1Lcd_Write_String@a          cstackCOMMON 0075
+i1Lcd_Write_String@i          cstackCOMMON 0076
+i1_Lcd_Clear                  text26       07EC
+i1_Lcd_Cmd                    text27       0761
+i1_Lcd_Port                   text28       06E5
+i1_Lcd_Set_Cursor             text25       04EE
+i1_Lcd_Write_Char             text24       05F0
+i1_Lcd_Write_String           text23       06C1
+interrupt_function            intentry     0004
+>>>>>>> Stashed changes
 intlevel0                     functab      0000
 intlevel1                     functab      0000
 intlevel2                     functab      0000
@@ -395,10 +769,18 @@ intlevel3                     functab      0000
 intlevel4                     functab      0000
 intlevel5                     functab      0000
 ltemp0a                       (abs)        0080
+<<<<<<< Updated upstream
 main@timer_dht                cstackCOMMON 0079
 reset_vec                     reset_vec    0000
 start                         init         0000
 start_initialization          cinit        07F1
+=======
+main@timer_dht                cstackBANK0  0043
+reset_vec                     reset_vec    0000
+saved_w                       (abs)        007E
+start                         init         0012
+start_initialization          cinit        0015
+>>>>>>> Stashed changes
 ttemp0a                       (abs)        007F
 wtemp0                        (abs)        007E
 wtemp0a                       (abs)        007F
@@ -407,12 +789,29 @@ wtemp0a                       (abs)        007F
 MODULE INFORMATION
 
 Module		Function		Class		Link	Load	Size
+<<<<<<< Updated upstream
 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwdiv.c
 		___lwdiv       		CODE           	0639	0000	66
+=======
+./lcd.h
+		_Lcd_Write_String		CODE           	064F	0000	40
+		_Lcd_Init      		CODE           	043D	0000	99
+		_Lcd_Write_Char		CODE           	05B5	0000	59
+		_Lcd_Cmd       		CODE           	0745	0000	28
+		_Lcd_Set_Cursor		CODE           	04A0	0000	78
+		_Lcd_Clear     		CODE           	07DF	0000	13
+		_Lcd_Port      		CODE           	0707	0000	32
 
-C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwdiv.c estimated size: 66
+./lcd.h estimated size: 349
+
+C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwdiv.c
+		___lwdiv       		CODE           	0536	0000	68
+>>>>>>> Stashed changes
+
+C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwdiv.c estimated size: 68
 
 shared
+<<<<<<< Updated upstream
 		__initialization		CODE           	07F1	0000	11
 
 shared estimated size: 11
@@ -422,10 +821,29 @@ shared estimated size: 11
 		_DHT_Check_Response		CODE           	05BA	0000	29
 		_DHT_Ler_Dados 		CODE           	0764	0000	141
 		_DHT_Read_Byte 		CODE           	05D7	0000	41
+=======
+		__stringtab    		STRING         	0200	0000	6
+		i1_Lcd_Write_Char		CODE           	05F0	0000	53
+		i1_Lcd_Port    		CODE           	06E5	0000	34
+		i1_Lcd_Cmd     		CODE           	0761	0000	26
+		i1_Lcd_Clear   		CODE           	07EC	0000	13
+		__initialization		CODE           	0015	0000	18
+		i1_Lcd_Set_Cursor		CODE           	04EE	0000	72
+		i1_Lcd_Write_String		CODE           	06C1	0000	36
 
-./dht_granja.h estimated size: 237
+shared estimated size: 258
+
+./dht_granja.h
+		_DHT_Start_Signal		CODE           	0727	0000	30
+		_DHT_Check_Response		CODE           	069C	0000	37
+		_DHT_Ler_Dados 		CODE           	034A	0000	141
+		_DHT_Read_Byte 		CODE           	0625	0000	42
+>>>>>>> Stashed changes
+
+./dht_granja.h estimated size: 250
 
 main.c
+<<<<<<< Updated upstream
 		_Controle_Silo 		CODE           	053A	0000	14
 		_Controle_Inteligente		CODE           	06D8	0000	140
 		_main          		CODE           	067B	0000	93
@@ -439,4 +857,19 @@ main.c
 		_MotorEsq_Fechar		CODE           	0578	0000	16
 
 main.c estimated size: 416
+=======
+		_Controle_Inteligente		CODE           	002B	0000	297
+		_main          		CODE           	02B7	0000	147
+		_MotorDir_Parar		CODE           	07D1	0000	14
+		_MotorDir_Abrir		CODE           	07B1	0000	18
+		_alimentacao   		CODE           	03D7	0000	102
+		_Setup         		CODE           	0677	0000	37
+		_MotorEsq_Parar		CODE           	07C3	0000	14
+		_MotorEsq_Abrir		CODE           	078D	0000	18
+		_MotorDir_Fechar		CODE           	079F	0000	18
+		_Leitura_AD    		CODE           	057A	0000	59
+		_MotorEsq_Fechar		CODE           	077B	0000	18
+
+main.c estimated size: 742
+>>>>>>> Stashed changes
 
